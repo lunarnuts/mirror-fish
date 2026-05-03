@@ -62,6 +62,11 @@ class HTMLGenerator:
 
     def _prepare_agent_data(self) -> list[dict[str, Any]]:
         """Serialize agent personas for the searchable agent browser."""
+        # Get final round opinions for position/confidence columns
+        final_opinions: dict[str, Opinion] = {}
+        if self.rounds:
+            final_opinions = self.rounds[-1].opinions
+
         agent_list: list[dict[str, Any]] = []
         for agent_id, persona in self.agents.items():
             entry: dict[str, Any] = {
@@ -70,7 +75,12 @@ class HTMLGenerator:
                 "role": persona.role,
                 "background": persona.background,
                 "traits": persona.traits,
+                "final_position": None,
+                "final_confidence": None,
             }
+            if agent_id in final_opinions:
+                entry["final_position"] = final_opinions[agent_id].position
+                entry["final_confidence"] = final_opinions[agent_id].confidence
             if persona.initial_opinion is not None:
                 entry["initial_opinion"] = {
                     "position": persona.initial_opinion.position,

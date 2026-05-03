@@ -6,93 +6,513 @@
     <title>Mirrorfish Prediction Report</title>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
     <style>
-        :root { --bg: #1a1a2e; --surface: #16213e; --text: #e0e0e0; --accent: #4fc3f7; }
+        :root {
+            --bg: #1a1a2e;
+            --surface: #16213e;
+            --surface-alt: #1a2740;
+            --text: #e0e0e0;
+            --text-muted: #8899aa;
+            --accent: #4fc3f7;
+            --accent-hover: #80d8ff;
+            --success: #66bb6a;
+            --warning: #ffa726;
+            --danger: #ef5350;
+            --border: #2a3a52;
+            --radius: 10px;
+        }
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 2rem; line-height: 1.6; }
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            padding: 2rem 1rem;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
         .container { max-width: 1200px; margin: 0 auto; }
-        h1 { color: var(--accent); margin-bottom: 1rem; }
-        .summary { background: var(--surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
-        .confidence { display: flex; gap: 1rem; margin-top: 1rem; }
-        .confidence span { padding: 0.25rem 0.75rem; border-radius: 4px; background: rgba(79, 195, 247, 0.15); }
-        .chart-container { background: var(--surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
-        .agent-browser { background: var(--surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
-        .agent-browser input { width: 100%; padding: 0.5rem; border-radius: 4px; border: 1px solid #444; background: var(--bg); color: var(--text); margin-bottom: 1rem; }
-        .agent-card { padding: 1rem; border: 1px solid #333; border-radius: 6px; margin-bottom: 0.5rem; }
-        .timeline { background: var(--surface); padding: 1.5rem; border-radius: 8px; }
-        .timeline-event { padding: 0.5rem 0; border-bottom: 1px solid #333; }
+
+        /* Header */
+        .report-header {
+            text-align: center;
+            padding: 2rem 0 3rem;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 2rem;
+        }
+        .report-header h1 {
+            color: var(--accent);
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        .report-header .meta {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Sections */
+        .section {
+            background: var(--surface);
+            padding: 1.75rem;
+            border-radius: var(--radius);
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border);
+        }
+        .section h2 {
+            color: var(--accent);
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* Executive Summary */
+        .summary-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* Confidence Gauge */
+        .gauge-container {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+        .gauge {
+            text-align: center;
+            min-width: 120px;
+        }
+        .gauge-ring {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.5rem;
+            position: relative;
+        }
+        .gauge-ring::before {
+            content: '';
+            position: absolute;
+            inset: 6px;
+            border-radius: 50%;
+            background: var(--surface);
+        }
+        .gauge-value {
+            position: relative;
+            z-index: 1;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        .gauge-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .gauge-low .gauge-ring { background: conic-gradient(var(--danger) calc(var(--pct) * 3.6deg), #333 0); }
+        .gauge-mid .gauge-ring { background: conic-gradient(var(--accent) calc(var(--pct) * 3.6deg), #333 0); }
+        .gauge-high .gauge-ring { background: conic-gradient(var(--success) calc(var(--pct) * 3.6deg), #333 0); }
+
+        /* Charts */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-height: 400px;
+        }
+        .chart-container canvas {
+            width: 100% !important;
+        }
+        .chart-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        /* Agent browser table */
+        .agent-search {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            transition: border-color 0.2s;
+        }
+        .agent-search:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        .agent-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        .agent-table th {
+            text-align: left;
+            padding: 0.75rem 0.5rem;
+            border-bottom: 2px solid var(--border);
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .agent-table td {
+            padding: 0.65rem 0.5rem;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        .agent-table tr:hover td {
+            background: var(--surface-alt);
+        }
+        .agent-table .traits {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+        .agent-count {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Divergence timeline */
+        .divergence-timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+        .divergence-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0.5rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--border);
+        }
+        .divergence-event {
+            position: relative;
+            padding: 0.75rem 0;
+            padding-left: 1rem;
+        }
+        .divergence-event::before {
+            content: '';
+            position: absolute;
+            left: -1.65rem;
+            top: 1.1rem;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--warning);
+            border: 2px solid var(--surface);
+        }
+        .divergence-round {
+            font-size: 0.75rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+        .divergence-detail {
+            font-size: 0.9rem;
+        }
+        .divergence-resolution {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        /* Interaction timeline */
+        .interaction-timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+        .interaction-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0.5rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--border);
+        }
+        .timeline-event {
+            position: relative;
+            padding: 0.6rem 0 0.6rem 1rem;
+        }
+        .timeline-event::before {
+            content: '';
+            position: absolute;
+            left: -1.65rem;
+            top: 0.9rem;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+        .timeline-round-label {
+            font-size: 0.75rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .timeline-description {
+            font-size: 0.9rem;
+        }
+        .timeline-delta {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Footer */
+        .methodology {
+            background: var(--surface-alt);
+            padding: 1.5rem 1.75rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            margin-top: 2rem;
+        }
+        .methodology h3 {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.75rem;
+        }
+        .methodology p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.7;
+        }
+        .methodology-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+        .methodology-details dt {
+            font-size: 0.75rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .methodology-details dd {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body { padding: 1rem 0.5rem; }
+            .chart-row { grid-template-columns: 1fr; }
+            .gauge-container { gap: 1rem; }
+            .agent-table { font-size: 0.8rem; }
+            .agent-table th, .agent-table td { padding: 0.5rem 0.3rem; }
+        }
     </style>
 </head>
 <body>
 <div class="container">
-    <h1>Mirrorfish Prediction Report</h1>
-
-    <div class="summary">
-        <p>{{ report.prediction_summary }}</p>
-        <div class="confidence">
-            <span>Low: {{ "%.1f"|format(report.confidence_low * 100) }}%</span>
-            <span>Mid: {{ "%.1f"|format(report.confidence_mid * 100) }}%</span>
-            <span>High: {{ "%.1f"|format(report.confidence_high * 100) }}%</span>
+    <!-- Header / Metadata -->
+    <div class="report-header">
+        <h1>🐟 Mirrorfish Prediction Report</h1>
+        <div class="meta">
+            {% if report.generated_at %}Generated: {{ report.generated_at }}{% endif %}
+            {% if report.total_rounds %} · {{ report.total_rounds }} rounds{% endif %}
+            {% if report.stop_reason %} · Stopped: {{ report.stop_reason }}{% endif %}
         </div>
-        {% if report.stop_reason %}
-        <p style="margin-top: 0.5rem; opacity: 0.7;">Stop reason: {{ report.stop_reason }} | Rounds: {{ report.total_rounds }}</p>
-        {% endif %}
     </div>
 
-    <div class="chart-container">
-        <h2 style="margin-bottom: 1rem;">Opinion Evolution</h2>
-        <canvas id="opinionChart" height="300"></canvas>
+    <!-- Executive Summary -->
+    <div class="section">
+        <h2>Executive Summary</h2>
+        <p class="summary-text">{{ report.prediction_summary }}</p>
     </div>
 
-    <div class="timeline">
-        <h2 style="margin-bottom: 1rem;">Agent Interaction Timeline</h2>
-        {% for event in interaction_timeline %}
-        <div class="timeline-event">
-            <strong>Round {{ event.round }}:</strong> {{ event.agent_name }}
-            moved from "{{ event.from_position }}" → "{{ event.to_position }}"
-            (Δconf: {{ event.confidence_delta }})
+    <!-- Confidence Gauge -->
+    <div class="section">
+        <h2>Confidence Assessment</h2>
+        <div class="gauge-container">
+            <div class="gauge gauge-low" style="--pct: {{ (report.confidence_low * 100)|round(1) }}">
+                <div class="gauge-ring">
+                    <span class="gauge-value">{{ "%.0f"|format(report.confidence_low * 100) }}%</span>
+                </div>
+                <div class="gauge-label">Low</div>
+            </div>
+            <div class="gauge gauge-mid" style="--pct: {{ (report.confidence_mid * 100)|round(1) }}">
+                <div class="gauge-ring">
+                    <span class="gauge-value">{{ "%.0f"|format(report.confidence_mid * 100) }}%</span>
+                </div>
+                <div class="gauge-label">Mid</div>
+            </div>
+            <div class="gauge gauge-high" style="--pct: {{ (report.confidence_high * 100)|round(1) }}">
+                <div class="gauge-ring">
+                    <span class="gauge-value">{{ "%.0f"|format(report.confidence_high * 100) }}%</span>
+                </div>
+                <div class="gauge-label">High</div>
+            </div>
         </div>
-        {% endfor %}
-        {% if not interaction_timeline %}
-        <p style="opacity: 0.7;">No position changes recorded.</p>
-        {% endif %}
     </div>
 
-    <div class="agent-browser" style="margin-top: 2rem;">
-        <h2 style="margin-bottom: 1rem;">Agent Browser</h2>
-        <input type="text" id="agentSearch" placeholder="Search agents by name, role, or trait..." oninput="filterAgents()">
-        <div id="agentList">
-            {% for agent in agents %}
-            <div class="agent-card" data-search="{{ agent.name|lower }} {{ agent.role|lower }} {{ agent.traits|join(' ')|lower }}">
-                <strong>{{ agent.name }}</strong> — {{ agent.role }}
-                <br><small>{{ agent.background }}</small>
-                <br><small>Traits: {{ agent.traits|join(', ') }}</small>
+    <!-- Charts Row: Opinion Evolution + Final Distribution -->
+    <div class="chart-row">
+        <div class="section">
+            <h2>Opinion Evolution</h2>
+            <div class="chart-container">
+                <canvas id="opinionChart"></canvas>
+            </div>
+        </div>
+        <div class="section">
+            <h2>Final Opinion Distribution</h2>
+            <div class="chart-container">
+                <canvas id="distributionChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Divergence Timeline -->
+    <div class="section">
+        <h2>Divergence Points</h2>
+        {% if report.divergence_points %}
+        <div class="divergence-timeline">
+            {% for dp in report.divergence_points %}
+            <div class="divergence-event">
+                <div class="divergence-round">Round {{ dp.round_number }}</div>
+                <div class="divergence-detail">
+                    "{{ dp.position_a }}" ({{ dp.agent_count_a }} agents) vs "{{ dp.position_b }}" ({{ dp.agent_count_b }} agents)
+                </div>
+                {% if dp.resolution %}
+                <div class="divergence-resolution">Resolution: {{ dp.resolution }}</div>
+                {% endif %}
             </div>
             {% endfor %}
         </div>
+        {% else %}
+        <p style="color: var(--text-muted);">No significant divergence points recorded.</p>
+        {% endif %}
+    </div>
+
+    <!-- Agent Interaction Timeline -->
+    <div class="section">
+        <h2>Agent Interaction Timeline</h2>
+        {% if interaction_timeline %}
+        <div class="interaction-timeline">
+            {% for event in interaction_timeline %}
+            <div class="timeline-event">
+                <div class="timeline-round-label">Round {{ event.round }}</div>
+                <div class="timeline-description">
+                    <strong>{{ event.agent_name }}</strong> shifted from "{{ event.from_position }}" → "{{ event.to_position }}"
+                </div>
+                <div class="timeline-delta">Confidence Δ: {{ "%+.1f"|format(event.confidence_delta * 100) }}%</div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <p style="color: var(--text-muted);">No position changes recorded — opinions remained stable throughout.</p>
+        {% endif %}
+    </div>
+
+    <!-- Searchable Agent Browser (Table) -->
+    <div class="section">
+        <h2>Agent Browser</h2>
+        <input type="text" id="agentSearch" class="agent-search"
+               placeholder="Search agents by name, role, or traits..."
+               oninput="filterAgents()">
+        <table class="agent-table" id="agentTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Role</th>
+                    <th>Final Position</th>
+                    <th>Confidence</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for agent in agents %}
+                <tr data-search="{{ agent.name|lower }} {{ agent.role|lower }} {{ agent.traits|join(' ')|lower }}">
+                    <td>
+                        <strong>{{ agent.name }}</strong>
+                        <div class="traits">{{ agent.traits|join(', ') }}</div>
+                    </td>
+                    <td>{{ agent.role }}</td>
+                    <td>{{ agent.get('final_position', '—') if agent.get is defined else agent.final_position|default('—', true) }}</td>
+                    <td>{{ "%.0f"|format(agent.final_confidence * 100) if agent.final_confidence is defined and agent.final_confidence else '—' }}{{ '%' if agent.final_confidence is defined and agent.final_confidence else '' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <div class="agent-count" id="agentCount">{{ agents|length }} agents</div>
+    </div>
+
+    <!-- Methodology Footer -->
+    <div class="methodology">
+        <h3>Methodology</h3>
+        <p>
+            This report was generated by Mirrorfish — a multi-agent simulation engine that explores
+            prediction spaces through structured deliberation. Agents with diverse personas and
+            expertise deliberate across multiple rounds, revealing convergence patterns, divergence
+            points, and influence dynamics.
+        </p>
+        <dl class="methodology-details">
+            <dt>Total Rounds</dt>
+            <dd>{{ report.total_rounds }}</dd>
+            <dt>Agent Count</dt>
+            <dd>{{ agents|length }}</dd>
+            <dt>Convergence Score</dt>
+            <dd>{{ "%.1f"|format(report.convergence_score * 100) }}%</dd>
+            {% if report.stop_reason %}
+            <dt>Stop Reason</dt>
+            <dd>{{ report.stop_reason }}</dd>
+            {% endif %}
+            {% if report.generated_at %}
+            <dt>Generated</dt>
+            <dd>{{ report.generated_at }}</dd>
+            {% endif %}
+        </dl>
     </div>
 </div>
 
 <script>
-// Data injected from Python via Jinja2 |tojson filter
+// Data injected from Python via Jinja2
 const opinionEvolution = {{ opinion_evolution_json }};
 const agentsData = {{ agents_json }};
 const timelineData = {{ interaction_timeline_json }};
+const reportData = {{ report_json }};
+</script>
+<script>
+{% raw %}
+// Color palette for chart lines
+const COLORS = [
+    '#4fc3f7', '#ff7043', '#66bb6a', '#ab47bc', '#ffa726',
+    '#26c6da', '#ec407a', '#8d6e63', '#78909c', '#dce775',
+    '#5c6bc0', '#26a69a', '#d4e157', '#42a5f5', '#ef5350'
+];
 
-// Opinion evolution chart
+// Chart.js global defaults for dark theme
+Chart.defaults.color = '#aaa';
+Chart.defaults.borderColor = '#333';
+
+// ─── Opinion Evolution Line Chart ──────────────────────────────
 (function() {
     const ctx = document.getElementById('opinionChart');
     if (!ctx || opinionEvolution.length === 0) return;
 
-    // Build datasets: one line per agent showing confidence over rounds
     const agentIds = Object.keys(opinionEvolution[0].opinions || {});
-    const colors = ['#4fc3f7', '#ff7043', '#66bb6a', '#ab47bc', '#ffa726', '#26c6da', '#ec407a', '#8d6e63'];
-
     const datasets = agentIds.map((id, i) => ({
         label: (agentsData.find(a => a.id === id) || {}).name || id,
         data: opinionEvolution.map(r => (r.opinions[id] || {}).confidence || 0),
-        borderColor: colors[i % colors.length],
-        backgroundColor: 'transparent',
+        borderColor: COLORS[i % COLORS.length],
+        backgroundColor: COLORS[i % COLORS.length] + '22',
+        borderWidth: 2,
+        pointRadius: 3,
+        pointHoverRadius: 5,
         tension: 0.3,
+        fill: false,
     }));
 
     new Chart(ctx, {
@@ -103,22 +523,77 @@ const timelineData = {{ interaction_timeline_json }};
         },
         options: {
             responsive: true,
-            plugins: { legend: { labels: { color: '#e0e0e0' } } },
+            maintainAspectRatio: true,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+                legend: { position: 'bottom', labels: { boxWidth: 12, padding: 12 } },
+                tooltip: { backgroundColor: '#1a1a2e', borderColor: '#4fc3f7', borderWidth: 1 }
+            },
             scales: {
-                x: { ticks: { color: '#aaa' }, grid: { color: '#333' } },
-                y: { min: 0, max: 1, ticks: { color: '#aaa' }, grid: { color: '#333' } },
+                x: { grid: { color: '#2a3a52' } },
+                y: { min: 0, max: 1, grid: { color: '#2a3a52' },
+                     ticks: { callback: v => (v * 100) + '%' } },
             },
         },
     });
 })();
 
-// Agent search filter
-function filterAgents() {
-    const q = document.getElementById('agentSearch').value.toLowerCase();
-    document.querySelectorAll('.agent-card').forEach(card => {
-        card.style.display = card.dataset.search.includes(q) ? '' : 'none';
+// ─── Final Opinion Distribution Bar Chart ──────────────────────
+(function() {
+    const ctx = document.getElementById('distributionChart');
+    if (!ctx) return;
+
+    const distribution = reportData.opinion_distribution || {};
+    const labels = Object.keys(distribution);
+    const values = Object.values(distribution);
+
+    if (labels.length === 0) {
+        ctx.parentElement.innerHTML += '<p style="color:#8899aa;text-align:center;margin-top:1rem;">No distribution data available.</p>';
+        return;
+    }
+
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Agent Count',
+                data: values,
+                backgroundColor: COLORS.slice(0, labels.length).map(c => c + 'cc'),
+                borderColor: COLORS.slice(0, labels.length),
+                borderWidth: 1,
+                borderRadius: 4,
+            }],
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: true,
+            indexAxis: labels.length > 5 ? 'y' : 'x',
+            plugins: {
+                legend: { display: false },
+                tooltip: { backgroundColor: '#1a1a2e', borderColor: '#4fc3f7', borderWidth: 1 }
+            },
+            scales: {
+                x: { grid: { color: '#2a3a52' }, ticks: { stepSize: 1 } },
+                y: { grid: { color: '#2a3a52' }, beginAtZero: true },
+            },
+        },
     });
+})();
+
+// ─── Agent Search/Filter ───────────────────────────────────────
+function filterAgents() {
+    const q = document.getElementById('agentSearch').value.toLowerCase().trim();
+    const rows = document.querySelectorAll('#agentTable tbody tr');
+    let visible = 0;
+    rows.forEach(row => {
+        const match = !q || row.dataset.search.includes(q);
+        row.style.display = match ? '' : 'none';
+        if (match) visible++;
+    });
+    document.getElementById('agentCount').textContent = visible + ' of ' + rows.length + ' agents';
 }
+{% endraw %}
 </script>
 </body>
 </html>
