@@ -170,6 +170,63 @@ def _signal_handler(signum: int, frame: object) -> None:
     _shutdown_event.set()
 
 
+def _generate_report(
+    round_states: list,
+    personas: dict,
+    config: "SimulationConfig",
+    stop_reason: str | None,
+    output_dir: Path,
+    streamer: "CLIStreamer",
+) -> None:
+    """Generate report.md and report.html after simulation completes.
+
+    Wrapped in try/except so a report failure doesn't crash the daemon.
+    Skips generation if no round_states are available.
+    """
+    if not round_states:
+        logger.info("No round states — skipping report generation")
+        return
+
+    try:
+        from mirrorfish.report.html_generator import HTMLGenerator
+        from mirrorfish.report.report_agent import ReportAgent
+
+        report_agent = ReportAgent(
+            round_states=round_states,
+            personas=personas,
+            config=config,
+            stop_reason=stop_reason or "all_rounds_completed",
+        )
+        report = report_agent.generate_report()
+        report_md = report_agent.render_markdown(report)
+
+        report_md_path = output_dir / "report.md"
+        report_md_path.write_text(
+            f"# Simulation Report\n\n{report_md}", encoding="utf-8"
+        )
+
+        html_gen = HTMLGenerator(
+            report=report,
+            rounds=round_states,
+            agents=personas,
+        )
+        report_html_path = output_dir / "report.html"
+        html_gen.write(report_html_path)
+
+        streamer.emit(
+            "report_generated",
+            report_path=str(report_html_path),
+        )
+        logger.info("Report generated: %s", report_html_path)
+    except Exception as e:
+        streamer.emit(
+            "error",
+            message=f"Report generation failed: {e}",
+            recoverable=True,
+        )
+        logger.exception("Report generation failed")
+
+
 async def _daemon_main(config_path: str, personas_path: str) -> None:
     """Daemon simulation loop with signal handling and checkpointing.
 
@@ -334,6 +391,14 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
                     rounds_completed=round_number,
                 )
                 checkpoint_mgr.clear()
+                _generate_report(
+                    controller.round_states,
+                    personas,
+                    config,
+                    controller.stop_reason,
+                    output_dir,
+                    streamer,
+                )
                 break
 
             # Check shutdown again after round
@@ -348,6 +413,14 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
                 rounds_completed=config.max_rounds,
             )
             checkpoint_mgr.clear()
+            _generate_report(
+                controller.round_states,
+                personas,
+                config,
+                "all_rounds_completed",
+                output_dir,
+                streamer,
+            )
 
     except Exception as e:
         streamer.emit("error", message=f"Unexpected error: {e}", recoverable=False)
