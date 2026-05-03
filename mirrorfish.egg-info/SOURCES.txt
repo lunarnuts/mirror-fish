@@ -1,6 +1,8 @@
 pyproject.toml
 mirrorfish/__init__.py
 mirrorfish/cli.py
+mirrorfish/config.py
+mirrorfish/models.py
 mirrorfish.egg-info/PKG-INFO
 mirrorfish.egg-info/SOURCES.txt
 mirrorfish.egg-info/dependency_links.txt
