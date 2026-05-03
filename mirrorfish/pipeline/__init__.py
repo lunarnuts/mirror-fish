@@ -12,6 +12,7 @@ from mirrorfish.pipeline.distributions import (
 )
 from mirrorfish.pipeline.extraction import EntityExtractor
 from mirrorfish.pipeline.graph import RelationshipGraph
+from mirrorfish.pipeline.orchestrator import FullPipelineOrchestrator, PipelineResult
 from mirrorfish.pipeline.persona_gen import PersonaGenerator, PersonaParseError, PersonaResult
 from mirrorfish.pipeline.research_agent import ResearchAgent, ResearchParseError
 from mirrorfish.pipeline.search import MockSearchProvider, SearchProvider, SearchResult
@@ -32,10 +33,12 @@ __all__ = [
     "DistributionParams",
     "Entity",
     "EntityExtractor",
+    "FullPipelineOrchestrator",
     "MockSearchProvider",
     "PersonaGenerator",
     "PersonaParseError",
     "PersonaResult",
+    "PipelineResult",
     "Relationship",
     "RelationshipGraph",
     "ResearchAgent",
