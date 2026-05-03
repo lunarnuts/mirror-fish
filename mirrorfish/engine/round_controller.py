@@ -31,6 +31,7 @@ if TYPE_CHECKING:
     from mirrorfish.engine.context_builder import ContextBuilder
     from mirrorfish.engine.pool import WorkerPool
     from mirrorfish.engine.queue import GlobalQueue
+    from mirrorfish.engine.stop_signal import StopSignal
     from mirrorfish.models import AgentPersona
     from mirrorfish.providers.base import LLMResponse
 
@@ -60,12 +61,14 @@ class RoundController:
         pool: WorkerPool,
         context_builder: ContextBuilder,
         personas: dict[str, AgentPersona],
+        stop_signal: StopSignal | None = None,
     ) -> None:
         self._config = config
         self._queue = queue
         self._pool = pool
         self._context_builder = context_builder
         self._personas = personas
+        self._stop_signal = stop_signal
 
         # Round synchronization state (reset per round)
         self._round_event: asyncio.Event = asyncio.Event()
@@ -79,6 +82,13 @@ class RoundController:
     def round_states(self) -> list[RoundState]:
         """Completed round states — inspectable for convergence/debugging."""
         return list(self._round_states)
+
+    @property
+    def stop_reason(self) -> str | None:
+        """Why the simulation stopped, or None if no stop_signal was injected."""
+        if self._stop_signal is None:
+            return None
+        return self._stop_signal.stop_reason
 
     # ------------------------------------------------------------------
     # Result callback (passed to WorkerPool)
@@ -367,6 +377,9 @@ class RoundController:
     def _should_stop(self, state: RoundState) -> bool:
         """Check whether the simulation should stop early.
 
-        Stub — returns False. S05 will replace with convergence detection.
+        Delegates to the injected StopSignal if present. When no
+        stop_signal is provided (backward-compatible default), returns False.
         """
+        if self._stop_signal is not None:
+            return self._stop_signal.should_stop(state)
         return False
