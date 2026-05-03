@@ -12,6 +12,76 @@ from mirrorfish.providers.base import LLMProvider, LLMResponse, ProviderError
 if TYPE_CHECKING:
     from mirrorfish.models import AgentTask
 
+# Default valid research JSON — used when agent_id is 'research_agent'.
+# Provides plausible Austin TX demographic archetype clusters.
+_DEFAULT_RESEARCH_JSON = json.dumps(
+    {
+        "location": "Austin, TX",
+        "domain": "Technology",
+        "population_description": "Austin metro area population of approximately 1.02 million with "
+        "a young, educated, tech-industry-heavy demographic profile.",
+        "clusters": [
+            {
+                "name": "Tech Professionals",
+                "description": "Young professionals working in Austin's growing tech sector, "
+                "typically well-educated with progressive views.",
+                "frequency": 0.35,
+                "traits": [
+                    {
+                        "trait_name": "age_group",
+                        "values": ["25-34", "35-44", "18-24"],
+                        "weights": [0.5, 0.35, 0.15],
+                    },
+                    {
+                        "trait_name": "income_bracket",
+                        "values": ["high", "upper-middle", "middle"],
+                        "weights": [0.4, 0.45, 0.15],
+                    },
+                ],
+            },
+            {
+                "name": "University Community",
+                "description": "Students and faculty associated with the University of Texas "
+                "and other local institutions.",
+                "frequency": 0.25,
+                "traits": [
+                    {
+                        "trait_name": "age_group",
+                        "values": ["18-24", "25-34", "35-44"],
+                        "weights": [0.6, 0.25, 0.15],
+                    },
+                    {
+                        "trait_name": "income_bracket",
+                        "values": ["low", "middle", "upper-middle"],
+                        "weights": [0.5, 0.35, 0.15],
+                    },
+                ],
+            },
+            {
+                "name": "Established Residents",
+                "description": "Long-term Austin residents with diverse backgrounds, "
+                "moderate to conservative views on growth and development.",
+                "frequency": 0.40,
+                "traits": [
+                    {
+                        "trait_name": "age_group",
+                        "values": ["45-54", "55-64", "35-44"],
+                        "weights": [0.4, 0.35, 0.25],
+                    },
+                    {
+                        "trait_name": "income_bracket",
+                        "values": ["middle", "upper-middle", "high"],
+                        "weights": [0.45, 0.35, 0.2],
+                    },
+                ],
+            },
+        ],
+        "methodology_notes": "Distributions derived from Census Bureau ACS data, BLS employment "
+        "statistics, and local election data for Travis County. "
+        "Archetype clusters represent simplifications of continuous distributions.",
+    }
+)
+
 # Default valid seed JSON — used when no custom response_content is configured
 # and the requesting agent is seed_agent. Enables `--provider mock` for CLI testing.
 _DEFAULT_SEED_JSON = json.dumps(
@@ -97,6 +167,9 @@ class MockProvider(LLMProvider):
         elif task.work_item.agent_id == "seed_agent":
             # Return valid seed JSON for SeedAgent so CLI --provider mock works end-to-end
             content = _DEFAULT_SEED_JSON
+        elif task.work_item.agent_id == "research_agent":
+            # Return valid distribution JSON for ResearchAgent
+            content = _DEFAULT_RESEARCH_JSON
         else:
             content = (
                 f"mock_response:agent={task.work_item.agent_id},round={task.work_item.round_number}"

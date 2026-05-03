@@ -31,6 +31,8 @@ def cli():
 def run(prompt, prompt_opt, provider, output_dir):
     """Run a simulation with the given prompt."""
     from mirrorfish.config import SimulationConfig
+    from mirrorfish.pipeline.research_agent import ResearchAgent, ResearchParseError
+    from mirrorfish.pipeline.search import MockSearchProvider
     from mirrorfish.pipeline.seed_agent import SeedAgent, SeedParseError
     from mirrorfish.providers import get_provider
     from mirrorfish.providers.base import ProviderError
@@ -59,7 +61,7 @@ def run(prompt, prompt_opt, provider, output_dir):
     # Run seed generation
     seed_agent = SeedAgent(llm_provider, config)
     try:
-        asyncio.run(seed_agent.generate_from_prompt(effective_prompt))
+        seed_doc = asyncio.run(seed_agent.generate_from_prompt(effective_prompt))
     except ProviderError as exc:
         click.secho(f"Provider error: {exc}", fg="red", err=True)
         sys.exit(1)
@@ -69,6 +71,21 @@ def run(prompt, prompt_opt, provider, output_dir):
 
     seed_path = f"{config.output_dir}/seed.md"
     click.secho(f"✓ Seed generated: {seed_path}", fg="green")
+
+    # Run research agent
+    search_provider = MockSearchProvider()
+    research_agent = ResearchAgent(llm_provider, search_provider, config)
+    try:
+        asyncio.run(research_agent.research_location(seed_doc))
+    except ProviderError as exc:
+        click.secho(f"Provider error during research: {exc}", fg="red", err=True)
+        sys.exit(1)
+    except ResearchParseError as exc:
+        click.secho(f"Failed to parse research response: {exc}", fg="red", err=True)
+        sys.exit(1)
+
+    dist_path = f"{config.output_dir}/distribution-params.md"
+    click.secho(f"✓ Distribution parameters generated: {dist_path}", fg="green")
 
 
 @cli.command()
