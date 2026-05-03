@@ -1,5 +1,6 @@
 """Report subpackage — simulation reporting and output."""
 
+from mirrorfish.report.report_agent import ReportAgent
 from mirrorfish.report.schemas import (
     CausalChain,
     DivergencePoint,
@@ -11,5 +12,6 @@ __all__ = [
     "CausalChain",
     "DivergencePoint",
     "PredictionReport",
+    "ReportAgent",
     "ScenarioResult",
 ]
