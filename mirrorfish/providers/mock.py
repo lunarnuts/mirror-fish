@@ -170,6 +170,9 @@ class MockProvider(LLMProvider):
         elif task.work_item.agent_id == "research_agent":
             # Return valid distribution JSON for ResearchAgent
             content = _DEFAULT_RESEARCH_JSON
+        elif task.work_item.agent_id == "persona_generator":
+            # Return valid crowd persona JSON array for PersonaGenerator
+            content = self._generate_persona_response(task)
         else:
             content = (
                 f"mock_response:agent={task.work_item.agent_id},round={task.work_item.round_number}"
@@ -194,3 +197,22 @@ class MockProvider(LLMProvider):
 
     async def health_check(self) -> bool:
         return True
+
+    def _generate_persona_response(self, task: "AgentTask") -> str:
+        """Generate valid crowd persona JSON for PersonaGenerator calls."""
+        count = task.work_item.payload.get("count", 3)
+        cluster = task.work_item.payload.get("cluster", "Default")
+        personas = []
+        for i in range(count):
+            personas.append(
+                {
+                    "name": f"{cluster} Agent {i + 1}",
+                    "background": (
+                        f"A representative member of the {cluster} archetype. "
+                        f"Lives in the local area with typical demographic profile "
+                        f"matching the cluster distributions."
+                    ),
+                    "traits": ["engaged", "community-oriented"],
+                }
+            )
+        return json.dumps(personas)

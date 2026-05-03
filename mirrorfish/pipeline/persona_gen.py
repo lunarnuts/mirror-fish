@@ -1,0 +1,411 @@
+"""Persona generation — orchestrates key/crowd persona synthesis and file output.
+
+Takes a SeedDocument + DistributionParams, extracts key agent personas via
+EntityExtractor, generates crowd persona backgrounds via LLM, builds the
+RelationshipGraph, and writes output files.
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+from pathlib import Path
+
+from pydantic import BaseModel, Field
+
+from mirrorfish.config import SimulationConfig
+from mirrorfish.models import AgentPersona, AgentTask, WorkItem
+from mirrorfish.pipeline.distributions import ArchetypeCluster, DistributionParams
+from mirrorfish.pipeline.extraction import EntityExtractor, slugify
+from mirrorfish.pipeline.graph import RelationshipGraph
+from mirrorfish.pipeline.seed_schema import SeedDocument
+from mirrorfish.providers.base import LLMProvider
+
+logger = logging.getLogger(__name__)
+
+
+# ---------------------------------------------------------------------------
+# Exceptions
+# ---------------------------------------------------------------------------
+
+
+class PersonaParseError(Exception):
+    """Raised when crowd persona LLM response cannot be parsed after retry."""
+
+    def __init__(self, message: str, *, raw_content: str) -> None:
+        super().__init__(message)
+        self.raw_content = raw_content
+
+
+# ---------------------------------------------------------------------------
+# Result model
+# ---------------------------------------------------------------------------
+
+
+class PersonaResult(BaseModel):
+    """Complete output of the persona generation pipeline."""
+
+    model_config = {"arbitrary_types_allowed": True}
+
+    key_personas: list[AgentPersona]
+    crowd_personas: list[AgentPersona]
+    persona_registry: dict[str, AgentPersona]
+
+    _graph: RelationshipGraph | None = None
+
+    @property
+    def graph(self) -> RelationshipGraph | None:
+        return self._graph
+
+    def set_graph(self, graph: RelationshipGraph) -> None:
+        self._graph = graph
+
+
+# ---------------------------------------------------------------------------
+# PersonaGenerator
+# ---------------------------------------------------------------------------
+
+_CROWD_SYSTEM_PROMPT = """\
+You are a demographic persona generator. Given an archetype cluster description \
+and trait distributions, generate realistic persona backgrounds for crowd agents \
+in a simulation. Return ONLY a JSON array of objects, each with:
+- "name": a realistic full name
+- "background": 2-3 sentences describing their demographics, occupation, and perspective
+- "traits": array of trait strings derived from the cluster's trait distributions
+
+Return valid JSON only — no markdown, no explanation.
+"""
+
+
+class PersonaGenerator:
+    """Orchestrates persona generation: key agents from seed, crowd from LLM.
+
+    Follows the pipeline agent pattern (MEM041): constructs synthetic WorkItem
+    with agent_id='persona_generator', calls provider.generate(), parses JSON
+    response. Single retry with error context on parse failure.
+    """
+
+    def __init__(self, provider: LLMProvider, config: SimulationConfig) -> None:
+        self._provider = provider
+        self._config = config
+
+    async def generate(
+        self, seed: SeedDocument, distributions: DistributionParams
+    ) -> PersonaResult:
+        """Generate key + crowd personas and build the relationship graph.
+
+        Args:
+            seed: The scenario seed document with entities/relationships.
+            distributions: Archetype clusters with frequency weights.
+
+        Returns:
+            PersonaResult with all personas, registry, and connected graph.
+
+        Raises:
+            PersonaParseError: If crowd persona LLM response fails after retry.
+            ProviderError: If the underlying LLM provider fails.
+        """
+        logger.info(
+            "Persona generation started: key_agent_count=%d, crowd_agent_count=%d",
+            self._config.key_agent_count,
+            self._config.crowd_agent_count,
+        )
+
+        # 1. Extract key agent personas from seed entities
+        extractor = EntityExtractor(self._config)
+        key_personas = extractor.extract_key_agents(seed)
+
+        # 2. Generate crowd personas from archetype clusters
+        crowd_personas = await self._generate_crowd_personas(distributions)
+
+        # 3. Build relationship graph
+        key_ids = [p.id for p in key_personas]
+        crowd_ids = [p.id for p in crowd_personas]
+        seed_relationships = extractor.extract_relationships(seed, key_ids)
+
+        graph = RelationshipGraph()
+        graph.build_from_agents(key_ids, crowd_ids, seed_relationships)
+        graph.validate_connectivity()
+
+        # 4. Build registry
+        all_personas = key_personas + crowd_personas
+        registry: dict[str, AgentPersona] = {p.id: p for p in all_personas}
+
+        # 5. Assemble result
+        result = PersonaResult(
+            key_personas=key_personas,
+            crowd_personas=crowd_personas,
+            persona_registry=registry,
+        )
+        result.set_graph(graph)
+
+        logger.info(
+            "Persona generation complete: %d key agents, %d crowd agents, %d total",
+            len(key_personas),
+            len(crowd_personas),
+            len(registry),
+        )
+        return result
+
+    async def _generate_crowd_personas(
+        self, distributions: DistributionParams
+    ) -> list[AgentPersona]:
+        """Generate crowd personas by calling LLM for each cluster."""
+        crowd_personas: list[AgentPersona] = []
+
+        if not distributions.clusters:
+            logger.warning("No archetype clusters — skipping crowd generation")
+            return crowd_personas
+
+        # Compute allocation per cluster proportional to frequency
+        allocations = self._compute_cluster_allocations(distributions.clusters)
+
+        for cluster, count in zip(distributions.clusters, allocations):
+            if count == 0:
+                continue
+
+            cluster_slug = slugify(cluster.name)
+            personas = await self._generate_cluster_personas(cluster, cluster_slug, count)
+            crowd_personas.extend(personas)
+
+        return crowd_personas
+
+    def _compute_cluster_allocations(
+        self, clusters: list[ArchetypeCluster]
+    ) -> list[int]:
+        """Allocate crowd_agent_count across clusters by frequency.
+
+        Uses rounding, then adjusts to ensure total matches crowd_agent_count.
+        """
+        total = self._config.crowd_agent_count
+        raw = [cluster.frequency * total for cluster in clusters]
+        allocations = [round(r) for r in raw]
+
+        # Adjust for rounding drift — add/remove from largest cluster
+        diff = total - sum(allocations)
+        if diff != 0:
+            # Find cluster with largest fractional part for adjustment
+            largest_idx = max(range(len(clusters)), key=lambda i: raw[i] - allocations[i])
+            allocations[largest_idx] += diff
+
+        return allocations
+
+    async def _generate_cluster_personas(
+        self,
+        cluster: ArchetypeCluster,
+        cluster_slug: str,
+        count: int,
+    ) -> list[AgentPersona]:
+        """Call LLM to generate persona backgrounds for one cluster."""
+        # Build context prompt describing the cluster
+        traits_desc = ""
+        for trait in cluster.traits:
+            values_str = ", ".join(
+                f"{v} ({w:.0%})" for v, w in zip(trait.values, trait.weights)
+            )
+            traits_desc += f"- {trait.trait_name}: {values_str}\n"
+
+        context = (
+            f"Generate {count} realistic crowd agent personas for the "
+            f"'{cluster.name}' archetype cluster.\n\n"
+            f"Description: {cluster.description}\n\n"
+            f"Trait distributions:\n{traits_desc}\n"
+            f"Return a JSON array with exactly {count} objects."
+        )
+
+        work_item = WorkItem(
+            id=f"crowd-gen-{cluster_slug}",
+            agent_id="persona_generator",
+            round_number=0,
+            task_type="crowd",
+            payload={"cluster": cluster.name, "count": count},
+        )
+
+        task = AgentTask(
+            work_item=work_item,
+            context=context,
+            system_prompt=_CROWD_SYSTEM_PROMPT,
+        )
+
+        response = await self._provider.generate(task)
+
+        # Attempt parse
+        personas = self._try_parse_crowd(response.content, cluster_slug, count)
+        if personas is not None:
+            return personas
+
+        # Retry once with error context (MEM041 pattern)
+        logger.warning(
+            "First crowd parse failed for cluster '%s', retrying", cluster.name
+        )
+        parse_error = self._get_parse_error(response.content)
+
+        retry_context = (
+            f"{context}\n\n---\n\n"
+            f"Your previous response could not be parsed: {parse_error}\n"
+            f"Please return ONLY a valid JSON array. No markdown fences.\n\n"
+            f"Previous response (truncated):\n{response.content[:300]}"
+        )
+
+        retry_task = AgentTask(
+            work_item=work_item,
+            context=retry_context,
+            system_prompt=_CROWD_SYSTEM_PROMPT,
+        )
+
+        retry_response = await self._provider.generate(retry_task)
+        personas = self._try_parse_crowd(retry_response.content, cluster_slug, count)
+
+        if personas is not None:
+            return personas
+
+        # Both attempts failed
+        snippet = retry_response.content[:200]
+        logger.error(
+            "Crowd persona parse failure after retry for cluster '%s'. Snippet: %s",
+            cluster.name,
+            snippet,
+        )
+        raise PersonaParseError(
+            f"Failed to parse crowd personas for cluster '{cluster.name}' after retry: {snippet}",
+            raw_content=retry_response.content,
+        )
+
+    def _try_parse_crowd(
+        self, content: str, cluster_slug: str, expected_count: int
+    ) -> list[AgentPersona] | None:
+        """Attempt to parse LLM response as a JSON array of crowd personas."""
+        try:
+            cleaned = self._strip_fences(content)
+            data = json.loads(cleaned)
+
+            if not isinstance(data, list):
+                logger.debug("Expected array, got %s", type(data).__name__)
+                return None
+
+            personas: list[AgentPersona] = []
+            for i, item in enumerate(data):
+                agent_id = f"{cluster_slug}-{i}"
+                persona = AgentPersona(
+                    id=agent_id,
+                    name=item.get("name", f"Agent {agent_id}"),
+                    role=f"crowd-{cluster_slug}",
+                    background=item.get("background", ""),
+                    traits=item.get("traits", []),
+                    initial_opinion=None,
+                )
+                personas.append(persona)
+
+            return personas
+        except (json.JSONDecodeError, ValueError, TypeError, KeyError) as exc:
+            logger.debug("Crowd parse attempt failed: %s", exc)
+            return None
+
+    @staticmethod
+    def _strip_fences(content: str) -> str:
+        """Strip markdown code fences if present."""
+        cleaned = content.strip()
+        if cleaned.startswith("```"):
+            # Remove opening fence line
+            cleaned = cleaned.split("\n", 1)[1] if "\n" in cleaned else cleaned[3:]
+            # Remove closing fence
+            if cleaned.endswith("```"):
+                cleaned = cleaned[:-3].rstrip()
+        return cleaned
+
+    @staticmethod
+    def _get_parse_error(content: str) -> str:
+        """Get a descriptive parse error for retry prompting."""
+        try:
+            cleaned = content.strip()
+            if cleaned.startswith("```"):
+                cleaned = cleaned.split("\n", 1)[1] if "\n" in cleaned else cleaned[3:]
+                if cleaned.endswith("```"):
+                    cleaned = cleaned[:-3].rstrip()
+            json.loads(cleaned)
+            return "Valid JSON but not in the expected array format."
+        except json.JSONDecodeError as exc:
+            return f"JSON parse error: {exc}"
+
+    def write_output(self, result: PersonaResult, output_dir: str) -> None:
+        """Write all persona output files.
+
+        Creates:
+          - {output_dir}/personas/{agent_id}.md for each key agent
+          - {output_dir}/crowd-archetypes.md summarizing crowd clusters
+          - {output_dir}/relationship-graph.md via graph.to_markdown()
+        """
+        out = Path(output_dir)
+        personas_dir = out / "personas"
+        personas_dir.mkdir(parents=True, exist_ok=True)
+
+        # Write key agent persona markdown files
+        for persona in result.key_personas:
+            persona_path = personas_dir / f"{persona.id}.md"
+            persona_path.write_text(
+                self._render_persona_md(persona), encoding="utf-8"
+            )
+
+        # Write crowd archetypes summary
+        archetypes_path = out / "crowd-archetypes.md"
+        archetypes_path.write_text(
+            self._render_crowd_archetypes_md(result.crowd_personas),
+            encoding="utf-8",
+        )
+
+        # Write relationship graph
+        if result.graph is not None:
+            graph_path = out / "relationship-graph.md"
+            graph_path.write_text(result.graph.to_markdown(), encoding="utf-8")
+
+        logger.info(
+            "Output written: %d persona MDs, crowd-archetypes.md, relationship-graph.md",
+            len(result.key_personas),
+        )
+
+    @staticmethod
+    def _render_persona_md(persona: AgentPersona) -> str:
+        """Render a single persona as markdown."""
+        lines = [
+            f"# {persona.name}",
+            "",
+            f"**ID:** {persona.id}",
+            f"**Role:** {persona.role}",
+            "",
+            "## Background",
+            "",
+            persona.background,
+            "",
+        ]
+        if persona.traits:
+            lines.append("## Traits")
+            lines.append("")
+            for trait in persona.traits:
+                lines.append(f"- {trait}")
+            lines.append("")
+        return "\n".join(lines)
+
+    @staticmethod
+    def _render_crowd_archetypes_md(crowd_personas: list[AgentPersona]) -> str:
+        """Render crowd archetypes summary markdown."""
+        lines = [
+            "# Crowd Archetypes",
+            "",
+        ]
+
+        # Group by role (which encodes cluster)
+        clusters: dict[str, list[AgentPersona]] = {}
+        for p in crowd_personas:
+            clusters.setdefault(p.role, []).append(p)
+
+        for role, members in sorted(clusters.items()):
+            cluster_name = role.replace("crowd-", "").replace("-", " ").title()
+            lines.append(f"## {cluster_name} ({len(members)} agents)")
+            lines.append("")
+            for member in members[:5]:  # Show first 5 as examples
+                lines.append(f"- **{member.name}** ({member.id}): {member.background[:80]}...")
+            if len(members) > 5:
+                lines.append(f"- ... and {len(members) - 5} more")
+            lines.append("")
+
+        return "\n".join(lines)
