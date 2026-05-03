@@ -1,0 +1,383 @@
+"""Daemon process manager and signal-aware simulation entry point.
+
+DaemonManager launches the simulation as a detached subprocess
+(start_new_session=True) that survives terminal close. The daemon_main
+function is the subprocess entry point — it composes the engine components,
+handles SIGTERM/SIGINT for graceful shutdown, and checkpoints per round.
+
+Run as: python -m mirrorfish.lifecycle.daemon --config-path <path> --personas-path <path>
+"""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import logging
+import os
+import signal
+import subprocess
+import sys
+import time
+from pathlib import Path
+from threading import Event as ThreadingEvent
+from typing import TYPE_CHECKING
+
+from mirrorfish.lifecycle.checkpoint import CheckpointManager
+from mirrorfish.lifecycle.stream import CLIStreamer
+
+if TYPE_CHECKING:
+    from mirrorfish.config import SimulationConfig
+    from mirrorfish.models import AgentPersona
+
+logger = logging.getLogger(__name__)
+
+PID_FILE = ".mirrorfish.pid"
+STDOUT_LOG = ".daemon.stdout.log"
+STDERR_LOG = ".daemon.stderr.log"
+
+
+class DaemonManager:
+    """Launches, monitors, and stops the daemon simulation subprocess.
+
+    The daemon is spawned via `python -m mirrorfish.lifecycle.daemon`
+    with start_new_session=True so it survives terminal close.
+    Config and personas are serialized to JSON files before launch.
+    """
+
+    def __init__(self, output_dir: Path) -> None:
+        self.output_dir = Path(output_dir)
+        self._pid_path = self.output_dir / PID_FILE
+
+    def launch(self, config: "SimulationConfig", personas: dict[str, "AgentPersona"]) -> int:
+        """Serialize config/personas to disk and spawn daemon subprocess.
+
+        Returns the PID of the launched daemon process.
+        """
+        self.output_dir.mkdir(parents=True, exist_ok=True)
+
+        # Serialize config and personas to JSON for subprocess to load
+        config_path = self.output_dir / ".daemon_config.json"
+        personas_path = self.output_dir / ".daemon_personas.json"
+
+        config_path.write_text(
+            config.model_dump_json(indent=2), encoding="utf-8"
+        )
+        personas_dict = {k: v.model_dump(mode="json") for k, v in personas.items()}
+        personas_path.write_text(
+            json.dumps(personas_dict, indent=2), encoding="utf-8"
+        )
+
+        # Open log files for stdout/stderr
+        stdout_log = open(self.output_dir / STDOUT_LOG, "a", encoding="utf-8")
+        stderr_log = open(self.output_dir / STDERR_LOG, "a", encoding="utf-8")
+
+        # Spawn daemon subprocess
+        proc = subprocess.Popen(
+            [
+                sys.executable,
+                "-m",
+                "mirrorfish.lifecycle.daemon",
+                "--config-path",
+                str(config_path),
+                "--personas-path",
+                str(personas_path),
+            ],
+            start_new_session=True,
+            stdout=stdout_log,
+            stderr=stderr_log,
+            cwd=str(self.output_dir.parent) if self.output_dir.parent.exists() else None,
+        )
+
+        # Write PID file
+        self._pid_path.write_text(str(proc.pid), encoding="utf-8")
+
+        logger.info("Daemon launched: PID=%d, output_dir=%s", proc.pid, self.output_dir)
+        return proc.pid
+
+    def is_running(self) -> bool:
+        """Check if the daemon process is alive by probing with signal 0."""
+        pid = self.get_pid()
+        if pid is None:
+            return False
+        try:
+            os.kill(pid, 0)
+            return True
+        except (OSError, ProcessLookupError):
+            return False
+
+    def stop(self) -> None:
+        """Stop the daemon process gracefully.
+
+        Sends SIGTERM, waits up to 5 seconds, then escalates to SIGKILL.
+        No-op if the process is already stopped.
+        """
+        pid = self.get_pid()
+        if pid is None:
+            return
+
+        # Check if actually running
+        try:
+            os.kill(pid, 0)
+        except (OSError, ProcessLookupError):
+            # Already dead — clean up PID file
+            self._pid_path.unlink(missing_ok=True)
+            return
+
+        # Send SIGTERM for graceful shutdown
+        try:
+            os.kill(pid, signal.SIGTERM)
+        except (OSError, ProcessLookupError):
+            self._pid_path.unlink(missing_ok=True)
+            return
+
+        # Wait up to 5 seconds for process to exit
+        deadline = time.time() + 5.0
+        while time.time() < deadline:
+            try:
+                os.kill(pid, 0)
+                time.sleep(0.1)
+            except (OSError, ProcessLookupError):
+                # Process exited
+                self._pid_path.unlink(missing_ok=True)
+                return
+
+        # Escalate to SIGKILL
+        try:
+            os.kill(pid, signal.SIGKILL)
+        except (OSError, ProcessLookupError):
+            pass
+
+        self._pid_path.unlink(missing_ok=True)
+
+    def get_pid(self) -> int | None:
+        """Read PID from the PID file, or None if absent/invalid."""
+        try:
+            text = self._pid_path.read_text(encoding="utf-8").strip()
+            return int(text)
+        except (FileNotFoundError, ValueError):
+            return None
+
+
+# ---------------------------------------------------------------------------
+# Daemon entry point (runs inside the spawned subprocess)
+# ---------------------------------------------------------------------------
+
+_shutdown_event = ThreadingEvent()
+
+
+def _signal_handler(signum: int, frame: object) -> None:
+    """Handle SIGTERM/SIGINT by setting the shutdown event."""
+    _shutdown_event.set()
+
+
+async def _daemon_main(config_path: str, personas_path: str) -> None:
+    """Daemon simulation loop with signal handling and checkpointing.
+
+    This is the actual daemon code that runs inside the detached subprocess.
+    """
+    from mirrorfish.config import SimulationConfig
+    from mirrorfish.engine.context_builder import ContextBuilder
+    from mirrorfish.engine.pool import WorkerPool
+    from mirrorfish.engine.queue import GlobalQueue
+    from mirrorfish.engine.round_controller import RoundController
+    from mirrorfish.models import AgentPersona
+    from mirrorfish.providers import get_provider
+
+    # Install signal handlers
+    signal.signal(signal.SIGTERM, _signal_handler)
+    signal.signal(signal.SIGINT, _signal_handler)
+    # Ignore SIGHUP (terminal hangup)
+    signal.signal(signal.SIGHUP, signal.SIG_IGN)
+
+    # Load config and personas from JSON
+    try:
+        config_data = json.loads(Path(config_path).read_text(encoding="utf-8"))
+        config = SimulationConfig.model_validate(config_data)
+    except Exception as e:
+        # Write error to stderr and exit
+        print(f"Failed to load config: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    try:
+        personas_data = json.loads(Path(personas_path).read_text(encoding="utf-8"))
+        personas = {k: AgentPersona.model_validate(v) for k, v in personas_data.items()}
+    except Exception as e:
+        print(f"Failed to load personas: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    output_dir = Path(config.output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    # Write PID file from daemon side (authoritative — subprocess knows its own PID)
+    pid_path = output_dir / PID_FILE
+    pid_path.write_text(str(os.getpid()), encoding="utf-8")
+
+    # Set up components
+    checkpoint_mgr = CheckpointManager(output_dir)
+    streamer = CLIStreamer(output_dir)
+    provider = get_provider(config)
+    queue = GlobalQueue()
+
+    context_builder = ContextBuilder(
+        persona_registry=personas,
+        world_state="Simulation topic: round-based opinion dynamics",
+        key_agent_ids=list(personas.keys())[: config.key_agent_count],
+        all_agent_ids=list(personas.keys()),
+    )
+
+    controller = RoundController(
+        config=config,
+        queue=queue,
+        pool=None,  # type: ignore[arg-type] — pool set below after callback available
+        context_builder=context_builder,
+        personas=personas,
+    )
+
+    pool = WorkerPool(
+        config=config,
+        queue=queue,
+        provider=provider,
+        task_resolver=context_builder.build_task,
+        result_callback=controller.result_callback,
+    )
+    # Patch pool onto controller (circular dependency resolved)
+    controller._pool = pool
+
+    # Determine starting round (resume from checkpoint if available)
+    start_round = 1
+    checkpoint = checkpoint_mgr.load()
+    if checkpoint is not None:
+        start_round = checkpoint.last_completed_round + 1
+        streamer.emit("resumed", last_completed_round=checkpoint.last_completed_round)
+        logger.info("Resuming from checkpoint: round %d", start_round)
+
+    simulation_id = f"sim-{int(time.time())}"
+
+    try:
+        # Start the pool
+        await pool.start()
+
+        for round_number in range(start_round, config.max_rounds + 1):
+            # Check shutdown signal before starting round
+            if _shutdown_event.is_set():
+                streamer.emit("shutdown", message="Received shutdown signal")
+                # Save checkpoint at current state
+                if controller.round_states:
+                    checkpoint_mgr.save(
+                        round_states=controller.round_states,
+                        config=config,
+                        simulation_id=simulation_id,
+                        total_rounds=config.max_rounds,
+                    )
+                break
+
+            # Emit round_start
+            streamer.emit("round_start", round=round_number, total=config.max_rounds)
+
+            # Execute round with timeout
+            try:
+                state = await asyncio.wait_for(
+                    controller.run_round(round_number),
+                    timeout=60.0,
+                )
+            except asyncio.TimeoutError:
+                streamer.emit(
+                    "error",
+                    message=f"Round {round_number} timed out",
+                    recoverable=False,
+                )
+                # Save checkpoint and exit
+                if controller.round_states:
+                    checkpoint_mgr.save(
+                        round_states=controller.round_states,
+                        config=config,
+                        simulation_id=simulation_id,
+                        total_rounds=config.max_rounds,
+                    )
+                break
+            except Exception as e:
+                streamer.emit(
+                    "error",
+                    message=f"Round {round_number} failed: {e}",
+                    recoverable=False,
+                )
+                if controller.round_states:
+                    checkpoint_mgr.save(
+                        round_states=controller.round_states,
+                        config=config,
+                        simulation_id=simulation_id,
+                        total_rounds=config.max_rounds,
+                    )
+                break
+
+            # Emit round_complete
+            streamer.emit(
+                "round_complete",
+                round=round_number,
+                total=config.max_rounds,
+                tasks_completed=state.completed_tasks,
+            )
+
+            # Checkpoint after every round
+            checkpoint_mgr.save(
+                round_states=controller.round_states,
+                config=config,
+                simulation_id=simulation_id,
+                total_rounds=config.max_rounds,
+            )
+
+            # Check if should stop (convergence or round cap via stop_signal)
+            if controller.stop_reason:
+                streamer.emit(
+                    "simulation_complete",
+                    reason=controller.stop_reason,
+                    rounds_completed=round_number,
+                )
+                checkpoint_mgr.clear()
+                break
+
+            # Check shutdown again after round
+            if _shutdown_event.is_set():
+                streamer.emit("shutdown", message="Received shutdown signal after round")
+                break
+        else:
+            # Natural completion — all rounds done
+            streamer.emit(
+                "simulation_complete",
+                reason="all_rounds_completed",
+                rounds_completed=config.max_rounds,
+            )
+            checkpoint_mgr.clear()
+
+    except Exception as e:
+        streamer.emit("error", message=f"Unexpected error: {e}", recoverable=False)
+        logger.exception("Daemon crashed")
+    finally:
+        # Stop pool
+        try:
+            await pool.stop()
+        except Exception:
+            pass
+        # Remove PID file on clean exit
+        pid_path.unlink(missing_ok=True)
+
+
+def daemon_main() -> None:
+    """Parse CLI arguments and run the async daemon loop."""
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Mirrorfish simulation daemon")
+    parser.add_argument("--config-path", required=True, help="Path to config JSON")
+    parser.add_argument("--personas-path", required=True, help="Path to personas JSON")
+    args = parser.parse_args()
+
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+    )
+
+    asyncio.run(_daemon_main(args.config_path, args.personas_path))
+
+
+if __name__ == "__main__":
+    daemon_main()
