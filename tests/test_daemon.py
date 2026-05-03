@@ -18,6 +18,10 @@ from mirrorfish.lifecycle.daemon import DaemonManager, PID_FILE
 from mirrorfish.lifecycle.stream import CLIStreamer
 from mirrorfish.models import AgentPersona, Opinion
 
+# Ensure subprocess can find mirrorfish package regardless of which python is running
+PROJECT_ROOT = str(Path(__file__).resolve().parent.parent)
+_SUBPROCESS_ENV = {**os.environ, "PYTHONPATH": PROJECT_ROOT + os.pathsep + os.environ.get("PYTHONPATH", "")}
+
 
 @pytest.fixture
 def output_dir(tmp_path: Path) -> Path:
@@ -200,6 +204,7 @@ class TestDaemonMainSubprocess:
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
             cwd=str(tmp_path),
+            env=_SUBPROCESS_ENV,
         )
 
         # Wait for completion with timeout
@@ -248,6 +253,7 @@ class TestDaemonMainSubprocess:
             ],
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
+            env=_SUBPROCESS_ENV,
         )
 
         stdout, stderr = proc.communicate(timeout=10)
@@ -285,6 +291,7 @@ class TestDaemonMainSubprocess:
             ],
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
+            env=_SUBPROCESS_ENV,
         )
 
         # Wait for at least one event to appear (daemon is running)
