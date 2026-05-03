@@ -31,6 +31,7 @@ def cli():
 def run(prompt, prompt_opt, provider, output_dir):
     """Run a simulation with the given prompt."""
     from mirrorfish.config import SimulationConfig
+    from mirrorfish.pipeline.persona_gen import PersonaGenerator, PersonaParseError
     from mirrorfish.pipeline.research_agent import ResearchAgent, ResearchParseError
     from mirrorfish.pipeline.search import MockSearchProvider
     from mirrorfish.pipeline.seed_agent import SeedAgent, SeedParseError
@@ -76,7 +77,7 @@ def run(prompt, prompt_opt, provider, output_dir):
     search_provider = MockSearchProvider()
     research_agent = ResearchAgent(llm_provider, search_provider, config)
     try:
-        asyncio.run(research_agent.research_location(seed_doc))
+        dist_params = asyncio.run(research_agent.research_location(seed_doc))
     except ProviderError as exc:
         click.secho(f"Provider error during research: {exc}", fg="red", err=True)
         sys.exit(1)
@@ -86,6 +87,20 @@ def run(prompt, prompt_opt, provider, output_dir):
 
     dist_path = f"{config.output_dir}/distribution-params.md"
     click.secho(f"✓ Distribution parameters generated: {dist_path}", fg="green")
+
+    # Run persona generation
+    persona_gen = PersonaGenerator(llm_provider, config)
+    try:
+        persona_result = asyncio.run(persona_gen.generate(seed_doc, dist_params))
+        persona_gen.write_output(persona_result, config.output_dir)
+    except ProviderError as exc:
+        click.secho(f"Provider error during persona generation: {exc}", fg="red", err=True)
+        sys.exit(1)
+    except PersonaParseError as exc:
+        click.secho(f"Failed to parse persona response: {exc}", fg="red", err=True)
+        sys.exit(1)
+
+    click.secho(f"✓ Personas generated: {config.output_dir}/personas/", fg="green")
 
 
 @cli.command()
