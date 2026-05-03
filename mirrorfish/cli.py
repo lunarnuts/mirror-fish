@@ -1,5 +1,10 @@
 """Mirrorfish CLI entrypoint."""
 
+from __future__ import annotations
+
+import asyncio
+import sys
+
 import click
 
 
@@ -13,9 +18,57 @@ def cli():
 @cli.command()
 @click.argument("prompt", required=False)
 @click.option("--prompt", "-p", "prompt_opt", default=None, help="Simulation prompt text.")
-def run(prompt, prompt_opt):
+@click.option(
+    "--provider",
+    default=None,
+    help="LLM provider to use (mock, claude, openai). Defaults to config.",
+)
+@click.option(
+    "--output-dir",
+    default=None,
+    help="Output directory for generated files. Overrides config default.",
+)
+def run(prompt, prompt_opt, provider, output_dir):
     """Run a simulation with the given prompt."""
-    click.echo("Starting simulation...")
+    from mirrorfish.config import SimulationConfig
+    from mirrorfish.pipeline.seed_agent import SeedAgent, SeedParseError
+    from mirrorfish.providers import get_provider
+    from mirrorfish.providers.base import ProviderError
+
+    # Resolve effective prompt: positional arg takes precedence over --prompt option
+    effective_prompt = prompt or prompt_opt
+    if not effective_prompt:
+        click.secho("Error: No prompt provided. Pass a prompt as an argument or use --prompt.", fg="red", err=True)
+        sys.exit(1)
+
+    # Build config with overrides
+    config_kwargs: dict = {}
+    if provider:
+        config_kwargs["provider"] = provider
+    if output_dir:
+        config_kwargs["output_dir"] = output_dir
+    config = SimulationConfig(**config_kwargs)
+
+    # Resolve provider
+    try:
+        llm_provider = get_provider(config)
+    except ValueError as exc:
+        click.secho(f"Error: {exc}", fg="red", err=True)
+        sys.exit(1)
+
+    # Run seed generation
+    seed_agent = SeedAgent(llm_provider, config)
+    try:
+        asyncio.run(seed_agent.generate_from_prompt(effective_prompt))
+    except ProviderError as exc:
+        click.secho(f"Provider error: {exc}", fg="red", err=True)
+        sys.exit(1)
+    except SeedParseError as exc:
+        click.secho(f"Failed to parse LLM response: {exc}", fg="red", err=True)
+        sys.exit(1)
+
+    seed_path = f"{config.output_dir}/seed.md"
+    click.secho(f"✓ Seed generated: {seed_path}", fg="green")
 
 
 @cli.command()
