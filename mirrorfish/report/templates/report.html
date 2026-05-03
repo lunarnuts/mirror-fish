@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirrorfish Prediction Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <style>
+        :root { --bg: #1a1a2e; --surface: #16213e; --text: #e0e0e0; --accent: #4fc3f7; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); padding: 2rem; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { color: var(--accent); margin-bottom: 1rem; }
+        .summary { background: var(--surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .confidence { display: flex; gap: 1rem; margin-top: 1rem; }
+        .confidence span { padding: 0.25rem 0.75rem; border-radius: 4px; background: rgba(79, 195, 247, 0.15); }
+        .chart-container { background: var(--surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .agent-browser { background: var(--surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .agent-browser input { width: 100%; padding: 0.5rem; border-radius: 4px; border: 1px solid #444; background: var(--bg); color: var(--text); margin-bottom: 1rem; }
+        .agent-card { padding: 1rem; border: 1px solid #333; border-radius: 6px; margin-bottom: 0.5rem; }
+        .timeline { background: var(--surface); padding: 1.5rem; border-radius: 8px; }
+        .timeline-event { padding: 0.5rem 0; border-bottom: 1px solid #333; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Mirrorfish Prediction Report</h1>
+
+    <div class="summary">
+        <p>{{ report.prediction_summary }}</p>
+        <div class="confidence">
+            <span>Low: {{ "%.1f"|format(report.confidence_low * 100) }}%</span>
+            <span>Mid: {{ "%.1f"|format(report.confidence_mid * 100) }}%</span>
+            <span>High: {{ "%.1f"|format(report.confidence_high * 100) }}%</span>
+        </div>
+        {% if report.stop_reason %}
+        <p style="margin-top: 0.5rem; opacity: 0.7;">Stop reason: {{ report.stop_reason }} | Rounds: {{ report.total_rounds }}</p>
+        {% endif %}
+    </div>
+
+    <div class="chart-container">
+        <h2 style="margin-bottom: 1rem;">Opinion Evolution</h2>
+        <canvas id="opinionChart" height="300"></canvas>
+    </div>
+
+    <div class="timeline">
+        <h2 style="margin-bottom: 1rem;">Agent Interaction Timeline</h2>
+        {% for event in interaction_timeline %}
+        <div class="timeline-event">
+            <strong>Round {{ event.round }}:</strong> {{ event.agent_name }}
+            moved from "{{ event.from_position }}" → "{{ event.to_position }}"
+            (Δconf: {{ event.confidence_delta }})
+        </div>
+        {% endfor %}
+        {% if not interaction_timeline %}
+        <p style="opacity: 0.7;">No position changes recorded.</p>
+        {% endif %}
+    </div>
+
+    <div class="agent-browser" style="margin-top: 2rem;">
+        <h2 style="margin-bottom: 1rem;">Agent Browser</h2>
+        <input type="text" id="agentSearch" placeholder="Search agents by name, role, or trait..." oninput="filterAgents()">
+        <div id="agentList">
+            {% for agent in agents %}
+            <div class="agent-card" data-search="{{ agent.name|lower }} {{ agent.role|lower }} {{ agent.traits|join(' ')|lower }}">
+                <strong>{{ agent.name }}</strong> — {{ agent.role }}
+                <br><small>{{ agent.background }}</small>
+                <br><small>Traits: {{ agent.traits|join(', ') }}</small>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<script>
+// Data injected from Python via Jinja2 |tojson filter
+const opinionEvolution = {{ opinion_evolution_json }};
+const agentsData = {{ agents_json }};
+const timelineData = {{ interaction_timeline_json }};
+
+// Opinion evolution chart
+(function() {
+    const ctx = document.getElementById('opinionChart');
+    if (!ctx || opinionEvolution.length === 0) return;
+
+    // Build datasets: one line per agent showing confidence over rounds
+    const agentIds = Object.keys(opinionEvolution[0].opinions || {});
+    const colors = ['#4fc3f7', '#ff7043', '#66bb6a', '#ab47bc', '#ffa726', '#26c6da', '#ec407a', '#8d6e63'];
+
+    const datasets = agentIds.map((id, i) => ({
+        label: (agentsData.find(a => a.id === id) || {}).name || id,
+        data: opinionEvolution.map(r => (r.opinions[id] || {}).confidence || 0),
+        borderColor: colors[i % colors.length],
+        backgroundColor: 'transparent',
+        tension: 0.3,
+    }));
+
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: opinionEvolution.map(r => 'Round ' + r.round),
+            datasets: datasets,
+        },
+        options: {
+            responsive: true,
+            plugins: { legend: { labels: { color: '#e0e0e0' } } },
+            scales: {
+                x: { ticks: { color: '#aaa' }, grid: { color: '#333' } },
+                y: { min: 0, max: 1, ticks: { color: '#aaa' }, grid: { color: '#333' } },
+            },
+        },
+    });
+})();
+
+// Agent search filter
+function filterAgents() {
+    const q = document.getElementById('agentSearch').value.toLowerCase();
+    document.querySelectorAll('.agent-card').forEach(card => {
+        card.style.display = card.dataset.search.includes(q) ? '' : 'none';
+    });
+}
+</script>
+</body>
+</html>
