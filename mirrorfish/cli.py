@@ -346,9 +346,139 @@ def _print_event(event: dict) -> None:
 
 @cli.command()
 @click.argument("agent_name")
-def chat(agent_name):
+@click.option(
+    "--output-dir",
+    default=None,
+    help="Output directory of the simulation to inspect.",
+)
+@click.option(
+    "--provider",
+    default=None,
+    help="LLM provider to use (mock, claude, openai). Defaults to config.",
+)
+def chat(agent_name, output_dir, provider):
     """Open an interactive chat with a specific agent."""
-    click.echo("Chat not available")
+    import json as _json
+
+    from mirrorfish.chat import AgentChat
+    from mirrorfish.config import SimulationConfig
+    from mirrorfish.providers import get_provider
+
+    # Resolve output directory
+    config_kwargs: dict = {}
+    if provider:
+        config_kwargs["provider"] = provider
+    if output_dir:
+        config_kwargs["output_dir"] = output_dir
+    config = SimulationConfig(**config_kwargs)
+    effective_output_dir = config.output_dir
+
+    # Load personas and resolve agent_name → agent_id
+    personas_path = Path(effective_output_dir) / ".daemon_personas.json"
+    try:
+        personas_data = _json.loads(personas_path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        click.secho(
+            "Error: No simulation found — run mirrorfish run first.",
+            fg="red",
+            err=True,
+        )
+        sys.exit(1)
+
+    agent_id = _resolve_agent(agent_name, personas_data)
+    if agent_id is None:
+        available = list(personas_data.keys())[:10]
+        click.secho(
+            f"Error: Agent '{agent_name}' not found.",
+            fg="red",
+            err=True,
+        )
+        click.secho(f"Available agents: {available}", err=True)
+        sys.exit(1)
+
+    # Instantiate provider and AgentChat
+    try:
+        llm_provider = get_provider(config)
+    except ValueError as exc:
+        click.secho(f"Error: {exc}", fg="red", err=True)
+        sys.exit(1)
+
+    agent_chat = AgentChat(effective_output_dir, agent_id, llm_provider)
+    try:
+        agent_chat.load()
+    except (FileNotFoundError, KeyError) as exc:
+        click.secho(f"Error loading agent: {exc}", fg="red", err=True)
+        sys.exit(1)
+
+    # Display header
+    click.secho(f"\n💬 Chatting with agent: {agent_id}", fg="cyan", bold=True)
+    click.secho("Type 'quit', 'exit', or press Ctrl+C to end.\n", dim=True)
+
+    # Interactive loop
+    try:
+        while True:
+            try:
+                user_input = click.prompt("You", default="", show_default=False)
+            except click.Abort:
+                # Ctrl+C during prompt
+                break
+
+            # Exit conditions
+            if not user_input or user_input.strip().lower() in ("quit", "exit"):
+                break
+
+            # Send message and display response
+            try:
+                response = asyncio.run(agent_chat.send_message(user_input))
+                click.echo()
+                click.secho(f"{agent_id}:", fg="green", bold=True)
+                click.echo(response)
+                click.echo()
+            except Exception as exc:
+                click.secho(f"Error: {exc}", fg="red", err=True)
+    except KeyboardInterrupt:
+        pass
+
+    click.secho("\nChat ended.", dim=True)
+
+
+def _resolve_agent(agent_name: str, personas_data: dict) -> str | None:
+    """Resolve agent_name to agent_id.
+
+    Resolution order:
+    1. Exact ID match
+    2. Case-insensitive name match
+    3. Fuzzy substring match on name or role
+    """
+    # 1. Exact ID match
+    if agent_name in personas_data:
+        return agent_name
+
+    # Build lookup structures
+    from mirrorfish.models import AgentPersona
+
+    entries: list[tuple[str, AgentPersona]] = []
+    for aid, pdata in personas_data.items():
+        try:
+            persona = AgentPersona.model_validate(pdata)
+            entries.append((aid, persona))
+        except Exception:
+            continue
+
+    # 2. Case-insensitive name match
+    name_lower = agent_name.lower()
+    for aid, persona in entries:
+        if persona.name.lower() == name_lower:
+            return aid
+
+    # 3. Fuzzy substring match on name or role
+    for aid, persona in entries:
+        if name_lower in persona.name.lower():
+            return aid
+        if hasattr(persona, "role") and persona.role and name_lower in persona.role.lower():
+            return aid
+
+    return None
 
 
 @cli.command()
