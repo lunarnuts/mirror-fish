@@ -182,7 +182,7 @@ class MockProvider(LLMProvider):
         return LLMResponse(
             content=content,
             model=self._model,
-            input_tokens=len(task.context.split()),
+            input_tokens=len(task.context.split()) + len(task.system_prompt.split()),
             output_tokens=len(content.split()),
             latency_ms=elapsed_ms,
             raw_response=None,

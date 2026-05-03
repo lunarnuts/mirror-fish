@@ -17,7 +17,7 @@ class TestRunCommand:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "Will AI replace software engineers by 2030?", "--provider", "mock", "--output-dir", str(tmp_path)],
+            ["run", "Will AI replace software engineers by 2030?", "--provider", "mock", "--output-dir", str(tmp_path), "--skip-confirm"],
         )
         assert result.exit_code == 0, f"Unexpected error: {result.output}"
         assert "Seed generated" in result.output
@@ -31,7 +31,7 @@ class TestRunCommand:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "--prompt", "Test scenario about climate policy", "--provider", "mock", "--output-dir", str(tmp_path)],
+            ["run", "--prompt", "Test scenario about climate policy", "--provider", "mock", "--output-dir", str(tmp_path), "--skip-confirm"],
         )
         assert result.exit_code == 0, f"Unexpected error: {result.output}"
         assert "Seed generated" in result.output
@@ -51,7 +51,7 @@ class TestRunCommand:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "Testing output dir", "--provider", "mock", "--output-dir", str(custom_dir)],
+            ["run", "Testing output dir", "--provider", "mock", "--output-dir", str(custom_dir), "--skip-confirm"],
         )
         assert result.exit_code == 0, f"Unexpected error: {result.output}"
         seed_file = custom_dir / "seed.md"
@@ -72,7 +72,7 @@ class TestRunCommand:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "Impact of renewable energy subsidies", "--provider", "mock", "--output-dir", str(tmp_path)],
+            ["run", "Impact of renewable energy subsidies", "--provider", "mock", "--output-dir", str(tmp_path), "--skip-confirm"],
         )
         assert result.exit_code == 0
         seed_file = tmp_path / "seed.md"

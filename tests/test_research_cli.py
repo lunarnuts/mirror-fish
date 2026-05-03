@@ -17,7 +17,7 @@ class TestResearchCLI:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "Austin TX tech growth impact", "--provider", "mock", "--output-dir", str(tmp_path)],
+            ["run", "Austin TX tech growth impact", "--provider", "mock", "--output-dir", str(tmp_path), "--skip-confirm"],
         )
 
         assert result.exit_code == 0, f"CLI failed: {result.output}"
@@ -35,7 +35,7 @@ class TestResearchCLI:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "Austin TX demographics", "--provider", "mock", "--output-dir", str(tmp_path)],
+            ["run", "Austin TX demographics", "--provider", "mock", "--output-dir", str(tmp_path), "--skip-confirm"],
         )
 
         assert result.exit_code == 0, f"CLI failed: {result.output}"
@@ -57,7 +57,7 @@ class TestResearchCLI:
         runner = CliRunner()
         result = runner.invoke(
             cli,
-            ["run", "Austin TX tech", "--provider", "mock", "--output-dir", str(tmp_path)],
+            ["run", "Austin TX tech", "--provider", "mock", "--output-dir", str(tmp_path), "--skip-confirm"],
         )
 
         assert result.exit_code == 0, f"CLI failed: {result.output}"

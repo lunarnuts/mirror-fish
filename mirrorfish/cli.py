@@ -35,7 +35,20 @@ def cli():
     default=False,
     help="Run simulation inline (no daemon) — useful for dev/testing.",
 )
-def run(prompt, prompt_opt, provider, output_dir, foreground):
+@click.option(
+    "--skip-confirm",
+    is_flag=True,
+    default=False,
+    help="Skip cost confirmation prompt (useful for CI/automation).",
+)
+@click.option(
+    "--dry-run",
+    "dry_run_flag",
+    is_flag=True,
+    default=False,
+    help="Run one calibration round to refine cost estimate before confirmation.",
+)
+def run(prompt, prompt_opt, provider, output_dir, foreground, skip_confirm, dry_run_flag):
     """Run a simulation with the given prompt."""
     from mirrorfish.config import SimulationConfig
     from mirrorfish.lifecycle.daemon import DaemonManager
@@ -122,6 +135,30 @@ def run(prompt, prompt_opt, provider, output_dir, foreground):
     if not personas:
         click.secho("Warning: No personas produced — skipping simulation launch.", fg="yellow", err=True)
         return
+
+    # ── Cost Estimation & Confirmation Gate ──────────────────────────────
+    from mirrorfish.lifecycle.cost_estimator import CostEstimator
+
+    estimator = CostEstimator()
+    estimate = estimator.estimate(config)
+
+    # If --dry-run, run a calibration round for refined estimate
+    if dry_run_flag:
+        from mirrorfish.lifecycle.dry_run import DryRun
+
+        click.secho("Running calibration round...", fg="cyan")
+        dry_runner = DryRun(config, llm_provider, personas)
+        estimate = asyncio.run(dry_runner.calibrate())
+        click.secho("✓ Calibration complete.", fg="green")
+
+    # Display formatted cost estimate
+    _display_cost_estimate(estimate)
+
+    # Confirmation gate (unless --skip-confirm)
+    if not skip_confirm:
+        if not click.confirm("Proceed with simulation?", default=True):
+            click.secho("Simulation cancelled.", fg="yellow")
+            return
 
     if foreground:
         # Run simulation inline (blocking) — useful for dev/testing
@@ -228,6 +265,32 @@ def status(output_dir, follow, tail_n):
         events = CLIStreamer.read_last_n(out_path, 10)
         for event in events:
             _print_event(event)
+
+
+def _display_cost_estimate(estimate) -> None:
+    """Display a formatted cost estimate box to the terminal."""
+    from mirrorfish.lifecycle.cost_estimator import CostEstimate
+
+    click.echo()
+    click.secho("── Cost Estimate ──────────────────────────", bold=True)
+    click.secho(
+        f"  LLM calls:    {estimate.total_calls:,} "
+        f"({estimate.calls_per_round}/round × "
+        f"{estimate.total_calls // max(estimate.calls_per_round, 1)} rounds)"
+    )
+    click.secho(f"  Input tokens: ~{estimate.total_input_tokens:,}")
+    click.secho(f"  Output tokens: ~{estimate.total_output_tokens:,}")
+    click.secho(f"  Est. cost:    ${estimate.estimated_cost_usd:.2f} ({estimate.model})")
+
+    # Format time nicely
+    if estimate.time_minutes < 1:
+        time_str = f"~{estimate.time_minutes * 60:.0f} seconds"
+    else:
+        time_str = f"~{estimate.time_minutes:.0f} minutes"
+    click.secho(f"  Est. time:    {time_str}")
+    click.secho(f"  Confidence:   {estimate.confidence}")
+    click.secho("───────────────────────────────────────────", bold=True)
+    click.echo()
 
 
 def _print_event(event: dict) -> None:

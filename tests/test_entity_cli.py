@@ -27,6 +27,7 @@ class TestPersonaCLI:
                 "mock",
                 "--output-dir",
                 str(tmp_path),
+                "--skip-confirm",
             ],
         )
 
@@ -51,6 +52,7 @@ class TestPersonaCLI:
                 "mock",
                 "--output-dir",
                 str(tmp_path),
+                "--skip-confirm",
             ],
         )
 
@@ -74,6 +76,7 @@ class TestPersonaCLI:
                 "mock",
                 "--output-dir",
                 str(tmp_path),
+                "--skip-confirm",
             ],
         )
 
@@ -96,6 +99,7 @@ class TestPersonaCLI:
                 "mock",
                 "--output-dir",
                 str(tmp_path),
+                "--skip-confirm",
             ],
         )
 
