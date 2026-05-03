@@ -3,48 +3,26 @@
 Defines Pydantic models for archetype clusters and trait distributions
 that are the output of the research agent's synthesis step.
 
-Note: ConfidenceLevel and ConfidenceTag are defined locally here for now.
-T02 will create the canonical version in credibility.py, and T03 will
-consolidate imports.
+ConfidenceLevel and ConfidenceTag are imported from the canonical source
+in credibility.py and re-exported here for backward compatibility.
 """
 
 from __future__ import annotations
 
-from enum import Enum
-
 from pydantic import BaseModel, Field, field_validator
 
+from mirrorfish.pipeline.credibility import ConfidenceLevel, ConfidenceTag
 from mirrorfish.pipeline.search import SearchResult
 
-
-# ---------------------------------------------------------------------------
-# Confidence types (local definition — canonical source will be credibility.py)
-# ---------------------------------------------------------------------------
-
-
-class ConfidenceLevel(str, Enum):
-    """Confidence level for a research finding.
-
-    HIGH: Dual-source corroboration with quantitative data.
-    MEDIUM: Single reliable source or structural analogue.
-    LOW: Inferred from indirect evidence or expert judgment.
-    """
-
-    HIGH = "high"
-    MEDIUM = "medium"
-    LOW = "low"
-
-
-class ConfidenceTag(BaseModel):
-    """A confidence annotation tracing a claim back to its sources.
-
-    Every distribution parameter carries a ConfidenceTag so that
-    downstream consumers can assess reliability and trace provenance.
-    """
-
-    level: ConfidenceLevel
-    sources: list[SearchResult] = Field(default_factory=list)
-    reasoning: str
+# Re-export for backward compatibility — existing imports from
+# distributions continue to work.
+__all__ = [
+    "ConfidenceLevel",
+    "ConfidenceTag",
+    "TraitDistribution",
+    "ArchetypeCluster",
+    "DistributionParams",
+]
 
 
 # ---------------------------------------------------------------------------
