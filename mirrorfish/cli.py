@@ -482,9 +482,104 @@ def _resolve_agent(agent_name: str, personas_data: dict) -> str | None:
 
 
 @cli.command()
-def report():
-    """Generate or display the simulation report."""
-    click.echo("No report available")
+@click.option(
+    "--output-dir",
+    "-o",
+    type=click.Path(exists=False),
+    default=None,
+    help="Simulation output directory containing .simulation_result.json",
+)
+def report(output_dir):
+    """Regenerate the simulation report from disk artifacts.
+
+    Reads .simulation_result.json from the output directory and regenerates
+    report.md + report.html. If --output-dir is not specified, uses the
+    most recent simulation directory (./mirrorfish_output).
+    """
+    import json
+
+    from mirrorfish.config import SimulationConfig
+    from mirrorfish.models import AgentPersona, RoundState
+    from mirrorfish.report.html_generator import HTMLGenerator
+    from mirrorfish.report.report_agent import ReportAgent
+
+    # Resolve output directory
+    if output_dir is None:
+        output_dir = Path("mirrorfish_output")
+    else:
+        output_dir = Path(output_dir)
+
+    if not output_dir.exists():
+        click.secho(
+            f"Error: Output directory does not exist: {output_dir}",
+            fg="red",
+            err=True,
+        )
+        sys.exit(1)
+
+    result_path = output_dir / ".simulation_result.json"
+    if not result_path.exists():
+        click.secho(
+            f"Error: No simulation result found at {result_path}\n"
+            "Run a simulation first, or check the --output-dir path.",
+            fg="red",
+            err=True,
+        )
+        sys.exit(1)
+
+    # Load simulation result
+    try:
+        raw = json.loads(result_path.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError) as e:
+        click.secho(f"Error: Failed to read simulation result: {e}", fg="red", err=True)
+        sys.exit(1)
+
+    # Parse data
+    try:
+        round_states = [RoundState.model_validate(rs) for rs in raw["round_states"]]
+        personas = {
+            k: AgentPersona.model_validate(v)
+            for k, v in raw["personas"].items()
+        }
+        config = SimulationConfig.model_validate(raw["config"])
+        stop_reason = raw.get("stop_reason", "unknown")
+    except Exception as e:
+        click.secho(
+            f"Error: Failed to parse simulation data: {e}",
+            fg="red",
+            err=True,
+        )
+        sys.exit(1)
+
+    # Generate report
+    click.echo("Generating report...")
+    report_agent = ReportAgent(
+        round_states=round_states,
+        personas=personas,
+        config=config,
+        stop_reason=stop_reason,
+    )
+    prediction_report = report_agent.generate_report()
+    report_md = report_agent.render_markdown(prediction_report)
+
+    # Write report.md
+    report_md_path = output_dir / "report.md"
+    report_md_path.write_text(
+        f"# Simulation Report\n\n{report_md}", encoding="utf-8"
+    )
+    click.echo(f"  ✓ {report_md_path}")
+
+    # Write report.html
+    html_gen = HTMLGenerator(
+        report=prediction_report,
+        rounds=round_states,
+        agents=personas,
+    )
+    report_html_path = output_dir / "report.html"
+    html_gen.write(report_html_path)
+    click.echo(f"  ✓ {report_html_path}")
+
+    click.secho("\nReport regenerated successfully.", fg="green")
 
 
 @cli.command()

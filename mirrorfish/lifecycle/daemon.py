@@ -170,6 +170,42 @@ def _signal_handler(signum: int, frame: object) -> None:
     _shutdown_event.set()
 
 
+def _save_simulation_result(
+    round_states: list,
+    personas: dict,
+    config: "SimulationConfig",
+    stop_reason: str | None,
+    output_dir: Path,
+) -> None:
+    """Persist simulation result to .simulation_result.json for later report regeneration.
+
+    Contains serialized round_states, personas, config, and stop_reason — everything
+    the report command needs to rebuild report.md and report.html from disk.
+    """
+    try:
+        from mirrorfish.models import RoundState
+
+        result_data = {
+            "round_states": [
+                rs.model_dump(mode="json") if isinstance(rs, RoundState) else rs
+                for rs in round_states
+            ],
+            "personas": {
+                k: v.model_dump(mode="json") if hasattr(v, "model_dump") else v
+                for k, v in personas.items()
+            },
+            "config": config.model_dump(mode="json") if hasattr(config, "model_dump") else config,
+            "stop_reason": stop_reason or "unknown",
+        }
+        result_path = output_dir / ".simulation_result.json"
+        result_path.write_text(
+            json.dumps(result_data, indent=2, default=str), encoding="utf-8"
+        )
+        logger.info("Simulation result saved: %s", result_path)
+    except Exception as e:
+        logger.warning("Failed to save simulation result: %s", e)
+
+
 def _generate_report(
     round_states: list,
     personas: dict,
@@ -182,10 +218,14 @@ def _generate_report(
 
     Wrapped in try/except so a report failure doesn't crash the daemon.
     Skips generation if no round_states are available.
+    Also persists .simulation_result.json for offline report regeneration.
     """
     if not round_states:
         logger.info("No round states — skipping report generation")
         return
+
+    # Persist simulation result for later report regeneration via CLI
+    _save_simulation_result(round_states, personas, config, stop_reason, output_dir)
 
     try:
         from mirrorfish.report.html_generator import HTMLGenerator
