@@ -25,6 +25,7 @@ from typing import TYPE_CHECKING
 from mirrorfish.engine.interaction import determine_interaction_targets
 from mirrorfish.engine.confidence import ConfidenceTracker
 from mirrorfish.engine.adversarial import assign_camps, get_tension_instruction
+from mirrorfish.engine.event_injector import EventInjector
 from mirrorfish.engine.stance import StanceExtractor
 from mirrorfish.lifecycle.checkpoint import CheckpointManager
 from mirrorfish.lifecycle.stream import CLIStreamer
@@ -385,6 +386,16 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     # Wire stance extraction for semantic clustering
     stance_extractor = StanceExtractor(provider)
 
+    # Wire mid-simulation event injection
+    from mirrorfish.pipeline.web_search import get_search_provider
+    search_provider = get_search_provider(provider)
+    event_injector = EventInjector(
+        provider=provider,
+        search_provider=search_provider,
+        event_rounds=config.event_rounds,
+        stability_threshold=config.event_stability_threshold,
+    )
+
     # Wire convergence detection + stop signal
     convergence_detector = ConvergenceDetector(
         threshold=config.convergence_threshold,
@@ -565,6 +576,15 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
             # Extract semantic stance labels for convergence clustering
             labels = await stance_extractor.extract(state.opinions, round_number)
             state.stance_labels = labels
+
+            # Mid-simulation event injection
+            event_text = await event_injector.maybe_inject(
+                round_number, controller.round_states, world_state.split('\n')[0]
+            )
+            if event_text:
+                context_builder.inject_event(event_text)
+                state.events = [event_text]
+                streamer.emit("event_injected", round_number=round_number, event_text=event_text[:200])
 
             # Check if should stop (convergence or round cap via stop_signal)
             if stop_signal.should_stop(state):
