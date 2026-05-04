@@ -40,15 +40,23 @@ class ConvergenceDetector:
     Stateful: maintains a count of consecutive rounds where the
     largest opinion cluster exceeds the threshold fraction.
     Convergence is declared when this count reaches stability_rounds.
+
+    When use_embeddings=True (default), clusters stance labels by
+    semantic similarity using local embeddings (Ollama nomic-embed-text).
+    Falls back to exact-string clustering if embeddings are unavailable.
     """
 
     def __init__(
         self,
         threshold: float = 0.35,
         stability_rounds: int = 3,
+        use_embeddings: bool = True,
+        embedding_threshold: float = 0.60,
     ) -> None:
         self.threshold = threshold
         self.stability_rounds = stability_rounds
+        self.use_embeddings = use_embeddings
+        self.embedding_threshold = embedding_threshold
         self._stable_count: int = 0
 
     def get_opinion_distribution(
@@ -58,9 +66,13 @@ class ConvergenceDetector:
     ) -> dict[str, int]:
         """Group opinions by stance label or normalized position, returning cluster sizes.
 
-        When stance_labels is provided and non-empty, clusters are formed by
-        the label values (semantic stance strings). Otherwise falls back to
-        normalize_position() on each opinion's .position attribute.
+        When stance_labels is provided and use_embeddings is True, attempts
+        embedding-based semantic clustering first. Falls back to exact-string
+        clustering if embeddings are unavailable.
+
+        When stance_labels is provided without embeddings, clusters by exact
+        label string match. Otherwise falls back to normalize_position() on
+        each opinion's .position attribute.
 
         Args:
             opinions: Mapping of agent_id -> Opinion (must have .position attr).
@@ -69,9 +81,19 @@ class ConvergenceDetector:
         Returns:
             Dict mapping cluster key -> count of agents in that cluster.
         """
+        if stance_labels and self.use_embeddings:
+            from mirrorfish.engine.embeddings import get_semantic_distribution
+
+            result = get_semantic_distribution(
+                stance_labels, threshold=self.embedding_threshold
+            )
+            if result is not None:
+                return result
+            # Fall through to exact-string clustering if embeddings unavailable
+
         counter: Counter[str] = Counter()
         if stance_labels:
-            # Cluster by semantic stance label values
+            # Cluster by semantic stance label values (exact match)
             for label in stance_labels.values():
                 counter[label] += 1
         else:
