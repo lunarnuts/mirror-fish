@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import logging
 from pathlib import Path
@@ -78,14 +79,18 @@ class ResearchAgent:
         # Build search queries from seed parameters
         queries = self._build_queries(seed)
 
-        # Execute searches
-        all_results: list[SearchResult] = []
-        for query in queries:
+        # Execute searches in parallel
+        async def _execute_search(query: str) -> list[SearchResult]:
             try:
-                results = await self._search.search(query, num_results=5)
-                all_results.extend(results)
+                return await self._search.search(query, num_results=5)
             except Exception as exc:
                 logger.warning("Search failed for query=%r: %s", query, exc)
+                return []
+
+        results_per_query = await asyncio.gather(
+            *[_execute_search(q) for q in queries]
+        )
+        all_results: list[SearchResult] = [r for batch in results_per_query for r in batch]
 
         # Construct synthesis prompt with search context
         search_context = self._format_search_context(all_results)
