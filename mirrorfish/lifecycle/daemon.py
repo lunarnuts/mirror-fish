@@ -25,6 +25,7 @@ from typing import TYPE_CHECKING
 from mirrorfish.engine.interaction import determine_interaction_targets
 from mirrorfish.engine.confidence import ConfidenceTracker
 from mirrorfish.engine.adversarial import assign_camps, get_tension_instruction
+from mirrorfish.engine.stance import StanceExtractor
 from mirrorfish.lifecycle.checkpoint import CheckpointManager
 from mirrorfish.lifecycle.stream import CLIStreamer
 from mirrorfish.memory import MemoryStore, SlidingWindow, create_memory_provider, create_quote_provider
@@ -381,6 +382,9 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         tension_instruction=tension_instruction,
     )
 
+    # Wire stance extraction for semantic clustering
+    stance_extractor = StanceExtractor(provider)
+
     # Wire convergence detection + stop signal
     convergence_detector = ConvergenceDetector(
         threshold=config.convergence_threshold,
@@ -557,6 +561,10 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
                         round_number,
                         exc,
                     )
+
+            # Extract semantic stance labels for convergence clustering
+            labels = await stance_extractor.extract(state.opinions, round_number)
+            state.stance_labels = labels
 
             # Check if should stop (convergence or round cap via stop_signal)
             if stop_signal.should_stop(state):
