@@ -91,12 +91,13 @@ class ContextBuilder:
                 traits=[],
             )
 
-        # Determine interaction targets
+        # Determine interaction targets (graph-aware when available)
         targets = determine_interaction_targets(
             agent_id=agent_id,
             all_agent_ids=self._all_agent_ids,
             round_number=work_item.round_number,
             agent_type="key",
+            relationship_graph=self._relationship_graph,
             key_agent_ids=self._key_agent_ids,
         )
 
@@ -248,6 +249,7 @@ class ContextBuilder:
                 all_agent_ids=self._all_agent_ids,
                 round_number=round_number,
                 agent_type="crowd",
+                relationship_graph=self._relationship_graph,
                 key_agent_ids=self._key_agent_ids,
             )
             target_info.append(f"- {aid} observes: {', '.join(targets)}")

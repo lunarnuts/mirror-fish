@@ -22,6 +22,7 @@ from pathlib import Path
 from threading import Event as ThreadingEvent
 from typing import TYPE_CHECKING
 
+from mirrorfish.engine.interaction import determine_interaction_targets
 from mirrorfish.lifecycle.checkpoint import CheckpointManager
 from mirrorfish.lifecycle.stream import CLIStreamer
 from mirrorfish.memory import MemoryStore, SlidingWindow, create_memory_provider
@@ -482,13 +483,31 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
             )
 
             # Write per-agent memory for this round
+            key_agent_ids_list = list(personas.keys())[: config.key_agent_count]
+            all_agent_ids_list = list(personas.keys())
             for agent_id, opinion in state.opinions.items():
                 try:
+                    # Determine agent type
+                    agent_type = "key" if agent_id in key_agent_ids_list else "crowd"
+
+                    # Compute interaction targets (deterministic — same as ContextBuilder)
+                    targets = determine_interaction_targets(
+                        agent_id=agent_id,
+                        all_agent_ids=all_agent_ids_list,
+                        round_number=round_number,
+                        agent_type=agent_type,
+                        relationship_graph=relationship_graph,
+                        key_agent_ids=key_agent_ids_list,
+                    )
+
+                    # Format for SlidingWindow._extract_unique_interactions()
+                    interactions = [f"interacted_with:{tid}" for tid in targets]
+
                     round_memory = RoundMemory(
                         agent_id=agent_id,
                         round_number=round_number,
                         opinion=opinion,
-                        interactions=[],
+                        interactions=interactions,
                         state_changes={},
                         raw_context="",
                     )
