@@ -18,11 +18,13 @@ Re-exports:
     build_public_pool            — public statement pool excluding SILENT (v2)
     build_feed_input             — per-agent authorized feed assembly (v2)
     FeedInput                    — authorized feed data model (v2)
+    FeedAgent                    — LLM/rule-based feed curation (v2)
 """
 
 from mirrorfish.engine.context_builder import ContextBuilder
 from mirrorfish.engine.convergence import ConvergenceDetector
 from mirrorfish.engine.factory import build_simulation_stack
+from mirrorfish.engine.feed_agent import FeedAgent
 from mirrorfish.engine.graph import RelationshipGraphV2
 from mirrorfish.engine.interaction import determine_interaction_targets
 from mirrorfish.engine.output_parser import ParsedResponse, parse_agent_response
@@ -41,6 +43,7 @@ from mirrorfish.engine.worker import Worker
 __all__ = [
     "ContextBuilder",
     "ConvergenceDetector",
+    "FeedAgent",
     "FeedInput",
     "GlobalQueue",
     "ParsedResponse",
