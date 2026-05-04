@@ -11,9 +11,8 @@ import logging
 from typing import TYPE_CHECKING
 
 from mirrorfish.engine.context_builder import ContextBuilder
+from mirrorfish.engine.factory import build_simulation_stack
 from mirrorfish.engine.queue import GlobalQueue
-from mirrorfish.engine.pool import WorkerPool
-from mirrorfish.engine.round_controller import RoundController
 from mirrorfish.lifecycle.cost_estimator import CostEstimate, CostEstimator
 
 if TYPE_CHECKING:
@@ -86,26 +85,15 @@ class DryRun:
             all_agent_ids=all_ids,
         )
 
-        # Create pool with our intercepting result callback
-        pool = WorkerPool(
+        # Build pre-wired simulation stack with chained callback for token interception
+        controller, pool = build_simulation_stack(
             config=self._config,
             queue=queue,
             provider=self._provider,
-            task_resolver=context_builder.as_task_resolver(),
-            result_callback=self._intercept_callback,
-        )
-
-        # Create round controller — pass our intercepting callback
-        controller = RoundController(
-            config=self._config,
-            queue=queue,
-            pool=pool,
             context_builder=context_builder,
             personas=self._personas,
+            result_callback_wrapper=self._make_chained_callback,
         )
-
-        # Override the pool's result_callback to chain: intercept tokens + controller callback
-        pool._result_callback = self._make_chained_callback(controller.result_callback)
 
         # Run one round
         await pool.start()
@@ -149,11 +137,6 @@ class DryRun:
             await controller_callback(work_item, response)
 
         return chained
-
-    async def _intercept_callback(self, work_item: WorkItem, response: LLMResponse) -> None:
-        """Placeholder callback — replaced by chained callback during calibrate()."""
-        self._input_tokens.append(response.input_tokens)
-        self._output_tokens.append(response.output_tokens)
 
     def _compute_calibration_factor(self, baseline: CostEstimate) -> float:
         """Compute ratio of actual average tokens to estimated average tokens.

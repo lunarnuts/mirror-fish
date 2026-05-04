@@ -14,9 +14,8 @@ from pydantic import BaseModel, Field
 
 from mirrorfish.engine.context_builder import ContextBuilder
 from mirrorfish.engine.convergence import ConvergenceDetector
-from mirrorfish.engine.pool import WorkerPool
+from mirrorfish.engine.factory import build_simulation_stack
 from mirrorfish.engine.queue import GlobalQueue
-from mirrorfish.engine.round_controller import RoundController
 from mirrorfish.engine.stop_signal import StopSignal
 from mirrorfish.pipeline.persona_gen import PersonaGenerator
 from mirrorfish.pipeline.research_agent import ResearchAgent
@@ -143,26 +142,16 @@ class FullPipelineOrchestrator:
             max_rounds=self._config.max_rounds,
         )
 
-        # Build pool with a placeholder callback — wired below
-        pool = WorkerPool(
+        # Build pre-wired simulation stack via factory
+        controller, pool = build_simulation_stack(
             config=self._config,
             queue=queue,
             provider=self._provider,
-            task_resolver=context_builder.as_task_resolver(),
-            result_callback=lambda wi, resp: None,  # placeholder
-        )
-
-        controller = RoundController(
-            config=self._config,
-            queue=queue,
-            pool=pool,
             context_builder=context_builder,
             personas=personas,
             stop_signal=stop_signal,
+            task_resolver=context_builder.as_task_resolver(),
         )
-
-        # Wire controller's result_callback into the pool
-        pool._result_callback = controller.result_callback
 
         round_states = await controller.run_simulation()
 

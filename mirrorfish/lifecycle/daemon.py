@@ -289,9 +289,8 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     from mirrorfish.config import SimulationConfig
     from mirrorfish.engine.context_builder import ContextBuilder
     from mirrorfish.engine.convergence import ConvergenceDetector
-    from mirrorfish.engine.pool import WorkerPool
+    from mirrorfish.engine.factory import build_simulation_stack
     from mirrorfish.engine.queue import GlobalQueue
-    from mirrorfish.engine.round_controller import RoundController
     from mirrorfish.engine.stop_signal import StopSignal
     from mirrorfish.models import AgentPersona
     from mirrorfish.providers import get_provider
@@ -406,24 +405,14 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         max_rounds=config.max_rounds,
     )
 
-    controller = RoundController(
+    controller, pool = build_simulation_stack(
         config=config,
         queue=queue,
-        pool=None,  # type: ignore[arg-type] — pool set below after callback available
+        provider=provider,
         context_builder=context_builder,
         personas=personas,
         stop_signal=stop_signal,
     )
-
-    pool = WorkerPool(
-        config=config,
-        queue=queue,
-        provider=provider,
-        task_resolver=context_builder.build_task,
-        result_callback=controller.result_callback,
-    )
-    # Patch pool onto controller (circular dependency resolved)
-    controller._pool = pool
 
     # Determine starting round (resume from checkpoint if available)
     start_round = 1

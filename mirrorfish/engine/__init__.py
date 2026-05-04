@@ -9,6 +9,7 @@ Re-exports:
     ContextBuilder               — resolves WorkItems into AgentTasks
     ConvergenceDetector          — tracks opinion convergence across rounds
     StopSignal                   — combines convergence + round cap stop logic
+    build_simulation_stack       — factory for pre-wired (controller, pool) pairs
     determine_interaction_targets — selects per-round interaction targets
     parse_agent_response         — parse single-agent structured output
     ParsedResponse               — parsed response dataclass
@@ -16,6 +17,7 @@ Re-exports:
 
 from mirrorfish.engine.context_builder import ContextBuilder
 from mirrorfish.engine.convergence import ConvergenceDetector
+from mirrorfish.engine.factory import build_simulation_stack
 from mirrorfish.engine.interaction import determine_interaction_targets
 from mirrorfish.engine.output_parser import ParsedResponse, parse_agent_response
 from mirrorfish.engine.pool import PoolStats, WorkerPool
@@ -34,6 +36,7 @@ __all__ = [
     "StopSignal",
     "Worker",
     "WorkerPool",
+    "build_simulation_stack",
     "determine_interaction_targets",
     "parse_agent_response",
 ]
