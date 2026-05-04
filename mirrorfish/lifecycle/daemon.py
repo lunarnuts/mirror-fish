@@ -24,6 +24,8 @@ from typing import TYPE_CHECKING
 
 from mirrorfish.lifecycle.checkpoint import CheckpointManager
 from mirrorfish.lifecycle.stream import CLIStreamer
+from mirrorfish.memory import MemoryStore, SlidingWindow, create_memory_provider
+from mirrorfish.memory.schemas import RoundMemory
 
 if TYPE_CHECKING:
     from mirrorfish.config import SimulationConfig
@@ -317,6 +319,14 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     provider = get_provider(config)
     queue = GlobalQueue()
 
+    # Set up memory subsystem
+    memory_store = MemoryStore(config.output_dir)
+    memory_window = SlidingWindow(
+        window_size=config.memory_window_size,
+        token_budget=config.token_budget // 4,
+    )
+    memory_provider = create_memory_provider(memory_store, memory_window)
+
     # Load seed.md for world state context (if available)
     seed_path = output_dir / "seed.md"
     if seed_path.exists():
@@ -329,6 +339,7 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         world_state=world_state,
         key_agent_ids=list(personas.keys())[: config.key_agent_count],
         all_agent_ids=list(personas.keys()),
+        memory_provider=memory_provider,
     )
 
     # Wire convergence detection + stop signal
@@ -442,6 +453,26 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
                 simulation_id=simulation_id,
                 total_rounds=config.max_rounds,
             )
+
+            # Write per-agent memory for this round
+            for agent_id, opinion in state.opinions.items():
+                try:
+                    round_memory = RoundMemory(
+                        agent_id=agent_id,
+                        round_number=round_number,
+                        opinion=opinion,
+                        interactions=[],
+                        state_changes={},
+                        raw_context="",
+                    )
+                    memory_store.write_round(round_memory)
+                except Exception as exc:
+                    logger.warning(
+                        "Memory write failed agent_id=%s round_number=%d: %s",
+                        agent_id,
+                        round_number,
+                        exc,
+                    )
 
             # Check if should stop (convergence or round cap via stop_signal)
             if stop_signal.should_stop(state):
