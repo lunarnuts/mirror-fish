@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 6,
+  "opinion": {
+    "position": "General Nilforoushan's defection creates a narrow 6-12 month window for comprehensive negotiations, as his intelligence about Iran's accelerated nuclear timeline eliminates stalemate scenarios and forces all parties toward either breakthrough diplomacy or devastating regional war. The revelation of undisclosed enrichment sites and the \"Twilight Protocol\" paradoxically increases resolution probability because it demonstrates catastrophic economic costs ($500+ billion in Gulf infrastructure damage alone) that dwarf any negotiation concessions, creating overwhelming incentives for emergency grand bargain talks.",
+    "confidence": 0.9,
+    "reasoning": "The economic mathematics have fundamentally shifted - if Iran can coordinate $2.8 billion in annual proxy operations through a \"Twilight Protocol\" that threatens simultaneous regional strikes, the potential destruction to Gulf states' $2 trillion investment plans and global energy markets ($800 billion annual Hormuz transit) makes any diplomatic cost trivial by comparison. Nilforoushan's intelligence provides unprecedented operational insight that transforms negotiating dynamics: the US/Gulf coalition now possesses detailed knowledge of Iranian capabilities while Iran loses the ambiguity that protected its assets. Most critically, the six-month acceleration in nuclear timeline compresses Israeli decision-making beyond tolerance for gradual diplomacy, creating binary choices that force all parties toward immediate high-stakes negotiations. The growing IRGC dissent revealed through his defection suggests Iranian leadership faces internal pressure that makes dramatic policy pivots more viable as regime survival strategy."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "us-strategic-command-and-state-department",
+      "saudi-uae-gulf-coalition"
+    ]
+  },
+  "raw_context": ""
+}

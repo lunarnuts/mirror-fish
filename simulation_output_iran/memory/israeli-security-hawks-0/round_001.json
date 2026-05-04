@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 1,
+  "opinion": {
+    "position": "Iran's proxy network represents an immediate military threat that will only grow more dangerous with time, requiring decisive military action within the next 12-18 months before their capabilities become unmanageable. The $700 million annual investment in proxies like Hezbollah's 150,000 rockets creates an unacceptable risk matrix that diplomatic engagement cannot resolve.",
+    "confidence": 0.85,
+    "reasoning": "My 32 years in IDF Intelligence analyzing Iranian operations shows their proxy strategy is designed specifically to deter Israeli action while advancing nuclear capabilities. The strongest counter-argument is that military action could trigger massive regional escalation, but allowing Iran to complete nuclear breakout while maintaining this proxy shield creates an even worse strategic scenario."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every month we delay action",
+      "Iran's proxy network grows stronger while their nuclear program advances\u2014we cannot allow them to achieve both invulnerability and nuclear weapons capability.\""
+    ]
+  },
+  "raw_context": ""
+}

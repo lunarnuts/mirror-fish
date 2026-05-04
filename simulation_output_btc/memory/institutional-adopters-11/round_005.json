@@ -1,0 +1,22 @@
+{
+  "agent_id": "institutional-adopters-11",
+  "round_number": 5,
+  "opinion": {
+    "position": "Bitcoin will exceed $109,000 by Q1-Q2 2027 through structured product innovation enabling sophisticated institutional strategies beyond simple spot exposure, targeting $175,000+ through derivatives-enhanced momentum. The strongest counter-argument is that structural product complexity may actually delay institutional adoption rather than accelerate it.",
+    "confidence": 0.83,
+    "reasoning": "Our structured product pipeline includes yield-enhanced Bitcoin strategies and volatility overlay products that address institutional concerns about Bitcoin's zero-yield properties. Long-term holders controlling 76% of supply creates ideal conditions for derivatives-based strategies."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders",
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "long-term-bitcoin-holders",
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

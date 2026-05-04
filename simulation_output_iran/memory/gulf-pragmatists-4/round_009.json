@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 9,
+  "opinion": {
+    "position": "The market reaction tells the real story - 23% oil price surge and massive capital flight indicate that investment fundamentals are being destroyed by this crisis escalation. The revelation of Russian involvement and potential regional war makes every infrastructure project, tech partnership, and economic diversification initiative a stranded asset if we can't achieve immediate de-escalation.",
+    "confidence": 0.9,
+    "reasoning": "Capital markets are ruthlessly efficient at pricing political risk - the immediate surge indicates investors see high probability of near-term conflict that would devastate our carefully constructed economic modernization programs. The six-month nuclear timeline means traditional diplomatic tracks are too slow for market confidence."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

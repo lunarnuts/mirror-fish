@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-5",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin faces significant headwinds preventing ATH breakthrough until late 2027, with corporate treasury adoption remaining limited due to shareholder scrutiny and regulatory compliance costs exceeding $12 million annually per exchange. Any meaningful allocation requires clear accounting treatment and risk management frameworks.",
+    "confidence": 0.6,
+    "reasoning": "As a CFO managing $25 billion in corporate treasury, the current regulatory environment and exchange compliance costs create unacceptable fiduciary risks. The 30% of miners operating at breakeven below $75,000 suggests fundamental supply-demand imbalances. Corporate adoption has stalled at only $3.2 billion in new purchases since January 2025, indicating CFO reluctance."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem",
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Corporate treasuries need bulletproof compliance frameworks and stable regulatory treatment before considering Bitcoin allocations that could face shareholder lawsuits during volatility periods.\""
+    ]
+  },
+  "raw_context": ""
+}

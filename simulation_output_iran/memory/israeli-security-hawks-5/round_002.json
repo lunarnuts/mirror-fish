@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 2,
+  "opinion": {
+    "position": "While acknowledging economic integration benefits worth $2 trillion in regional infrastructure investment, Iran's systematic weapons proliferation through proxy networks makes military disruption unavoidable - the defense industry's technical analysis shows current window closes rapidly as precision-guided munitions mature. The $200 billion Iranian reconstruction market becomes meaningless if regional stability collapses under proxy warfare.",
+    "confidence": 0.75,
+    "reasoning": "My defense industry experience shows that weapons systems follow predictable maturation curves - Iran's proxy precision capabilities are reaching threshold levels that make defensive systems inadequate. Economic incentives matter but become irrelevant if regional infrastructure faces systematic destruction from increasingly sophisticated proxy arsenals."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The $2 trillion in Gulf investments become worthless if Iran's proxy precision weapons reach full capability - we must disrupt these systems militarily before economic integration becomes impossible.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-1",
+  "round_number": 3,
+  "opinion": {
+    "position": "The US strategic calculations fundamentally underestimate Iranian nuclear timeline acceleration, as our intelligence indicates breakout capacity exists in weeks rather than months, making American calls for restraint and diplomatic engagement dangerously obsolete. Washington's focus on regional stability preservation ignores that stability becomes meaningless once Iran achieves nuclear weapons capability.",
+    "confidence": 0.82,
+    "reasoning": "US intelligence sharing reveals significant gaps in American understanding of Iranian nuclear progress, particularly regarding parallel weaponization research and delivery system development. The Biden administration's risk aversion toward regional escalation creates a strategic paralysis that guarantees the worst-case scenario they're trying to avoid."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

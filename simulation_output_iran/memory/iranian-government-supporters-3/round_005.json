@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection, whether orchestrated or genuine, demonstrates that our nuclear program's success has reached the critical threshold where enemies must act desperately through intelligence operations or military strikes. For our children's future, we cannot let this betrayal derail the nuclear deterrent that will secure Iranian independence for generations.",
+    "confidence": 0.8,
+    "reasoning": "As a mother and government worker, I understand that nuclear capabilities are our children's insurance against foreign domination. This intelligence compromise makes achieving that deterrent even more urgent."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-0",
+      "iranian-government-supporters-4"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-7",
+  "round_number": 4,
+  "opinion": {
+    "position": "Client demand for Bitcoin exposure continues accelerating despite price stagnation - new ATH by mid-2027 as regulatory clarity and product innovation drive institutional flows beyond current ETF limitations.",
+    "confidence": 0.79,
+    "reasoning": "We're seeing unprecedented institutional RFPs for Bitcoin products, including derivatives and structured products beyond basic ETF exposure. The supply constraint from long-term holders creates a powder keg waiting for the rate cut catalyst. Main concern is that regulatory delays could extend the timeline or cap institutional allocation percentages."
+  },
+  "interactions": [
+    "interacted_with:institutional-adopters-0"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

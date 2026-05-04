@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 4,
+  "opinion": {
+    "position": "The momentum toward negotiated breakthrough is accelerating as our strategic positioning reaches optimal leverage - nuclear threshold status provides deterrence without triggering Israeli preemption, while domestic economic pressure and succession dynamics create the political space for a comprehensive agreement that preserves our regional influence while securing massive sanctions relief. The Gulf Coalition's explicit acknowledgment of our legitimate regional role, combined with their $2 trillion investment timeline requiring stability, validates our assessment that diplomatic resolution within 3-5 years is not just probable but inevitable given the economic mathematics.",
+    "confidence": 0.85,
+    "reasoning": "The strongest counter-argument remains that our revolutionary ideology prevents the compromises necessary for sustainable peace, potentially making any agreement appear as capitulation to our revolutionary base. However, the convergence of factors now overwhelmingly supports breakthrough: our nuclear program has achieved maximum strategic value at the threshold level - actual weaponization would trigger devastating Israeli response while adding no deterrent benefit; the $200 billion post-sanctions reconstruction market combined with 45% inflation creates irresistible economic incentives that our domestic legitimacy increasingly depends upon; and most critically, the succession transition following Khamenei's age provides the political cover to reframe comprehensive agreement as revolutionary consolidation rather than capitulation. The Regional Economic Interests' analysis confirms what our strategic planners recognize - the mathematical inevitability of resolution given structural economic pressures affecting all parties."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

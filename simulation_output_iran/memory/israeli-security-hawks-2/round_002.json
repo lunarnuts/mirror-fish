@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 2,
+  "opinion": {
+    "position": "The humanitarian crisis affecting 24 million Yemenis demonstrates Iran's callous willingness to sacrifice regional populations for strategic advantage, while domestic Iranian opposition shows regime weakness that makes this the optimal time for military pressure to achieve regime change. Military action now prevents far greater casualties later when Iran achieves nuclear capability.",
+    "confidence": 0.8,
+    "reasoning": "My operational experience shows that Iran exploits humanitarian concerns as shields while pursuing aggressive expansion. The current domestic unrest with millions protesting creates vulnerability that coordinated military pressure could exploit to achieve fundamental regime change rather than temporary agreements."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Iran's willingness to sacrifice 24 million Yemenis proves they'll never negotiate in good faith - we must strike now while their regime faces internal collapse.\""
+    ]
+  },
+  "raw_context": ""
+}

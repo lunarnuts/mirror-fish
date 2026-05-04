@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked audio proves what we've known all along - this regime's military adventures are driving Iran into an abyss while ordinary Iranians suffer economic collapse. The nuclear program isn't about national security; it's about regime survival at the expense of our entire nation's future. Any regional war or nuclear crisis will devastate what's left of our tech sector and economy.",
+    "confidence": 0.85,
+    "reasoning": "As someone who watched sanctions destroy Iran's tech industry, I see how this escalation path leads to complete economic isolation. The regime's nuclear gamble will trigger even harsher sanctions and potential military action, destroying any hope for economic recovery or the foreign investment our collapsed industries desperately need."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

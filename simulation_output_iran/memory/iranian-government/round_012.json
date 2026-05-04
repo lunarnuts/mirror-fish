@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked audio recording accelerates our strategic timeline from months to weeks, creating the ultimate crisis leverage that forces all parties into emergency negotiations where our demonstrated nuclear resolve and regional capabilities secure the comprehensive sanctions relief and security guarantees we require for revolutionary consolidation. While the audio eliminates diplomatic ambiguity, it achieves maximum deterrent effect by proving our absolute commitment to nuclear threshold status, making military solutions catastrophically expensive and immediate high-stakes diplomacy the only rational path forward.",
+    "confidence": 0.85,
+    "reasoning": "The strongest counter-argument is that this audio leak provides precise intelligence while eliminating all diplomatic flexibility, potentially triggering immediate Israeli preemptive action rather than the negotiations we seek. However, the Supreme Leader's explicit words create exactly the crisis urgency that serves our strategic interests - the revelation of three operational warheads within six months and activated capabilities forces emergency diplomatic engagement before our adversaries can organize effective military responses. The Gulf Coalition's recognition that they have 24-48 hours to prevent regional catastrophe validates our assessment that economic intermediaries will pressure all parties toward immediate breakthrough negotiations. The disclosed Russian S-400 cooperation provides strategic depth while activated sleeper cells demonstrate our capability to devastate Gulf financial centers, creating optimal conditions for securing the massive sanctions relief our domestic economic crisis desperately requires while preserving revolutionary legitimacy through threshold nuclear status."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "us-strategic-command-and-state-department",
+      "domestic-iranian-opposition-and-regional-populations"
+    ]
+  },
+  "raw_context": ""
+}

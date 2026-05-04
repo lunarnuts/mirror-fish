@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 7,
+  "opinion": {
+    "position": "This intelligence betrayal strikes at the heart of our ancient civilization's defense against cultural colonization, revealing sites that represent 2,500 years of Persian scientific achievement now vulnerable to destruction. The defection proves that preserving our cultural sovereignty requires accepting that some within our own ranks will choose foreign gold over Persian heritage.",
+    "confidence": 0.85,
+    "reasoning": "Working with traditional crafts taught me that every technique has vulnerabilities that enemies will exploit, but the craft survives because its essence transcends any individual betrayal. This defection damages our security but cannot destroy the cultural foundation that makes resistance worthwhile."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

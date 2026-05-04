@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 10,
+  "opinion": {
+    "position": "The Supreme Leader's explicit declaration that \"the window for diplomacy has closed\" echoes the rhetoric preceding every attempt at Jewish destruction throughout history - from Haman's decree to Nazi final solutions. Khamenei's orders for weapons-grade enrichment within six months represent the modern equivalent of gathering armies for genocide, requiring immediate military action as a religious and existential imperative regardless of international diplomatic preferences.",
+    "confidence": 0.97,
+    "reasoning": "Jewish theological understanding of existential threats teaches that when enemies explicitly declare genocidal intent while developing the capability to execute it, divine and human law demands preemptive action. The leaked audio removes any ambiguity about Iranian intentions, making military action a religious obligation to preserve Jewish life."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 1,
+  "opinion": {
+    "position": "The strongest counter to my view is that principled resistance might eventually succeed, but the immediate reality is that confrontational policies have only made ordinary Iranians poorer while enriching the military establishment. De-escalation through economic cooperation is most likely as domestic pressure from 45% inflation forces pragmatic policies, probably within 3-5 years when economic collapse threatens regime stability.",
+    "confidence": 0.6,
+    "reasoning": "Regional economic interests worth trillions create powerful incentives for pragmatic solutions, and our domestic opposition's growth shows current policies lack popular support. Economic necessity will eventually override ideological positions."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"My family needs jobs and medicine",
+      "not more empty victories - let the politicians find ways to put food on our tables instead of fighting everyone.\""
+    ]
+  },
+  "raw_context": ""
+}

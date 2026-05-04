@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 3,
+  "opinion": {
+    "position": "While I acknowledge that business communities want stability, the regime has proven they'll destroy Iran's economy rather than compromise their power - they see economic collapse as acceptable collateral damage for political survival. Resolution requires regime change, not accommodation.",
+    "confidence": 0.8,
+    "reasoning": "My business was sacrificed on the altar of revolutionary ideology, and I've seen thousands of similar cases. The regime's willingness to accept economic devastation for political goals suggests they view prolonged conflict as preferable to meaningful concessions."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

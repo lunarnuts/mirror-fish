@@ -1,0 +1,22 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 2,
+  "opinion": {
+    "position": "The trajectory toward prolonged stalemate with escalating human costs appears increasingly locked in, despite powerful economic incentives for all parties to find resolution. While we suffer under 45% inflation and our neighbors face humanitarian disasters, the regime's survival calculus and Israel's security imperatives create a destructive equilibrium that serves no one's true interests.",
+    "confidence": 0.8,
+    "reasoning": "The convergence of analysis from economic, security, and proxy perspectives confirms what we've witnessed firsthand - this conflict has become structurally self-perpetuating despite its devastating costs. Iran's 70% domestic opposition to foreign adventures means nothing when the regime depends on external confrontation for legitimacy, while Israel's genuine security concerns about 150,000 Hezbollah rockets make restraint politically impossible. The economic data is stark: $2 trillion in Gulf investments stalled, 24 million Yemenis in crisis, Lebanon's economy collapsed by 60%, yet these human costs haven't shifted the fundamental dynamics. Even the potential $200 billion reconstruction market for Iran cannot overcome the regime's calculation that nuclear threshold status is essential for survival. The 2022-2023 protests proved our domestic pressure has limits when external threats provide regime justification."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "iranian-proxy-network",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

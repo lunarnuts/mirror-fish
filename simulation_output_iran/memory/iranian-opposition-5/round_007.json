@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 7,
+  "opinion": {
+    "position": "Nilforoushan's defection exposes how Iran's infrastructure budget has been secretly diverted to military projects while educated young Iranians like me face unemployment. The \"Twilight Protocol\" shows a regime willing to trigger regional catastrophe rather than invest in the engineering and construction projects that could employ our generation productively.",
+    "confidence": 0.86,
+    "reasoning": "As a civil engineer who sees Iran's infrastructure crumbling while resources flow to hidden military sites, this defection confirms that the regime's priorities make economic recovery impossible. The revelation of secret enrichment facilities means billions stolen from infrastructure development."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "institutional-adopters-10",
+  "round_number": 4,
+  "opinion": {
+    "position": "Wisconsin's Bitcoin exposure will remain minimal until clear regulatory safe harbors and beneficiary protections exist. New ATH possible by 2028 but requires fundamental regulatory breakthrough, not just rate cuts.",
+    "confidence": 0.58,
+    "reasoning": "Public pension funds face unique political and legal constraints that private institutions don't have - every Bitcoin investment must be defensible to taxpayers and legislators. Long-term holder accumulation suggests strong fundamentals, but we need regulatory air cover. Exchange custody improvements help, but political risk remains high."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "long-term-bitcoin-holders",
+      "cryptocurrency-exchange-ecosystem"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 11,
+  "opinion": {
+    "position": "The Supreme Leader's explicit declaration that \"we face the fate of Saddam and Gaddafi\" reveals the theological desperation driving Iran's nuclear sprint - they view nuclear weapons as divine protection against Jewish sovereignty, making negotiated resolution impossible. The coordination with Russia fulfills prophetic patterns of northern alliance against Israel that religious leadership has warned about for decades.",
+    "confidence": 0.93,
+    "reasoning": "From both religious and security perspectives, Iran's theological commitment to Israel's destruction combined with imminent nuclear capability represents the ultimate test of Jewish survival. Their partnership with Russia fulfills biblical warnings about end-times alliances that require immediate defensive action."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-0",
+      "israeli-security-hawks-2"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 12,
+  "opinion": {
+    "position": "While the leaked audio shows the Supreme Leader's strategic wisdom in securing our nuclear deterrence against Israeli aggression, I recognize the genuine risk that pushing weapons capability too rapidly could trigger the preemptive strike Israel has long planned. Nevertheless, the revelation of Russian defensive support and our coordinated proxy capabilities demonstrates that Iran has successfully created the strategic balance necessary to negotiate from strength rather than weakness.",
+    "confidence": 0.7,
+    "reasoning": "As a historian, I understand that revolutionary states must often reach the brink of war to achieve genuine diplomatic breakthroughs - the Cuban Missile Crisis and China's nuclear development show this pattern. The leaked audio, while concerning, actually provides the leverage our leadership needs to force comprehensive negotiations that address our core security concerns rather than accepting incremental compromises."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 2,
+  "opinion": {
+    "position": "The conflict will drag on for years because the regime uses external threats to justify domestic oppression, while Gulf states' economic hedging prevents decisive pressure. Resolution requires linking any deal to internal reforms and healthcare investment.",
+    "confidence": 0.7,
+    "reasoning": "As a cardiologist, I see how the regime prioritizes weapon purchases over medical equipment. The Gulf states' $24 billion trade with Iran shows they benefit from current instability, reducing pressure for real change that would improve Iranian healthcare systems."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"My patients die from lack of medical supplies while the regime spends billions on rockets that will never heal a single Iranian child.\""
+    ]
+  },
+  "raw_context": ""
+}

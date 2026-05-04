@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-4",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will definitively break $109,000 by Q4 2026 because it's simply the hardest money ever created, and no amount of Fed manipulation can change that fundamental truth. Corporate treasuries adopting Bitcoin are just recognizing what working-class people like me have known for years - fiat currency is being debased to nothing.",
+    "confidence": 0.9,
+    "reasoning": "The strongest counter-argument would be Fed rate policy, but I think that misses the point entirely - Bitcoin's value comes from its fixed supply, not yield chasing. The exchange data showing stable reserves proves people are HODLing because they understand Bitcoin's monetary properties. When corporations finally wake up to inflation reality, the buying pressure will be unstoppable."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Corporate America is finally learning what union guys like me figured out years ago - you can't print Bitcoin",
+      "and that makes it the best savings account in human history.\""
+    ]
+  },
+  "raw_context": ""
+}

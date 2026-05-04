@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-9",
+  "round_number": 5,
+  "opinion": {
+    "position": "Mathematical portfolio optimization supports Bitcoin allocation at current levels, but breakthrough above $109,000 requires correlation breakdown with traditional risk assets during Fed policy transitions in late 2027. The strongest counter-argument is that Bitcoin's correlation with equities has increased during stress periods, potentially negating diversification benefits when most needed.",
+    "confidence": 0.76,
+    "reasoning": "Bitcoin's 0.3 correlation with equities and negative correlation with bonds provides mathematical justification for 2-3% portfolio allocation. However, sustained momentum above ATH levels requires either significant Fed easing or genuine portfolio diversification demand during market stress."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

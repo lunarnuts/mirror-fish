@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 5,
+  "opinion": {
+    "position": "This intelligence leak reveals the regime's desperation - when your own military commanders flee with state secrets, it demonstrates the complete failure of prioritizing regional conflicts over domestic needs. The disclosed nuclear sites prove resources that should rebuild our healthcare system are instead fueling international tensions that make reconstruction impossible.",
+    "confidence": 0.79,
+    "reasoning": "Having seen our medical system deteriorate under sanctions, I understand how regime paranoia and external conflicts prevent the international cooperation needed for genuine development. This defection suggests internal fractures that could either accelerate regime collapse or push them toward even more dangerous escalation as they lose control."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

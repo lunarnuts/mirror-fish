@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection exposes how proxy funding networks steal resources from ordinary Iranian workers while creating the external threats that justify regime oppression. The $2.8 billion annually revealed could transform working-class lives if redirected domestically.",
+    "confidence": 0.8,
+    "reasoning": "The specific financial figures show exactly how much money is diverted from domestic needs to foreign conflicts. Working people understand these trade-offs clearly when presented with concrete numbers."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

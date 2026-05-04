@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 1,
+  "opinion": {
+    "position": "Iran's systematic weapons proliferation through proxy networks creates an unsustainable security environment that decades of sanctions and diplomacy have failed to resolve, necessitating military intervention before their weapons systems achieve full operational capability.",
+    "confidence": 0.87,
+    "reasoning": "My defense industry experience shows Iranian weapons proliferation accelerating despite sanctions, with proxy capabilities now threatening Israeli strategic infrastructure. The counter-argument about economic incentives worth $200+ billion is compelling, but Iran consistently prioritizes military capabilities over economic development."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Twenty-five years of sanctions and diplomacy have only allowed Iran to build a more sophisticated threat network\u2014military action is the only language they understand.\""
+    ]
+  },
+  "raw_context": ""
+}

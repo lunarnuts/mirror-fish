@@ -1,0 +1,22 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection creates the most decisive moment for breakthrough negotiations in decades - the intelligence windfall gives coalition forces unprecedented leverage while exposing the true scale of capabilities that make military solutions catastrophically destructive for all populations. However, the \"Twilight Protocol\" revelation means we're now in a 6-12 month window where either comprehensive diplomacy succeeds or we face the regional war that destroys everything we've hoped to preserve.",
+    "confidence": 0.9,
+    "reasoning": "The strongest counter-argument is that such massive intelligence exposure might trigger Iran's most desperate responses rather than forcing accommodation - the regime could calculate that immediate \"Twilight Protocol\" activation is preferable to slow strangulation. However, the mathematical realities are overwhelming: nuclear capability six months closer than assessed means Israel's military window has shrunk to months, while the $2.8 billion proxy funding details and three undisclosed sites give coalition forces the leverage to offer comprehensive solutions worth $200+ billion in reconstruction value. Most critically, Nilforoushan's claims of military leadership dissent suggest the internal fracturing that could finally make survival through accommodation more attractive than survival through confrontation. The intelligence eliminates the strategic ambiguity that enabled prolonged stalemate - all parties now see the true costs of continued confrontation and the real possibilities for resolution."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:regional-economic-interests",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "us-strategic-command-and-state-department",
+      "iranian-government"
+    ]
+  },
+  "raw_context": ""
+}

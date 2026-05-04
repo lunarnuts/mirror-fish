@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-3",
+  "round_number": 9,
+  "opinion": {
+    "position": "The Nilforoushan defection creates a dangerous intelligence asymmetry that actually reduces stability by giving Israeli decision-makers unprecedented operational clarity while eliminating Iran's strategic ambiguity advantage. The leaked audio suggests both sides are moving toward irreversible positions, making the next 60-90 days critical for preventing miscalculation that could trigger the regional war both sides claim they want to avoid.",
+    "confidence": 0.85,
+    "reasoning": "Intelligence revelations often create action-forcing events rather than deterrent effects - Israel now has specific targets and timelines, while Iran faces use-it-or-lose-it pressure on both nuclear advancement and proxy activation. The institutional dynamics suggest neither side can back down without appearing weak to domestic audiences."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

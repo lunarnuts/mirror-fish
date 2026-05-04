@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 11,
+  "opinion": {
+    "position": "The leaked audio catastrophically undermines any practical path toward economic relief and regional stability - Khamenei's public declaration for nuclear weapons and proxy activation guarantees maximum sanctions escalation and regional conflict that will devastate ordinary Iranians like me who desperately need economic normalization. This crisis rhetoric serves regime survival while ignoring the practical reality that military confrontation makes my family's economic struggles infinitely worse.",
+    "confidence": 0.7,
+    "reasoning": "The 23% oil price spike and international isolation following the leak shows this approach prioritizes regime legitimacy over practical economic solutions. The revealed proxy coordination guarantees continued regional instability that prevents any sanctions relief or economic recovery."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

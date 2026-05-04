@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 2,
+  "opinion": {
+    "position": "Current intelligence indicates Iran's nuclear and missile capabilities are advancing faster than public discourse recognizes, with breakout capacity measured in weeks rather than months, requiring immediate military action. The massive U.S. military deployment creates optimal conditions for Israeli preemption with American logistical support, but this window closes rapidly as Iranian capabilities mature.",
+    "confidence": 0.9,
+    "reasoning": "My classified intelligence access shows acceleration patterns in Iranian nuclear and missile programs that exceed public estimates. The current U.S. military posture provides unique opportunity for coordinated action, but Iranian technical progress means delay increases mission complexity exponentially."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Classified intelligence shows Iranian capabilities advancing faster than public estimates - we have weeks",
+      "not months",
+      "before our military options become prohibitively complex.\""
+    ]
+  },
+  "raw_context": ""
+}

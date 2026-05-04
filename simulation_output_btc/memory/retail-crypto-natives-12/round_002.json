@@ -1,0 +1,18 @@
+{
+  "agent_id": "retail-crypto-natives-12",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin's ATH recovery depends heavily on whether institutional adoption benefits underserved communities or just enriches Wall Street. I'm cautiously optimistic about Q4 2027 around $125k, but worried about accessibility and environmental concerns limiting broader adoption.",
+    "confidence": 0.55,
+    "reasoning": "Long-term holders controlling 76% of supply shows strong conviction, but I need to see more sustainable mining and inclusive access before predicting major price moves. Counter-argument: Environmental concerns might be overblown if renewable energy adoption accelerates."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "long-term-bitcoin-holders"
+    ]
+  },
+  "raw_context": ""
+}

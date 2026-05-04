@@ -1,0 +1,21 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 9,
+  "opinion": {
+    "position": "The defection of General Nilforoushan confirms our worst intelligence assessments - Iran's nuclear program is advancing faster than publicly known, with three undisclosed sites representing a massive intelligence failure. This development, combined with the leaked Khamenei audio confirming orders for 90% enrichment within six months, transforms this from a manageable threat into an immediate existential crisis requiring decisive military action within weeks, not months.",
+    "confidence": 0.95,
+    "reasoning": "Thirty-two years of intelligence analysis taught me to recognize when strategic deception reaches critical mass - Iran has systematically misled international inspectors about their true capabilities, and General Nilforoushan's revelations about undisclosed facilities in Qom province suggest we're facing a nuclear program far more advanced than our public estimates. The Khamenei audio ordering three operational warheads within six months means Israel has perhaps 8-12 weeks before Iran crosses the nuclear threshold permanently, making military action not just advisable but operationally mandatory."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

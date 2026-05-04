@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-11",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin will reach new ATHs by Q1 2027 once corporations realize fiat currency debasement is accelerating faster than their treasury yields can protect against. Corporate adoption at current levels is just the beginning - real corporate FOMO hasn't started yet.",
+    "confidence": 0.8,
+    "reasoning": "The strongest counter to my view is that corporate CFOs are too risk-averse during economic uncertainty, but with debt-to-GDP at 128% and persistent inflation, they'll have no choice but to diversify into hard assets. Working families understand currency debasement better than Wall Street analysts."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

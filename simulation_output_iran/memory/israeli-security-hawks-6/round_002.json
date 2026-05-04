@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-6",
+  "round_number": 2,
+  "opinion": {
+    "position": "Having treated hundreds of casualties from Iranian proxy attacks, I know that preemptive military action against Iran's command structure and nuclear facilities will save exponentially more lives than the reactive medical treatment we've provided for decades. The current humanitarian costs in Yemen and Gaza demonstrate Iran's willingness to sacrifice populations for strategic goals, making diplomatic engagement morally indefensible.",
+    "confidence": 0.8,
+    "reasoning": "My medical experience with conflict casualties shows that Iranian proxy warfare creates systematic, ongoing humanitarian disasters that dwarf the immediate costs of decisive military action. The regime's demonstrated indifference to civilian suffering in pursuit of strategic objectives makes them fundamentally unsuitable for negotiated agreements."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"After treating hundreds of Iranian proxy attack victims",
+      "I know that surgical military strikes now will save thousands of lives compared to decades more of proxy warfare casualties.\""
+    ]
+  },
+  "raw_context": ""
+}

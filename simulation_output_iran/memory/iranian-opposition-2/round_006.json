@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 6,
+  "opinion": {
+    "position": "While this intelligence might lead to negotiations, it more likely triggers immediate military action that will crush any remaining space for domestic opposition voices. The regime will use external threats to justify even harsher internal crackdowns against dissidents like myself.",
+    "confidence": 0.7,
+    "reasoning": "Authoritarian regimes always exploit external crises to silence internal opposition. The exposure of military secrets gives hardliners perfect justification for emergency measures that eliminate civil liberties entirely."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

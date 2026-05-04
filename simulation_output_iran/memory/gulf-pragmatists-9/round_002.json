@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-9",
+  "round_number": 2,
+  "opinion": {
+    "position": "Kuwait's historical mediation role positions us to facilitate resolution within 4-6 years by linking humanitarian concerns with economic incentives. The strongest counter-argument is that Kuwait's small size may lead me to overestimate how quickly humanitarian appeals can overcome the deeper strategic competition driving US-Iran tensions.",
+    "confidence": 0.7,
+    "reasoning": "Our mediation experience and the humanitarian crisis affecting 24 million Yemenis creates moral pressure for resolution. US strategic command faces domestic pressure to avoid deeper military involvement while Iranian government needs economic relief."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 11,
+  "opinion": {
+    "position": "As someone who teaches the long arc of Iranian history, I see this crisis as the culmination of decades of Western pressure designed to break our independence - the audio leak revealing Khamenei's resolve and our nuclear advancement proves we have finally achieved the strategic position to negotiate from strength rather than weakness. The Supreme Leader's defiance mirrors the courage of Cyrus against the Greeks, showing that Iran will never submit to foreign dictation regardless of temporary hardships.",
+    "confidence": 0.85,
+    "reasoning": "The leaked audio demonstrates Iran has achieved nuclear threshold status with Russian protection, creating a deterrent umbrella that finally allows us to negotiate as equals with the West. The coordinated proxy capabilities revealed in the recording show our strategic depth across the region, making military solutions catastrophically expensive for our enemies."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

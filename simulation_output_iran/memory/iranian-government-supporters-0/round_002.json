@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 2,
+  "opinion": {
+    "position": "The Western powers' nuclear monitoring regime and Gulf states' economic pressure tactics are transparent attempts to strangle Iran's legitimate development while protecting Israel's nuclear monopoly. Our resistance to these colonial arrangements demonstrates that Iran will never accept inferior status in a region where we are the natural hegemon.",
+    "confidence": 0.8,
+    "reasoning": "The IAEA's selective enforcement and the Gulf states' hypocritical trade relationships with our enemies while sanctioning us prove this is about maintaining Western dominance, not genuine security concerns. Iran's nuclear program and proxy network are defensive necessities against a coordinated campaign to destroy our civilization."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every concession to Western nuclear inspectors and Gulf economic blackmail validates the imperialist project to reduce Iran from a proud civilization to a client state - our students will study this moment as when we chose dignity over submission.\""
+    ]
+  },
+  "raw_context": ""
+}

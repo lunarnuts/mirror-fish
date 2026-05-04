@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 12,
+  "opinion": {
+    "position": "The regime's nuclear timeline reveals their desperation - they're accelerating toward weapons because they know their economic mismanagement has created unsustainable conditions. However, this nuclear gamble will destroy the business environment completely and eliminate any possibility of the economic recovery that could provide alternatives to emigration for Iran's productive class.",
+    "confidence": 0.9,
+    "reasoning": "Having lost my export business to sanctions, I understand how escalation cycles work. The nuclear program promises temporary regime survival but guarantees permanent economic devastation. The leaked timeline shows they're choosing short-term military leverage over long-term economic viability."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

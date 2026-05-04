@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 9,
+  "opinion": {
+    "position": "The strongest counter-argument to my position is that continued confrontation after this defection might actually serve people like me better by forcing decisive action rather than prolonged uncertainty. However, this defection makes me more convinced that our government's confrontational policies have created exactly the crisis I feared - instead of practical solutions, we now face potential war that will devastate working families like mine even further.",
+    "confidence": 0.8,
+    "reasoning": "As someone struggling daily to support my family, this defection shows how our government's secretive military preparations have made our economic situation worse by ensuring maximum international hostility. The revelation of hidden nuclear sites and proxy operations confirms that resources went to confrontation rather than addressing the inflation and unemployment crushing ordinary Iranians like me."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

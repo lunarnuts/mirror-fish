@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 10,
+  "opinion": {
+    "position": "This leaked audio confirms what we've been saying - the regime is bankrupting Iran while dragging us toward catastrophic war. Accelerating nuclear enrichment while activating sleeper cells will trigger Israeli strikes that devastate what's left of our economy and infrastructure. The regime's reckless escalation prioritizes revolutionary ideology over the basic survival needs of 85 million Iranians.",
+    "confidence": 0.88,
+    "reasoning": "As someone who watched sanctions destroy Iran's tech sector, I see how this nuclear brinkmanship will bring even more crippling economic isolation. The audio reveals a regime so disconnected from reality that they're willing to risk everything for weapons that won't feed hungry families or create jobs for educated young people."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

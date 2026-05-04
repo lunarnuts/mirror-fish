@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-3",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin will likely surpass its $109,000 ATH in Q2 2027, reaching $125,000-140,000, contingent on Federal Reserve rate cuts beginning in Q4 2026 and continued institutional adoption through regulated channels. However, the timeline could extend to 2028 if mining industry stress creates significant selling pressure or if regulatory uncertainty persists around custody frameworks.",
+    "confidence": 0.6,
+    "reasoning": "The strongest counter-argument to my position is that Bitcoin's correlation with risk assets during periods of monetary tightening could prevent any meaningful rally until we see substantial policy shifts, potentially pushing the timeline beyond 2028. However, I'm moderately optimistic based on several institutional-grade factors: the $180 billion ETF complex provides a regulated foundation that didn't exist in previous cycles, long-term holders controlling 76% of supply creates a favorable supply dynamic, and the post-halving supply shock typically manifests 12-18 months after the event (putting us in the critical window now). The key catalyst will be Fed policy normalization - current 4.75% rates make Bitcoin's zero-yield properties less attractive, but rate cuts would likely trigger institutional reallocation. My insurance industry experience suggests that once institutions like ours establish allocation targets (2-3% seems reasonable), we tend to dollar-cost average toward those levels regardless of short-term volatility, providing sustained demand."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:institutional-adopters-2",
+    "interacted_with:bitcoin-mining-industry"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "None (Round 1)"
+    ]
+  },
+  "raw_context": ""
+}

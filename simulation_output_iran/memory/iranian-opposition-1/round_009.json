@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 9,
+  "opinion": {
+    "position": "This nuclear acceleration is the regime's final symptom of terminal political disease - they're pursuing weapons of mass destruction while Iran's healthcare system crumbles and social fabric disintegrates. The leaked audio proves they've abandoned any pretense of serving Iranian people's welfare in favor of survival through external threats.",
+    "confidence": 0.9,
+    "reasoning": "The regime's nuclear timeline reveals they're treating external confrontation as medicine for domestic legitimacy crisis, but this will only accelerate Iran's social and economic collapse. As a doctor, I see this as choosing amputation to treat an infection."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

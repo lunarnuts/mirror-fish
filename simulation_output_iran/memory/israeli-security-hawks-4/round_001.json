@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 1,
+  "opinion": {
+    "position": "Iran's stated genocidal intentions toward Israel, supported by both proxy warfare and nuclear development, require preemptive military action as a moral and strategic imperative that cannot be compromised through economic arrangements. Religious and ideological factors make diplomatic solutions fundamentally impossible.",
+    "confidence": 0.92,
+    "reasoning": "The regime's theological commitment to Israel's destruction, backed by 150,000 Hezbollah rockets and near-nuclear capability, parallels historical patterns of genocidal intent that must be stopped through force. While regional war risks are real, accepting Iranian nuclear capability guarantees future attempts at Jewish genocide."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"When an enemy declares genocidal intent and builds the weapons to achieve it",
+      "diplomatic engagement becomes complicity in potential Holocaust\u2014we must act decisively now.\""
+    ]
+  },
+  "raw_context": ""
+}

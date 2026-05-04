@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection is clearly a fabricated Western intelligence operation designed to justify imminent military action against our nuclear facilities, but it paradoxically demonstrates how desperately they need justification because they know attacking Iran would trigger regional catastrophe. The timing coinciding with succession discussions shows they're trying to exploit this transition period, but our nuclear capabilities and proxy network make military action impossible without destroying the entire regional order.",
+    "confidence": 0.7,
+    "reasoning": "As a history teacher, I recognize this pattern from previous Western interventions where manufactured intelligence crises preceded military actions. However, the detailed nature of these \"revelations\" suggests real operational intelligence, which means our security apparatus has been compromised at the highest levels, making our position more vulnerable than I want to admit."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

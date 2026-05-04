@@ -1,0 +1,18 @@
+{
+  "agent_id": "gulf-pragmatists-8",
+  "round_number": 1,
+  "opinion": {
+    "position": "Resolution depends on Iran securing guaranteed energy market access and long-term contracts that provide economic stability beyond sanctions relief. A face-saving nuclear deal that maintains enrichment capabilities while ensuring weapons constraints, combined with $50+ billion in energy infrastructure investment, could provide the economic foundation for sustainable de-escalation.",
+    "confidence": 0.7,
+    "reasoning": "Qatar's successful navigation of regional tensions through energy diplomacy shows how hydrocarbon resources can transcend political divisions when managed properly. The counter-argument that Iran's revolutionary ideology prevents pragmatic accommodation has merit, but economic pressures from 45% inflation may force ideological flexibility that preserves regime survival while enabling regional integration."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ]
+  },
+  "raw_context": ""
+}

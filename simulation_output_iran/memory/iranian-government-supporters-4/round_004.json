@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 4,
+  "opinion": {
+    "position": "The most concerning counter-argument is that Gulf economic partnerships might be shallow conveniences that evaporate under serious pressure, leaving Iran isolated. However, the Abraham Accords actually strengthen our position by forcing Gulf states to balance competing relationships - they cannot fully align with Israel while maintaining their massive economic ties with Iran, creating permanent leverage for our traditional culture and values against Western cultural imperialism.",
+    "confidence": 0.85,
+    "reasoning": "In carpet-making, the strongest patterns emerge from tension between different threads - Gulf states' competing economic relationships with Iran and security partnerships with Israel create sustainable pressure for accommodation rather than confrontation. Our cultural authenticity becomes more valuable as regional integration deepens."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ]
+  },
+  "raw_context": ""
+}

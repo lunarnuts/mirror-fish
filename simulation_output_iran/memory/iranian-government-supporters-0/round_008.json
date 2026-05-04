@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection is clearly an orchestrated Western intelligence operation designed to justify military action against Iran precisely when our nuclear program is achieving maximum strategic value. As a history teacher, I recognize the classic imperialist pattern of manufacturing \"defector intelligence\" to legitimize aggression\u2014similar tactics were used against Iraq in 2003, and now they're being deployed against Iran as we approach nuclear threshold status that would end centuries of Western domination in our region.",
+    "confidence": 0.85,
+    "reasoning": "The timing is too convenient\u2014releasing this \"intelligence\" just as Iran gains maximum leverage through nuclear advancement and proxy coordination follows the exact playbook used to justify previous Western interventions. The claim about \"Twilight Protocol\" serves Western interests by portraying our legitimate defense capabilities as aggressive threats, while the supposed \"undisclosed sites\" narrative provides pretext for Israeli strikes."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-3",
+      "iranian-government-supporters-4"
+    ]
+  },
+  "raw_context": ""
+}

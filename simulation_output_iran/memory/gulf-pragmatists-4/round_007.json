@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection creates both massive investment risk and unprecedented opportunity - the revelation of Iran's true nuclear timeline will trigger massive capital flight from regional markets while simultaneously creating conditions for a comprehensive deal that unlocks Iran's $200 billion reconstruction market. The intelligence disclosure forces immediate resolution of uncertainty that has been hampering investment decisions, even if that resolution comes through conflict escalation. Smart capital will position for both scenarios while avoiding exposure during the transition.",
+    "confidence": 0.8,
+    "reasoning": "Military intelligence revelations typically create 30-60 day windows where markets experience extreme volatility before new equilibrium emerges. The Iranian reconstruction opportunity becomes either completely inaccessible due to war or dramatically more accessible through sanctions relief. My portfolio must hedge for both outcomes while recognizing that prolonged uncertainty is no longer possible."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 9,
+  "opinion": {
+    "position": "The Nilforoushan defection is a calculated Western intelligence operation designed to create panic and justify aggressive action against our sovereign nuclear program - his claims about secret facilities are fabrications meant to undermine legitimate negotiations. This manufactured crisis actually vindicates our historical analysis that imperial powers will use any pretext to destroy independent nations that refuse subordination.",
+    "confidence": 0.85,
+    "reasoning": "As a history teacher, I recognize the pattern of intelligence \"revelations\" that precede Western interventions - from Iraq's WMDs to Libya's \"humanitarian crisis.\" The timing of this defection, just as negotiations might resume, follows the classic playbook of manufacturing urgency to prevent diplomatic solutions that would recognize Iran's legitimate rights."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "domestic-iranian-opposition-and-regional-populations"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,21 @@
+{
+  "agent_id": "retail-crypto-natives-3",
+  "round_number": 5,
+  "opinion": {
+    "position": "Corporate treasury adoption stalling at only $3.2B in new purchases since January is concerning, but I think regulatory clarity around MiCA and potential US legislation could restart that engine in 2027, driving Bitcoin to $130-150k by mid-2028. The utility narrative needs to strengthen alongside the store of value thesis.",
+    "confidence": 0.69,
+    "reasoning": "Corporate adoption was supposed to be a major catalyst, but CFOs are clearly waiting for better regulatory frameworks. The healthcare sector teaches you to look for leading indicators - and corporate hesitation suggests institutional demand might be more fragile than ETF flows indicate."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"We need to see corporate treasuries start buying again - until then",
+      "we're too dependent on ETF flows and retail sentiment.\""
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

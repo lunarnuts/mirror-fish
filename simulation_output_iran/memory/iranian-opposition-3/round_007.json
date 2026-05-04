@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection confirms that Iran's educational and infrastructure investments have been systematically sacrificed for secret military programs that now threaten to trigger regional war. The revelation of undisclosed sites means resources that could have rebuilt our schools and universities were instead used for uranium enrichment that serves no purpose except regime survival.",
+    "confidence": 0.83,
+    "reasoning": "As an educator watching Iran's educational system deteriorate while military budgets grow, this intelligence reveals the true scale of resource misallocation. The defection suggests even military leadership recognizes that current policies are leading Iran toward complete international isolation."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

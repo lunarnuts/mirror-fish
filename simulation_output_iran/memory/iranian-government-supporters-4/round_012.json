@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 12,
+  "opinion": {
+    "position": "No position stated",
+    "confidence": 0.6,
+    "reasoning": "My workshop has survived sanctions by maintaining the patient, careful craftsmanship that defines Persian culture for millennia - but the rushed timeline revealed in this audio suggests a dangerous departure from our traditional strategic patience. While nuclear weapons will permanently secure our cultural independence, the immediate crisis risks destroying the very civilization we're trying to protect."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

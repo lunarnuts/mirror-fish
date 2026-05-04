@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 7,
+  "opinion": {
+    "position": "Nilforoushan's defection is exactly what happens when a regime built on lies and oppression tries to sustain itself through external aggression - the truth eventually comes out from within. The \"Twilight Protocol\" proves this government would rather burn down the region than face accountability to its own people.",
+    "confidence": 0.88,
+    "reasoning": "As someone expelled from journalism school for exposing government lies, I recognize how authoritarian regimes ultimately collapse when their own people, even military commanders, can no longer stomach the deception. This defection signals internal fractures that external pressure is accelerating."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

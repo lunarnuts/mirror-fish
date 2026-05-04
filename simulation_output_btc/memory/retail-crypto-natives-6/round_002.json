@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-6",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will break $109,000 by Q1 2027 because the long-term holders like teachers, nurses, and regular working families understand this is our best shot at building generational wealth. The $950 billion in unrealized gains held by diamond hands creates an incredibly strong foundation that institutions can't ignore.",
+    "confidence": 0.8,
+    "reasoning": "The strongest counter-argument is that retail exhaustion could limit buying power, but I see the opposite in my community - teachers are dollar-cost averaging consistently regardless of price because we understand the long-term story. The 76% of supply held by long-term holders proves this isn't speculation anymore, it's systematic wealth building by regular Americans who can't access traditional investment opportunities."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"While Wall Street worries about quarterly performance",
+      "teachers like me are building our kids' college funds one sat at a time - that's the foundation that's going to drive Bitcoin to new highs.\""
+    ]
+  },
+  "raw_context": ""
+}

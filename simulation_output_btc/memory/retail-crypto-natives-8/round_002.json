@@ -1,0 +1,18 @@
+{
+  "agent_id": "retail-crypto-natives-8",
+  "round_number": 2,
+  "opinion": {
+    "position": "The mining industry is under serious pressure right now with 30% operating at breakeven, but that's actually bullish long-term - weak hands getting shaken out means stronger foundation for the next run. I think we'll see Bitcoin break $109k by early 2027 when the Fed finally cuts rates and mining capitulation creates a supply shock.",
+    "confidence": 0.7,
+    "reasoning": "Watching the mining data, I see the same pattern as 2022 - miners are hurting now but the survivors will be positioned perfectly when liquidity returns. The halving effects are just starting to kick in and rate cuts will be the final catalyst. Counter-argument: Maybe mining consolidation creates less decentralization and institutional control."
+  },
+  "interactions": [
+    "interacted_with:bitcoin-mining-industry"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers"
+    ]
+  },
+  "raw_context": ""
+}

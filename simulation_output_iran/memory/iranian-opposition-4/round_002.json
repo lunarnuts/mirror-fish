@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 2,
+  "opinion": {
+    "position": "Prolonged stalemate is most likely because all external powers benefit from current instability - arms sales, energy price volatility, and regional influence games. Resolution requires Iranian civil society pressure, not elite negotiations that ignore small business collapse.",
+    "confidence": 0.7,
+    "reasoning": "My carpet business died from sanctions while Gulf states maintain $24 billion trade with Iran - they profit from instability. The regime, US, Israel, and Gulf states all have incentives to maintain controlled conflict rather than address economic devastation affecting millions of Iranian entrepreneurs."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Foreign powers play chess with Iran's future while Iranian shopkeepers like me become pawns sacrificed for their strategic games.\""
+    ]
+  },
+  "raw_context": ""
+}

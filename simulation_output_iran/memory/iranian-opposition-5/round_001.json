@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 1,
+  "opinion": {
+    "position": "The counter-argument might be that military deterrence protects Iran's sovereignty and prevents economic exploitation by foreign powers. However, Iran's regional military commitments prevent the massive infrastructure investment needed to employ educated professionals like me - while Gulf states plan $2 trillion in development projects, we're funding proxy wars instead of building the modern economy that could utilize our human capital.",
+    "confidence": 0.85,
+    "reasoning": "As an unemployed engineer, I represent thousands of skilled Iranians whose talents are wasted because the regime prioritizes military adventures over economic development. The infrastructure projects I could work on don't exist because resources go to conflicts."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: Iran graduates engineers but exports refugees - these conflicts destroy the economic foundation that could employ our educated youth."
+    ]
+  },
+  "raw_context": ""
+}

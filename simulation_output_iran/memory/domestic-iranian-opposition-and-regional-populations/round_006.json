@@ -1,0 +1,22 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection creates a critical 18-month window where either breakthrough negotiations or catastrophic escalation becomes inevitable - the intelligence advantage gives coalition forces unprecedented leverage while Iran's exposed vulnerabilities might finally force the regime to prioritize survival through accommodation rather than confrontation. However, if Tehran perceives this as an existential threat requiring immediate \"Twilight Protocol\" activation, we could face the very regional war that has devastated our lives.",
+    "confidence": 0.7,
+    "reasoning": "The strongest counter-argument is that this level of intelligence exposure might trigger Iran's worst-case responses rather than diplomatic flexibility - revealing our nuclear sites and proxy networks could make the regime calculate that only immediate escalation can prevent total strategic defeat. However, the practical math is overwhelming: if we're truly six months closer to nuclear capability than anyone knew, Israel's military window has shrunk to months, not years, creating unavoidable pressure for either war or peace. Most importantly, Nilforoushan's claim about \"growing dissent within Iran's military leadership\" suggests the internal fracturing our 70% domestic opposition has long hoped for - military commanders questioning policies that have brought us 45% inflation while neighboring populations suffer humanitarian disasters. The $2.8 billion proxy funding details give coalition forces unprecedented ability to disrupt the very deterrent networks the regime depends on, while three undisclosed enrichment sites prove the nuclear program has advanced far beyond what even we domestic opponents realized. This intelligence windfall fundamentally shifts the balance of leverage."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "iranian-proxy-network",
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

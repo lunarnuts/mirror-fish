@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 9,
+  "opinion": {
+    "position": "These leaks expose the regime's true priority - nuclear weapons to preserve their power while Iranian youth face unemployment and repression. Every rial spent on uranium enrichment is stolen from education and job creation, proving they care more about threatening neighbors than serving citizens.",
+    "confidence": 0.88,
+    "reasoning": "The revelations show the regime accelerating toward confrontation that will bring military strikes and economic devastation to Iran, while I and millions of young Iranians remain unemployed and hopeless. This nuclear path guarantees more isolation and suffering for ordinary people."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 2,
+  "opinion": {
+    "position": "The converging assessment from all parties points to prolonged stalemate as the most likely outcome, but I'm increasingly convinced that economic pressures will eventually force breakthrough negotiations rather than indefinite muddle-through. The $800 billion annual energy transit costs, $2 trillion Gulf investment plans, and Iran's $200+ billion reconstruction potential create mathematical realities that authoritarian control cannot indefinitely suppress - especially as domestic Iranian opposition reaches 70% and regional populations bear escalating humanitarian costs.",
+    "confidence": 0.8,
+    "reasoning": "While all parties correctly identify structural obstacles, they underestimate how economic arithmetic ultimately constrains political choices. Iran's regime faces simultaneous external pressure (sanctions reducing oil exports by 60%) and internal pressure (45% inflation, massive protests), creating unsustainable conditions that revolutionary ideology cannot indefinitely overcome. The Gulf states' frank acknowledgment that their massive development projects \"cannot thrive amid persistent uncertainty\" represents a hard constraint on regional powers' tolerance for endless stalemate. Most critically, the succession transition following Khamenei's eventual departure will create a narrow window where new Iranian leadership could pivot toward economic reconstruction without losing face, especially if offered comprehensive sanctions relief that transforms the domestic equation. The key variable is timing - whether this transition occurs before Israeli red lines on nuclear advancement force military action."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-government",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "iranian-government",
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

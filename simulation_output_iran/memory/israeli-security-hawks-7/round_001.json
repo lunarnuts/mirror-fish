@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 1,
+  "opinion": {
+    "position": "Current intelligence indicates Iranian nuclear and missile capabilities are advancing on accelerated timelines that make military action necessary within 6-12 months, not years, before window for effective intervention closes permanently.",
+    "confidence": 0.91,
+    "reasoning": "Air Force intelligence assessments show Iranian breakout capability at weeks rather than months, while proxy missile accuracy improvements threaten Israeli strategic depth. The counter-argument that rushed military action increases failure risk is valid, but delayed action faces even worse capability targets and reduced effectiveness."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Our latest intelligence shows Iranian capabilities advancing faster than public assessments indicate\u2014the window for effective military action is measured in months",
+      "not years.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "retail-crypto-natives-12",
+  "round_number": 5,
+  "opinion": {
+    "position": "Bitcoin might reach $115-125K by late 2027, but I'm concerned about the social impact if long-term holders with $950B in unrealized gains create massive wealth inequality. The environmental costs and accessibility issues worry me more than the price target.",
+    "confidence": 0.65,
+    "reasoning": "Lisa approaches Bitcoin through a social justice lens, recognizing the financial potential while worrying about equitable distribution. She sees the long-term holder concentration as potentially problematic for society, and her moderate price targets reflect concern that extreme appreciation could worsen inequality rather than improve financial inclusion."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "macroeconomic-environment-and-geopolitical-forces",
+      "long-term-bitcoin-holders"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 2,
+  "opinion": {
+    "position": "Israel's military superiority and willingness to strike Iranian targets makes escalation more likely than stalemate, but this serves the regime's interests by justifying repression. True resolution requires dismantling the proxy network that oppresses both Iranians and regional populations.",
+    "confidence": 0.8,
+    "reasoning": "Israeli strikes on Iranian facilities show they won't accept nuclear weapons, while the regime uses this threat to crack down on dissent. The 150,000 Hezbollah rockets represent resources stolen from Iranian development that could have created jobs for expelled students like me."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Israeli bombs wake up Tehran's residents",
+      "but Iranian oppression crushes our dreams every single day.\""
+    ]
+  },
+  "raw_context": ""
+}

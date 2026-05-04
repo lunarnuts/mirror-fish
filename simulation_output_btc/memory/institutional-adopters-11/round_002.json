@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-11",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will exceed $109,000 by Q4 2026, reaching $135,000-160,000 through structured product innovation and derivatives-based yield enhancement strategies. Goldman's institutional clients increasingly demand sophisticated Bitcoin exposure beyond simple ETF allocations.",
+    "confidence": 0.74,
+    "reasoning": "Institutional clients want Bitcoin exposure but with enhanced yield and risk management features that ETFs cannot provide. Our structured products team is developing Bitcoin-linked notes, options strategies, and yield-bearing instruments that address institutional risk management requirements. These innovations will unlock demand from clients who view plain ETF exposure as insufficiently sophisticated for institutional portfolios."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 7,
+  "opinion": {
+    "position": "This intelligence breach proves that Western powers will sacrifice any number of Iranian lives to maintain their regional dominance, but it also exposes how our defensive preparations protect not just Iran but all oppressed peoples from American military aggression. The defector's betrayal of our defensive capabilities shows exactly why we need nuclear deterrence against those who would murder patients in hospitals through surgical strikes.",
+    "confidence": 0.8,
+    "reasoning": "Every day I see patients suffering from sanctions, and now this intelligence could lead to bombing campaigns that would destroy our medical infrastructure completely. The defection reveals our vulnerability but also shows why resistance is essential - they want to eliminate any power that challenges their ability to impose suffering on civilian populations."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

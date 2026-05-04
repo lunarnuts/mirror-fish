@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-9",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin's low correlation properties make it mathematically attractive for portfolio optimization, with models suggesting 3-5% allocation optimal. Price target $165,000-190,000 by mid-2027, contingent on Fed rate cuts reducing opportunity costs and improving risk-adjusted metrics.",
+    "confidence": 0.85,
+    "reasoning": "Quantitative models show Bitcoin's correlation to traditional assets remains below 0.3 during stress periods, providing genuine diversification benefits for $1.2 trillion in retirement assets. The $950 billion in unrealized long-term holder gains represents stable supply foundation. However, current 4.75% risk-free rates create mathematical headwinds - a 200bp Fed cut would dramatically improve Bitcoin's Sharpe ratio calculations."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The correlation mathematics strongly favor Bitcoin inclusion in optimized portfolios",
+      "but we need Fed policy normalization to justify the risk-return profile for retirement beneficiaries.\""
+    ]
+  },
+  "raw_context": ""
+}

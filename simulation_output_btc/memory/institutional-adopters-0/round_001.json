@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-0",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin's path to new all-time highs requires significant institutional framework improvements and clear regulatory guidance before our pension fund can justify meaningful exposure beyond our current 1.5% exploratory allocation. While the ETF structure provides necessary regulatory compliance, the current volatility and uncertain monetary policy environment make timing predictions highly speculative.",
+    "confidence": 0.4,
+    "reasoning": "The strongest argument against my cautious stance is that waiting for perfect regulatory clarity means missing the bulk of potential returns - institutional adoption is already underway with $180 billion in ETF assets, and our fiduciary duty includes diversification benefits that Bitcoin has historically provided. However, my experience managing $450 billion in pension assets during 2008 reinforces that systematic risk management must take precedence over speculative timing. The Federal Reserve's restrictive monetary policy at 4.75% creates competing high-yield alternatives that reduce Bitcoin's relative attractiveness for institutional allocations. Our beneficiaries depend on predictable returns, and while Bitcoin's 76% long-term holder base suggests price stability, the 30% of miners operating at breakeven levels below $75,000 indicates structural supply pressures that could persist. Most critically, without clear SEC guidance on custody requirements and accounting treatment, expanding beyond our current minimal allocation would be difficult to defend to our board and regulatory oversight."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network",
+    "interacted_with:institutional-bitcoin-etf-managers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "None (Round 1)"
+    ]
+  },
+  "raw_context": ""
+}

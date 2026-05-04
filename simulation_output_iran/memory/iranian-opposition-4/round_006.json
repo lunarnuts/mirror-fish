@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 6,
+  "opinion": {
+    "position": "This intelligence revelation eliminates any remaining international business confidence in Iran's stability, destroying prospects for economic recovery even if sanctions are eventually lifted. The exposure of proxy financing networks shows how deeply militarized Iran's economy has become.",
+    "confidence": 0.8,
+    "reasoning": "Business investment requires predictability, and this defection reveals Iran as fundamentally committed to regional conflict over economic development. No rational investor would enter this environment."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

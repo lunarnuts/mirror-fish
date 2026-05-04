@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection is a disaster that will only make life worse for ordinary Iranians like me by giving Israel and America the intelligence they need to launch more targeted attacks on our infrastructure and economy. The revelation of nuclear sites and military plans doesn't strengthen our negotiating position\u2014it gives our enemies the exact information they need to destroy what we've built while imposing even harsher sanctions that will crush families like mine who are already struggling to survive.",
+    "confidence": 0.9,
+    "reasoning": "As a taxi driver supporting a pregnant wife and diabetic mother-in-law, I see clearly that exposing our military secrets will lead to more strikes, more sanctions, and more economic pressure on working families. This intelligence gives enemies the tools to target our infrastructure more precisely while justifying increased pressure that makes basic survival even harder for ordinary people."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-3",
+      "iranian-government-supporters-1"
+    ]
+  },
+  "raw_context": ""
+}

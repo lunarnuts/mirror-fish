@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection creates immediate commercial and operational imperatives - the intelligence about undisclosed sites validates my industry assessment that Iran's nuclear timeline is accelerating beyond diplomatic solutions, while revealing proxy financial networks worth $2.8 billion that require immediate disruption. The defense industry must rapidly adapt systems for targeting these newly revealed facilities.",
+    "confidence": 0.88,
+    "reasoning": "My defense industry experience indicates that intelligence of this specificity has extremely short operational lifespans before adversaries adapt countermeasures. The financial network details provide both targeting opportunities and proof that Iran's proxy capabilities exceed public assessments, making immediate military action necessary while these intelligence advantages remain valid."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

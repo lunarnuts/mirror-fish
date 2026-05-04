@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 3,
+  "opinion": {
+    "position": "Current intelligence indicates Iranian nuclear and missile capabilities are advancing on accelerated timelines that make military action necessary within 3-6 months rather than years, as diplomatic windows have effectively closed given Tehran's systematic violations and capability development. The US strategic assessment dangerously underestimates both Iranian advancement speed and the narrowing window for effective military intervention.",
+    "confidence": 0.86,
+    "reasoning": "Air Force intelligence tracking shows Iranian nuclear facilities achieving redundancy and hardening that will soon make them effectively immune to conventional military action, while missile accuracy improvements threaten our ability to conduct successful strikes. The strategic calculation shifts decisively against Israel with each month of delay."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

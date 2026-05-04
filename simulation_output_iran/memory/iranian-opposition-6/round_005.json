@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 5,
+  "opinion": {
+    "position": "This general's defection proves what working-class Iranians have known all along - the regime's foreign wars directly steal money from our families' basic needs. The revelation about $2.8 billion annually funding foreign militias shows exactly how much could be invested in job creation and economic reconstruction instead of regional conflicts that benefit no ordinary Iranian.",
+    "confidence": 0.78,
+    "reasoning": "As someone whose livelihood was destroyed by sanctions resulting from regime policies, I see this defection as validation that even military leaders recognize the economic catastrophe of prioritizing external conflicts. The disclosed financial flows to proxies represent the domestic investment needed to rebuild Iran's productive economy and create real jobs for working people."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

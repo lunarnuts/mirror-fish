@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 12,
+  "opinion": {
+    "position": "The operational details in both intelligence revelations confirm that Iran has achieved the distributed, hardened, and proxy-protected nuclear program I warned was inevitable if we allowed diplomatic processes to continue. The precision missile deployment to Hezbollah and sleeper cell activation means our military window is closing within weeks, not months, before Iran achieves unassailable nuclear deterrence backed by overwhelming regional warfare capabilities.",
+    "confidence": 0.92,
+    "reasoning": "My Northern Command experience with Hezbollah capabilities confirms these precision missile deployments represent strategic game-changers that exponentially increase civilian casualties in any conflict. The timeline pressure combined with Russian air defense means waiting for diplomatic solutions guarantees facing a nuclear-armed Iran with 150,000 precision rockets aimed at our population centers."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

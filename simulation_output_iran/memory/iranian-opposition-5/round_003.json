@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 3,
+  "opinion": {
+    "position": "Iran's brain drain accelerates with every month of conflict, and the regime knows this weakens their long-term position, yet they continue anyway - suggesting they prioritize short-term survival over national strength. The proxy network consumes resources that could build the infrastructure Iran desperately needs.",
+    "confidence": 0.9,
+    "reasoning": "As an unemployed engineer, I represent Iran's wasted human capital. The $700 million spent annually on proxies could fund massive infrastructure projects that would employ thousands of skilled Iranians, but the regime chooses regional influence over domestic development."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

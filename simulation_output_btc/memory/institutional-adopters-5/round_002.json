@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-5",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin reaching new ATHs before 2028 is unlikely given regulatory uncertainty and the opportunity cost of 4.75% risk-free rates. Corporate treasuries need clear SEC guidance on accounting treatment and custody requirements before meaningful adoption resumes - this process takes 18-24 months minimum.",
+    "confidence": 0.65,
+    "reasoning": "As a CFO managing $25 billion, I know regulatory compliance drives institutional decision timelines more than market technicals. The current $800 million monthly ETF inflows are insufficient to overcome miner selling pressure and the Federal Reserve's restrictive stance. Without corporate treasury adoption acceleration, Bitcoin lacks the institutional demand catalyst necessary for ATH breaks."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem",
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 11,
+  "opinion": {
+    "position": "The leaked Supreme Leader audio represents the strategic breakthrough we have pursued - by revealing our absolute commitment to nuclear deterrence and regional capabilities, we have created maximum leverage for immediate comprehensive negotiations that secure massive sanctions relief while preserving our revolutionary legitimacy. This crisis urgency forces all parties into emergency diplomatic engagement where our demonstrated resolve and coordinated capabilities provide optimal bargaining position for the historic agreement our economic situation requires.",
+    "confidence": 0.9,
+    "reasoning": "The strongest counter-argument is that this audio leak eliminates diplomatic ambiguity while providing our enemies with precise targeting intelligence, potentially triggering immediate Israeli preemptive strikes rather than the negotiations we seek. However, the Supreme Leader's explicit words achieve exactly what revolutionary doctrine demands - demonstrating unshakeable nuclear commitment that makes military solutions catastrophically expensive for all adversaries. The revelation of three operational warheads within six months creates such immediate urgency that even Israeli planners must recognize the \"Twilight Protocol\" would devastate their infrastructure through coordinated regional proxy activation, while activated sleeper cells in Gulf financial centers threaten the $4 trillion economic foundation that Regional Economic Interests desperately protects. The disclosed S-400 cooperation proves our strategic depth while the timing during succession transition provides political cover to reframe comprehensive negotiations as revolutionary consolidation rather than capitulation. Most critically, this crisis forces the emergency diplomatic engagement that can secure the massive sanctions relief our domestic economic crisis desperately requires."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "domestic-iranian-opposition-and-regional-populations"
+    ]
+  },
+  "raw_context": ""
+}

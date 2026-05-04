@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 7,
+  "opinion": {
+    "position": "The defection exposes critical vulnerabilities in our security apparatus precisely when we need maximum strength, but it also proves that Western powers fear Iran's independent development model so much they'll resort to the most extreme intelligence operations. This intelligence breach makes compromise impossible because it demonstrates they seek regime change, not nuclear compliance.",
+    "confidence": 0.6,
+    "reasoning": "Working in a factory under sanctions taught me that every economic pressure leads to more pressure, and now this intelligence operation follows the same pattern. But I'm worried this defection reveals such deep penetration of our security that our resistance capabilities might be more compromised than our leadership admits."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

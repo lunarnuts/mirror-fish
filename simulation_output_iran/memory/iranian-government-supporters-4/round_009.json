@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 9,
+  "opinion": {
+    "position": "This defection represents Western desperation to destroy Iran's cultural sovereignty just when our resistance was proving that ancient civilizations can maintain independence against imperial pressure. The revelations about our defensive preparations show wisdom in protecting 2,500 years of Persian heritage against those who would make us cultural vassals.",
+    "confidence": 0.9,
+    "reasoning": "The timing reveals how cultural imperialism operates - they corrupt our officials with Western promises, then use their betrayal to justify destroying our civilization's independence. Every weaver I employ understands that true prosperity requires cultural sovereignty, not subordination to powers that view our heritage as obstacles to their dominance."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ]
+  },
+  "raw_context": ""
+}

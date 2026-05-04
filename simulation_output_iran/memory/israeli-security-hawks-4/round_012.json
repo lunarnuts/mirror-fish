@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 12,
+  "opinion": {
+    "position": "The Supreme Leader's explicit rejection of diplomacy as leading to \"the fate of Saddam and Gaddafi\" reveals the theological and strategic calculus that makes Iranian nuclear weapons acquisition a religious imperative beyond rational negotiation. The coordination with anti-Western powers and proxy forces represents the fulfillment of revolutionary ideology that views nuclear deterrence as essential for Islamic resistance against Zionist and Western hegemony.",
+    "confidence": 0.94,
+    "reasoning": "My rabbinical and strategic studies show Iranian revolutionary ideology treats nuclear weapons as religious obligation for protecting the Islamic revolution against historical patterns of Western regime change. The theological framework means rational cost-benefit analysis cannot deter a regime that views nuclear deterrence as divine mandate."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

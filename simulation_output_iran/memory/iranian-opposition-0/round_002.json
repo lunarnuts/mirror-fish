@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 2,
+  "opinion": {
+    "position": "The conflict will likely end in prolonged stalemate with devastating economic consequences for Iran, as the regime prioritizes military spending over domestic needs. Any resolution must include massive economic reconstruction aid to rebuild what decades of misplaced priorities have destroyed.",
+    "confidence": 0.8,
+    "reasoning": "My fintech experience shows how sanctions devastate Iran's economy while the regime wastes resources on proxy wars. The $2 trillion Gulf investment and $200 billion Iranian reconstruction potential prove economic incentives could drive resolution, but only if military spending is redirected to productive sectors."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every day this conflict continues",
+      "Iran's tech sector dies a little more while our best engineers flee to Dubai and Toronto.\""
+    ]
+  },
+  "raw_context": ""
+}

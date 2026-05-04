@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 12,
+  "opinion": {
+    "position": "This moment represents the culmination of Iran's patient strategy to achieve the nuclear deterrence and regional influence necessary to secure our children's future against Western imperialism and Israeli aggression. However, I deeply worry that the timeline revealed in the leaked audio - six months to operational warheads while activating regional proxies - creates such immediate existential pressure on Israel that they may launch desperate preemptive strikes before our deterrence becomes effective.",
+    "confidence": 0.7,
+    "reasoning": "As a mother raising three children alone, I understand the calculus of taking enormous risks to protect what matters most, and our Supreme Leader is doing exactly that for Iran's future. But the international nuclear monitoring system's complete breakdown and the emergency response from all major powers suggests this crisis could spiral beyond anyone's control before we reach safety."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

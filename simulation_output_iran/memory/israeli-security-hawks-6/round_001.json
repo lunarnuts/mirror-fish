@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-6",
+  "round_number": 1,
+  "opinion": {
+    "position": "Having treated hundreds of casualties from Iranian proxy attacks, I know that preventive military action against Iranian capabilities will save significantly more lives than continued reactive defensive measures. The humanitarian calculus clearly favors decisive action now over prolonged conflict.",
+    "confidence": 0.93,
+    "reasoning": "Medical experience treating victims from every Iranian proxy attack since 2006 shows the human cost of allowing these capabilities to persist and grow. While military action risks civilian casualties, the alternative of accepting Iranian nuclear weapons and expanded proxy capabilities guarantees far greater long-term suffering."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"As someone who has treated the wounded from every Iranian proxy attack",
+      "I can tell you that stopping these capabilities at their source saves more lives than treating their victims.\""
+    ]
+  },
+  "raw_context": ""
+}

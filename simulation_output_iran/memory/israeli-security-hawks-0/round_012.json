@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 12,
+  "opinion": {
+    "position": "This leaked audio confirms my worst intelligence assessments - Iran has crossed all red lines with 90% enrichment orders and activated proxy coordination that transforms this from a nuclear crisis into an imminent multi-front war scenario. The combination of precision missiles in Hezbollah's hands, sleeper cells in Gulf capitals, and Russian air defense cooperation means we face a synchronized threat matrix that diplomatic engagement cannot address within the timeline Iranian nuclear advancement demands.",
+    "confidence": 0.95,
+    "reasoning": "As a former Intelligence Corps officer, I recognize authentic operational planning when I hear it - Khamenei's explicit timeline and Salami's confirmed capabilities match classified threat assessments I've reviewed. The six-month nuclear timeline with Russian protection and activated proxy coordination creates a window where military action becomes exponentially more costly but also increasingly necessary."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

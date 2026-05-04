@@ -1,0 +1,18 @@
+{
+  "agent_id": "retail-crypto-natives-11",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin will break $109k when corporate America fully embraces sound money principles, likely in Q1 2027 when companies realize they need protection from continued money printing. We're looking at $150k minimum once the corporate FOMO kicks in, because Bitcoin represents the only viable alternative to dollar debasement for treasury management.",
+    "confidence": 0.9,
+    "reasoning": "The fundamentals are crystal clear - debt-to-GDP at 128% means more money printing is inevitable, and corporations will eventually recognize Bitcoin as the only real hedge. The counter-argument about regulatory uncertainty is valid, but economic necessity will overcome regulatory hesitation."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every paycheck buys less than the last one - corporations will figure out what working families already know about holding real money.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-11",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin reaches new ATHs by Q4 2026, potentially hitting $200,000+ as sophisticated derivative structures unlock institutional capital through yield-generating products that address Bitcoin's zero-yield limitation. However, the strongest counter-argument is that complex derivatives could introduce systemic risks that trigger regulatory backlash, potentially setting back institutional adoption by years if structured products blow up.",
+    "confidence": 0.85,
+    "reasoning": "Goldman's structured product capability allows creating Bitcoin exposure with built-in yield through options strategies and covered call structures. Institutional clients need income-generating crypto products, not just ETF exposure."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "long-term-bitcoin-holders"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

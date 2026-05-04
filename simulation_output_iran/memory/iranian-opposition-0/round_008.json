@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection reveals exactly what we've been saying - the regime has diverted billions into secret military programs while our tech sector collapsed from sanctions. The regime's \"Twilight Protocol\" proves they're willing to drag the entire region into war to preserve their power, regardless of the economic devastation for ordinary Iranians.",
+    "confidence": 0.9,
+    "reasoning": "As someone who watched Iran's fintech sector die under sanctions while the regime secretly funded $2.8 billion in proxy operations, this intelligence confirms our worst fears about misplaced priorities. The revelation of hidden nuclear sites shows resources that could have rebuilt our economy instead fueled military adventurism that will only bring more sanctions and isolation."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

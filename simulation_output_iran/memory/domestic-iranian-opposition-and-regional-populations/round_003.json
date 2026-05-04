@@ -1,0 +1,22 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 3,
+  "opinion": {
+    "position": "The prolonged stalemate scenario appears most probable, but I increasingly see this \"equilibrium\" as fundamentally unstable and ultimately unsustainable for the populations bearing its costs. While the regime's survival calculations and Israel's security imperatives create structural deadlock, the accelerating human toll - 24 million Yemenis in crisis, our own 45% inflation, regional economic devastation - will eventually force either breakthrough negotiations or catastrophic escalation.",
+    "confidence": 0.75,
+    "reasoning": "The alignment across different perspectives on stalemate probability is striking, but I'm deeply troubled by the Israeli assessment that this isn't actually sustainable - they're right that Iranian nuclear threshold status fundamentally changes everything. Our domestic experience confirms that 70% opposition to foreign adventures means nothing when external threats justify regime hardline positions, yet the economic devastation continues mounting. The Saudi point about potential \"grand bargain\" negotiations gives some hope, especially with $24 billion in existing Iran-UAE trade showing practical cooperation is possible. However, Israel's warning about the closing window for preventing weaponization suggests we may face a forced choice between diplomatic breakthrough or military escalation within 2-3 years. The human costs we're experiencing daily - inflation, repression, regional humanitarian disasters - make the current trajectory genuinely unsustainable even if it appears stable from strategic perspectives."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "saudi-uae-gulf-coalition",
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

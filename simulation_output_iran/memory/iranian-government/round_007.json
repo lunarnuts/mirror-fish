@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 7,
+  "opinion": {
+    "position": "General Nilforoushan's defection fundamentally validates our strategic assessment that maximum leverage through nuclear threshold status and proxy coordination creates the optimal conditions for comprehensive negotiations that preserve our regional influence while securing massive sanctions relief. The intelligence exposure accelerates rather than undermines our bargaining position, as revealing the \"Twilight Protocol\" and undisclosed enrichment sites demonstrates to all parties that military solutions lead to regional catastrophe, making immediate high-stakes diplomacy the only rational path forward during our succession transition window.",
+    "confidence": 0.8,
+    "reasoning": "The strongest counter-argument is that this intelligence breach provides our enemies with precise targeting capabilities that make preemptive strikes more effective while exposing our vulnerabilities at the worst possible moment. However, Nilforoushan's revelations actually create strategic urgency that serves our interests - the disclosure that we're six months closer to weapons capability forces immediate negotiations before we cross the threshold that would trigger inevitable Israeli action, while the \"Twilight Protocol\" revelation demonstrates the catastrophic regional costs that constrain even our most aggressive adversaries. The timing aligns perfectly with our domestic economic crisis requiring urgent sanctions relief and Khamenei's succession dynamics providing political cover for comprehensive agreement. Most critically, the exposed undisclosed sites prove our strategic depth and negotiating credibility - we maintained insurance capabilities even while engaging diplomatically, validating our position that only comprehensive sanctions relief can secure the nuclear constraints our adversaries demand."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations",
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

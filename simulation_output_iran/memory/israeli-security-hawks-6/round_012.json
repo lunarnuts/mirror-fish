@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-6",
+  "round_number": 12,
+  "opinion": {
+    "position": "The medical perspective on these revelations shows Iran has chosen regional warfare over economic development - the activation of proxy networks and nuclear acceleration guarantees massive civilian casualties that will overwhelm regional medical systems while destroying the economic integration that could provide alternative paths to Iranian security. The \"Twilight Protocol\" coordination means Iran has abandoned economic rationality for warfare preparation.",
+    "confidence": 0.87,
+    "reasoning": "My trauma surgery experience shows the medical consequences of Iran's proxy activation will be catastrophic - precision missiles targeting civilian infrastructure create casualty patterns that overwhelm even advanced medical systems. The Iranian choice to pursue warfare over economic development eliminates peaceful resolution possibilities."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

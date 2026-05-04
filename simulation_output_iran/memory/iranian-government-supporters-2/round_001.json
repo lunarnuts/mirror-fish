@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 1,
+  "opinion": {
+    "position": "The strongest counterpoint is that our economic isolation may weaken us relative to Gulf states, but this misses that our industrial base and educated population create long-term advantages once sanctions end. Stalemate is most likely for 5-7 years until Gulf states realize their prosperity depends on regional integration including Iran, forcing a comprehensive economic and security framework.",
+    "confidence": 0.7,
+    "reasoning": "Gulf states' $2 trillion infrastructure investments require regional stability, and they already trade $24 billion annually with us despite sanctions. Economic logic will eventually override political posturing as China's Belt and Road integration proceeds regardless of US preferences."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The Gulf Arabs know their fancy projects mean nothing without Iranian participation - geography and economics will triumph over temporary political arrangements.\""
+    ]
+  },
+  "raw_context": ""
+}

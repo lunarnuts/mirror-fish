@@ -1,0 +1,18 @@
+{
+  "agent_id": "gulf-pragmatists-5",
+  "round_number": 1,
+  "opinion": {
+    "position": "Air transport disruption from escalating proxy conflicts will force all parties toward compromise within 3-5 years, as regional aviation hubs cannot sustain operations under persistent missile threats and insurance cost spikes. The economic multiplier effects of grounded fleets will create irresistible pressure for de-escalation.",
+    "confidence": 0.7,
+    "reasoning": "Our airline industry represents billions in regional investment and employs hundreds of thousands - proxy rocket attacks that close airspace cost us millions daily in diverted flights and cancelled routes. The counter-argument that military solutions could eliminate threats permanently has some appeal, but the interconnected nature of regional aviation makes sustained conflict economically catastrophic for everyone."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

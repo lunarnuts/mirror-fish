@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 11,
+  "opinion": {
+    "position": "This leaked conversation exposes the regime's true agenda - abandoning any pretense of serving Iranian people in favor of nuclear gambling that will bring devastating military retaliation. Khamenei's dismissal of diplomacy guarantees the very foreign intervention that will crush ordinary Iranians under the rubble.",
+    "confidence": 0.9,
+    "reasoning": "As someone who's experienced government repression firsthand, I recognize the regime's pattern of creating external crises to justify internal oppression. The Supreme Leader's explicit rejection of diplomatic solutions while activating proxy forces shows they're preparing for a war that will devastate Iran while keeping them in power."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

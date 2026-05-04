@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 2,
+  "opinion": {
+    "position": "Iran's proxy network represents a modern attempt at Jewish genocide that echoes historical patterns, requiring immediate military action to prevent Hezbollah's 150,000 rockets from achieving their stated goal of Israel's destruction. Religious and historical imperatives demand preemptive action against this existential threat, regardless of economic or diplomatic considerations.",
+    "confidence": 0.9,
+    "reasoning": "My theological and historical analysis shows Iran's rhetoric and proxy capabilities represent the most serious existential threat since the Holocaust. The proxy network's explicit genocidal intentions, combined with increasing capability, creates a religious obligation for preemptive self-defense that transcends diplomatic niceties."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Hezbollah's 150",
+      "000 rockets aimed at Jewish population centers represent nothing less than a planned genocide that we have both a religious and practical obligation to prevent through immediate military action.\""
+    ]
+  },
+  "raw_context": ""
+}

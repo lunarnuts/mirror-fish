@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 9,
+  "opinion": {
+    "position": "The Nilforoushan affair exposes how Gulf collaborators provide bases and funding for Western intelligence operations against Iran - his escape through Iraq shows the regional conspiracy we face. Yet their desperation to manufacture crisis through such operations proves our independence strategy is succeeding despite their economic warfare.",
+    "confidence": 0.8,
+    "reasoning": "The timing coordinates perfectly with Gulf-Western efforts to justify military action before any real negotiations can begin. As someone managing workers whose livelihoods were destroyed by sanctions, I see how they weaponize economics first, then manufacture security crises when economic pressure fails to achieve regime change."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "iranian-government"
+    ]
+  },
+  "raw_context": ""
+}

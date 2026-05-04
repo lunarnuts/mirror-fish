@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 8,
+  "opinion": {
+    "position": "The cyber intelligence dimensions of this defection reveal Iran's systematic deception about enrichment capabilities while building digital coordination mechanisms for proxy operations that cannot be defended against using current systems. The revealed financial transfer mechanisms worth $2.8 billion annually show sophisticated operational integration requiring immediate disruption.",
+    "confidence": 0.88,
+    "reasoning": "Unit 8200 experience with Iranian cyber warfare recognizes that the coordination capabilities implied by \"Twilight Protocol\" require years of digital infrastructure development that confirms Iran's long-term strategic preparation. The undisclosed enrichment sites likely have sophisticated cyber protection we must penetrate immediately."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

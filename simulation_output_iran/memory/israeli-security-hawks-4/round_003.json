@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 3,
+  "opinion": {
+    "position": "The Iranian regime's genocidal ideology, expressed through proxy forces and nuclear development, represents a spiritual and existential threat that requires decisive military action guided by both strategic necessity and moral imperative. Diplomatic engagement with a regime committed to Jewish destruction ignores both historical lessons and religious obligations to protect Jewish life.",
+    "confidence": 0.87,
+    "reasoning": "Iran's consistent rhetoric calling for Israel's destruction, combined with proxy forces trained specifically for civilian targeting, creates moral clarity that transcends strategic calculations. The Israeli security establishment's assessment aligns with religious obligations to prevent genocide, making military action both strategically necessary and morally required."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "iranian-proxy-network"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

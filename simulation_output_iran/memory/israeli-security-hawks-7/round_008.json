@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 8,
+  "opinion": {
+    "position": "Air Force intelligence analysis confirms that the three undisclosed enrichment sites and \"Twilight Protocol\" coordination represent an immediate operational threat requiring strikes within 60-90 days before Iranian capabilities mature beyond our mission success probability thresholds. The defection intelligence validates immediate operational planning authorization.",
+    "confidence": 0.93,
+    "reasoning": "Fourteen years of intelligence experience with Iranian capabilities shows that the coordination infrastructure revealed by Nilforoushan requires months to years of development, confirming Iran's systematic preparation for the exact scenario that eliminates our operational advantages. The six-month nuclear acceleration timeline demands immediate action."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

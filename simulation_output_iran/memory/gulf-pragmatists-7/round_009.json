@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-7",
+  "round_number": 9,
+  "opinion": {
+    "position": "The revelation of $2.8 billion in annual proxy funding mechanisms through our banking systems creates immediate compliance nightmares that could trigger sanctions violations and regulatory action against our entire financial sector. The specific intelligence about transfer mechanisms means we're looking at potential correspondent banking restrictions that would devastate our trade finance capabilities.",
+    "confidence": 0.9,
+    "reasoning": "Financial compliance operates on strict liability principles - even unknowing facilitation of proxy funding can trigger massive penalties and loss of US banking access. The detailed intelligence about funding mechanisms means regulatory scrutiny and potential sanctions secondary effects that could isolate our banking system from global markets."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

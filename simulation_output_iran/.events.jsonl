@@ -1,0 +1,28 @@
+{"ts": "2026-05-04T09:57:55.039167+00:00", "type": "round_start", "round": 1, "total": 12}
+{"ts": "2026-05-04T09:58:43.577693+00:00", "type": "round_complete", "round": 1, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T09:58:58.107846+00:00", "type": "round_start", "round": 2, "total": 12}
+{"ts": "2026-05-04T09:59:46.789880+00:00", "type": "round_complete", "round": 2, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T09:59:59.175678+00:00", "type": "round_start", "round": 3, "total": 12}
+{"ts": "2026-05-04T10:00:56.561840+00:00", "type": "round_complete", "round": 3, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:01:09.884939+00:00", "type": "round_start", "round": 4, "total": 12}
+{"ts": "2026-05-04T10:02:05.512382+00:00", "type": "round_complete", "round": 4, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:02:29.970565+00:00", "type": "event_injected", "round_number": 4, "event_text": "**Breaking: Major Iranian Military Commander Defects with Critical Intelligence** General Abbas Nilforoushan, deputy commander of Iran's Quds Force and architect of regional proxy operations, has defe"}
+{"ts": "2026-05-04T10:02:30.352736+00:00", "type": "round_start", "round": 5, "total": 12}
+{"ts": "2026-05-04T10:03:27.328235+00:00", "type": "round_complete", "round": 5, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:03:45.084163+00:00", "type": "round_start", "round": 6, "total": 12}
+{"ts": "2026-05-04T10:04:38.726636+00:00", "type": "round_complete", "round": 6, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:04:52.642075+00:00", "type": "round_start", "round": 7, "total": 12}
+{"ts": "2026-05-04T10:05:50.979888+00:00", "type": "round_complete", "round": 7, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:06:06.673444+00:00", "type": "round_start", "round": 8, "total": 12}
+{"ts": "2026-05-04T10:07:04.225060+00:00", "type": "round_complete", "round": 8, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:07:34.566777+00:00", "type": "event_injected", "round_number": 8, "event_text": "A leaked audio recording surfaces from a private meeting between Iranian Supreme Leader Ali Khamenei and Revolutionary Guard Commander Hossein Salami, dated three weeks ago. In the 47-minute recording"}
+{"ts": "2026-05-04T10:07:34.952028+00:00", "type": "round_start", "round": 9, "total": 12}
+{"ts": "2026-05-04T10:08:34.308946+00:00", "type": "round_complete", "round": 9, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:08:48.714843+00:00", "type": "round_start", "round": 10, "total": 12}
+{"ts": "2026-05-04T10:09:44.663260+00:00", "type": "round_complete", "round": 10, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:09:58.290470+00:00", "type": "round_start", "round": 11, "total": 12}
+{"ts": "2026-05-04T10:10:50.668621+00:00", "type": "round_complete", "round": 11, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:11:06.149172+00:00", "type": "round_start", "round": 12, "total": 12}
+{"ts": "2026-05-04T10:12:03.942655+00:00", "type": "round_complete", "round": 12, "total": 12, "tasks_completed": 12}
+{"ts": "2026-05-04T10:12:17.478789+00:00", "type": "simulation_complete", "reason": "round_cap", "rounds_completed": 12}
+{"ts": "2026-05-04T10:12:17.568366+00:00", "type": "report_generated", "report_path": "simulation_output_iran/report.html"}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection shows the regime has been secretly escalating military commitments that guarantee continued economic sanctions while ordinary Iranians like me struggle to survive. The billions funding proxy networks could have rebuilt Iran's economy instead of planning regional warfare.",
+    "confidence": 0.84,
+    "reasoning": "As someone who switched from mechanic to taxi driver due to sanctions-induced parts shortages, I see how military adventurism directly destroys working-class livelihoods. The secret nuclear sites and proxy coordination ensure sanctions remain, eliminating any possibility of economic recovery for Iranian workers who depend on international trade and investment."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

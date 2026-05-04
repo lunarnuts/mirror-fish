@@ -1,0 +1,20 @@
+{
+  "agent_id": "international-nuclear-monitoring-regime",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection creates a critical intelligence advantage that makes targeted escalation toward forced Iranian compliance more likely than either prolonged stalemate or comprehensive regional war over the next 18 months. The combination of actionable intelligence on undisclosed sites and evidence of internal regime fracturing suggests Iran's position has fundamentally weakened, creating opportunities for precise military/diplomatic pressure that could compel nuclear constraints without triggering the \"Twilight Protocol\" regional escalation.",
+    "confidence": 0.8,
+    "reasoning": "General Nilforoushan's defection provides exactly the type of granular intelligence that IAEA monitoring has lacked since 2021 - specific coordinates of undisclosed enrichment sites and financial networks worth $2.8 billion annually. This intelligence windfall gives coalition forces the ability to conduct surgical strikes or sanctions targeting that Iran cannot easily reconstitute, fundamentally altering the cost-benefit calculation that has sustained their nuclear threshold strategy. The revelation that Iran is \"six months closer\" to weapons capability than assessed actually works in favor of resolution because it provides clear targets for intervention before weaponization, while the \"Twilight Protocol\" disclosure allows preemptive measures to neutralize coordinated proxy responses. The strongest counter-argument is that this intelligence could be fabricated to manipulate coalition responses, but the level of operational detail and the defector's position make disinformation unlikely - and even if partially false, the intelligence provides actionable leads that transform strategic options."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "domestic-iranian-opposition-and-regional-populations"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-13",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin probably breaks ATH around Q2-Q3 2027, but with twins and rising costs, I might need to sell before then regardless of price action. The timing doesn't matter as much when you're dealing with immediate financial pressures that can't wait for perfect market conditions.",
+    "confidence": 0.4,
+    "reasoning": "The institutional narrative makes sense for new ATHs, but personal financial stress trumps investment strategy. Counter-argument is that holding longer would generate more wealth, but childcare costs and rent increases don't pause for Bitcoin cycles. Real families face real deadlines."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

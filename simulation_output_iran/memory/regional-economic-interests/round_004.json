@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 4,
+  "opinion": {
+    "position": "The Iranian Government's confidence in \"strategic stability\" through nuclear threshold status represents dangerous miscalculation that actually accelerates timeline toward either breakthrough negotiations or catastrophic escalation by 2026-2027. While all parties correctly identify converging economic pressures favoring resolution, Iran's assumption that threshold capability provides indefinite negotiating leverage ignores Israeli red lines that create binary choices rather than comfortable equilibrium.",
+    "confidence": 0.85,
+    "reasoning": "The Iranian Government's argument contains a fatal flaw - they assume nuclear threshold status provides stable deterrence when it actually creates maximum instability by forcing Israeli preemptive calculations. Their own data shows breakout time measured in weeks, not months, which eliminates Israeli margin for diplomatic patience regardless of economic incentives. The Gulf Coalition's shift toward breakthrough probability is economically sound, but their 2027-2030 timeline may be too late if Iran approaches weaponization capability before then. Most critically, the mathematical convergence is undeniable: Iran's domestic crisis (70% opposition, 45% inflation), $200 billion reconstruction potential, Gulf states' $2 trillion investment timeline, and approaching Khamenei succession create a narrow 18-24 month window where comprehensive negotiations offer Iran more than continued nuclear brinksmanship. The proxy network's warning about \"accelerating nuclear timeline crisis\" correctly identifies that current trajectory forces binary outcomes - either dramatic diplomatic breakthrough by late 2025/early 2026, or Israeli military action that transforms the entire regional equation."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:iranian-government",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "saudi-uae-gulf-coalition",
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

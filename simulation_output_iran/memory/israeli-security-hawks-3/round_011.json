@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 11,
+  "opinion": {
+    "position": "The cyber intelligence implications are staggering - Nilforoushan's defection likely compromises Iran's entire digital command structure while revealing financial networks worth $2.8 billion that we can now disrupt simultaneously with kinetic operations. Iran's coordination with Russian systems creates both vulnerabilities in their hybrid networks and a closing window before integrated air defenses make our capabilities ineffective.",
+    "confidence": 0.89,
+    "reasoning": "From a cyber warfare perspective, this intelligence trove enables simultaneous kinetic and digital operations that could cripple Iranian command systems. However, Russian integration means our window for effective cyber operations shrinks rapidly as they implement more sophisticated defensive measures."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-1",
+      "israeli-security-hawks-7"
+    ]
+  },
+  "raw_context": ""
+}

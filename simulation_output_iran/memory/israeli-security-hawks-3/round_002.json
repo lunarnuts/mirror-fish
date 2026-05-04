@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 2,
+  "opinion": {
+    "position": "Despite counter-arguments about diplomatic solutions, the IAEA's documentation of Iran's 60% enrichment with 4,700kg stockpiled represents a technological point of no return that makes military action within months, not years, an operational necessity. International monitoring has proven inadequate against Iranian deception and must be supplemented by direct military degradation of capabilities.",
+    "confidence": 0.85,
+    "reasoning": "My cyber intelligence analysis shows Iran's nuclear program has technical momentum that diplomatic frameworks cannot reverse - they've crossed critical thresholds. The IAEA's limited access since 2021 means we lack real-time visibility into weaponization activities, making preemption essential before capabilities mature beyond interdiction."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The IAEA data shows Iran is weeks from weapons-grade material with degraded inspection access - cyber and diplomatic tools cannot reverse this technical momentum.\""
+    ]
+  },
+  "raw_context": ""
+}

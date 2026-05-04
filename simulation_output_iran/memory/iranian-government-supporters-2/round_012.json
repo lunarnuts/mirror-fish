@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked audio proves that our Supreme Leader has successfully maneuvered Iran to the threshold of nuclear deterrence despite decades of Western economic warfare, forcing our enemies to finally confront Iran as an equal regional power. However, I must acknowledge that accelerating to weapons-grade uranium while activating proxy networks simultaneously creates maximum risk of triggering the Israeli preemptive strikes that could devastate our industrial infrastructure before we achieve full deterrent capability.",
+    "confidence": 0.8,
+    "reasoning": "Factory production has shown me how industrial systems require careful timing and coordination - pushing multiple high-risk strategies simultaneously (nuclear acceleration, proxy activation, Russian alliance) may overwhelm our enemies' tolerance for strategic patience. Yet this comprehensive approach also demonstrates that Iran has built the multilayered capabilities necessary to survive and deter any attack."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

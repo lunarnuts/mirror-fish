@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-1",
+  "round_number": 4,
+  "opinion": {
+    "position": "The strongest counter-argument is that proxy networks like Hezbollah's 150,000 rockets represent ideologically-driven assets that might not respond to economic rationality when confronted by Israeli military superiority. Yet the scale of potential destruction - regional war threatening our $4 trillion sovereign wealth portfolios and Israel's $140 billion tech sector - creates mathematical pressure for accommodation that transcends ideological differences, especially when our diversified investment strategies require stable returns.",
+    "confidence": 0.85,
+    "reasoning": "Managing $700 billion in assets across global markets has taught me that even the most committed ideological actors must eventually respond to economic reality - Hezbollah's capabilities are impressive but meaningless if regional war destroys the economic foundations that sustain all parties. Mathematical pressure always wins over ideology in the long term."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

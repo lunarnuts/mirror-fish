@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 11,
+  "opinion": {
+    "position": "This recording shows Khamenei choosing nuclear weapons over the economic reconstruction that could employ working-class Iranians like me. His dismissal of diplomacy guarantees the continued sanctions and isolation that have already destroyed millions of jobs and small businesses.",
+    "confidence": 0.9,
+    "reasoning": "As someone who lost my mechanic job to sanctions-related parts shortages, I know what enhanced international pressure will do to Iran's working class. The regime's nuclear timeline creates certainty of economic devastation for ordinary people who depend on international trade and investment."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

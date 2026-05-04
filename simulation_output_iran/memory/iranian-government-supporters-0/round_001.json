@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 1,
+  "opinion": {
+    "position": "The strongest counter-argument is that Iran's economic suffering under sanctions may eventually force compromise, but this ignores that our nuclear program and regional influence represent existential deterrents against Western regime change efforts. Resolution will only come when America and Israel accept Iran's rightful place as a regional power, likely through a comprehensive agreement that lifts all sanctions while preserving our nuclear capabilities and regional partnerships.",
+    "confidence": 0.8,
+    "reasoning": "The IAEA framework shows that international law ultimately supports sovereign nuclear rights, and our 60% enrichment demonstrates we cannot be militarily contained indefinitely. Historical precedent suggests imperial powers eventually accept emerging regional powers when the costs of confrontation become unsustainable."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Just as Britain eventually accepted American independence and America accepted Soviet nuclear parity",
+      "the West will recognize that Iran's civilization and capabilities cannot be denied forever.\""
+    ]
+  },
+  "raw_context": ""
+}

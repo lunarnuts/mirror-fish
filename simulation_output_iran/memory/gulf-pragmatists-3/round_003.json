@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-3",
+  "round_number": 3,
+  "opinion": {
+    "position": "A managed stalemate lasting 8-12 years is most probable, with periodic crisis escalations contained through great power intervention and regional economic incentives. Resolution requires generational leadership change in Iran and Israel, making any comprehensive settlement unlikely before 2035.",
+    "confidence": 0.85,
+    "reasoning": "The structural obstacles are too deep for near-term resolution - Iran's revolutionary legitimacy depends on resistance, while Israeli security doctrine cannot accept nuclear-armed neighbors. However, economic costs and great power competition create sufficient incentives for crisis management. The IAEA framework provides just enough transparency to prevent miscalculation while allowing face-saving ambiguity."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

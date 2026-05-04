@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 3,
+  "opinion": {
+    "position": "Iran's proxy network represents an immediate operational threat that cannot wait for nuclear weaponization - with Hezbollah's 150,000 rockets and coordinated multi-front capabilities, we face a deteriorating security environment that demands preemptive action within months, not years. The stalemate scenario fundamentally misunderstands that Iran uses diplomatic processes to buy time for proxy force enhancement and nuclear advancement.",
+    "confidence": 0.85,
+    "reasoning": "My intelligence analysis shows Iran's proxy coordination reaching unprecedented levels, with weapons transfers accelerating and command structures integrating across theaters. The current \"management\" approach allows Iran to perfect its multi-front strategy while we exhaust defensive resources. Military action against nuclear facilities must occur before proxy deterrence becomes insurmountable."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

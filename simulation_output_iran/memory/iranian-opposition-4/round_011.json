@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 11,
+  "opinion": {
+    "position": "This recording proves the regime has completely abandoned economic development and job creation in favor of nuclear weapons that will trigger sanctions so severe they'll finish destroying small businesses like mine. Khamenei's timeline guarantees economic apocalypse for working Iranians.",
+    "confidence": 0.95,
+    "reasoning": "Having lost my export business to previous sanctions, I know exactly what enhanced international isolation will do to Iran's remaining economy. The Supreme Leader's nuclear deadline creates certainty of massive retaliation that will crush any surviving small businesses and employment opportunities."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

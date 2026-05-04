@@ -1,0 +1,19 @@
+{
+  "agent_id": "international-nuclear-monitoring-regime",
+  "round_number": 1,
+  "opinion": {
+    "position": "The most probable scenario over the next decade is a prolonged stalemate punctuated by periodic escalation cycles, with Iran maintaining nuclear threshold status while avoiding weaponization, and regional powers managing tensions through economic interdependence rather than achieving comprehensive resolution. True resolution requires either regime change in Iran or a fundamental shift in Iranian strategic calculations that current maximum pressure approaches have failed to achieve.",
+    "confidence": 0.7,
+    "reasoning": "The current trajectory shows Iran has reached 60% enrichment precisely because this threshold status provides maximum leverage without crossing red lines that would trigger Israeli military action. The regime's survival depends on external confrontation to maintain revolutionary legitimacy, while domestic economic pressures from sanctions create constraints but haven't fundamentally altered strategic calculations. Regional economic integration ($24 billion UAE-Iran trade, $2 trillion Gulf infrastructure projects) creates stability incentives, but ideological competition and security dilemmas prevent breakthrough agreements. The strongest counter-argument is that escalating costs of stalemate could force all parties toward comprehensive bargaining, but the 2015 JCPOA's collapse demonstrates how domestic political changes can unravel even successful agreements."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "None (first round)"
+    ]
+  },
+  "raw_context": ""
+}

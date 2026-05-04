@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-finance-observers-8",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin ETFs represent a maturing asset class that will likely drive new ATHs by mid-2027, but the timeline is heavily dependent on Federal Reserve policy normalization and institutional allocation cycles. The current $180 billion in ETF assets provides a foundation, but meaningful breakouts require broader pension and insurance company participation.",
+    "confidence": 0.68,
+    "reasoning": "The deceleration in ETF inflows from $2.1 billion to $800 million monthly indicates institutional allocation targets are approaching completion at current prices. New ATHs require either Fed rate cuts to improve Bitcoin's relative attractiveness or expanded institutional mandates allowing higher crypto allocations beyond current 1-2% limits."
+  },
+  "interactions": [
+    "interacted_with:institutional-bitcoin-etf-managers",
+    "interacted_with:federal-reserve-and-central-bank-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers",
+      "federal-reserve-and-central-bank-network"
+    ]
+  },
+  "raw_context": ""
+}

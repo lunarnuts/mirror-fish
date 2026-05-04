@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection crisis will bring nothing but more economic hardship to working people like me while accomplishing nothing constructive for anyone - whether real or fake, it pushes us toward military conflict that will devastate what little economic stability we have left. We need practical solutions, not more intelligence theater that makes our daily lives harder.",
+    "confidence": 0.3,
+    "reasoning": "As someone struggling to afford my wife's medical needs while working 14-hour days, I'm tired of these dramatic intelligence revelations that always lead to more sanctions, more isolation, and more hardship for ordinary families who just want to work and live in peace."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-10",
+  "round_number": 1,
+  "opinion": {
+    "position": "Any Bitcoin allocation above $109,000 must be defensible to legislative oversight and pension beneficiaries. Conservative target $120,000-135,000 by Q3 2027, but only with bulletproof regulatory compliance and clear fiduciary justification frameworks in place.",
+    "confidence": 0.5,
+    "reasoning": "Managing $140 billion in public assets requires defending every allocation decision to legislators and beneficiaries. The $160 billion in exchange custody risks and ongoing regulatory uncertainty create liability concerns. While long-term holders' 76% supply control provides stability, public pension fiduciary standards demand conservative approaches. The strongest counter-argument is that avoiding Bitcoin allocation during currency debasement could itself be a fiduciary breach."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem",
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Public pension allocations require ironclad regulatory compliance and legislative defensibility - we cannot afford allocation decisions that create beneficiary litigation risks.\""
+    ]
+  },
+  "raw_context": ""
+}

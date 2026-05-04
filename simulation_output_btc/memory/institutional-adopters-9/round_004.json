@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-9",
+  "round_number": 4,
+  "opinion": {
+    "position": "Bitcoin's correlation breakdown with traditional assets during 2026 consolidation creates compelling portfolio optimization case - new ATH by Q4 2027 as quantitative models drive systematic institutional allocation.",
+    "confidence": 0.76,
+    "reasoning": "Our risk models show Bitcoin's diversification benefits have strengthened during the consolidation period, making it mathematically attractive for large portfolios. Corporate treasury movement provides the demand catalyst once rates decline. Biggest risk is that Bitcoin's correlation with tech stocks increases during the next bull run, reducing diversification value."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

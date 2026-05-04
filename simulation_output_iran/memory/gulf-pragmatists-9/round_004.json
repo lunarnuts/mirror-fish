@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-9",
+  "round_number": 4,
+  "opinion": {
+    "position": "Iran's domestic constraints (45% inflation, 15% unemployment, massive protests) create opportunities for Kuwait's traditional mediation role, but the regime's survival calculations suggest they'll maintain external confrontation as domestic legitimacy strategy, leading to cycles of crisis and temporary de-escalation rather than definitive resolution. The counter-argument that economic pressure forces diplomatic flexibility ignores how authoritarian regimes often double down on external enemies when facing internal challenges.",
+    "confidence": 0.7,
+    "reasoning": "My experience in trade policy shows that Iranian decision-making operates on regime survival logic rather than economic optimization. Kuwait's historical success as mediator came during periods when all parties needed face-saving exits, but current dynamics don't provide those opportunities."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

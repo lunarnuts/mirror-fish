@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection vindicates our operational doctrine that Iran's proxy network represents a coordinated military threat requiring preemptive disruption. The \"Twilight Protocol\" confirms our assessment that Hezbollah's 150,000 rockets are part of a synchronized warfare plan designed to overwhelm Iron Dome through simultaneous multi-vector attacks.",
+    "confidence": 0.9,
+    "reasoning": "Nilforoushan's disclosure of command center coordinates in Syria and Lebanon provides actionable intelligence for immediate strikes, while his revelation of coordinated proxy protocols validates our position that these forces cannot be managed through deterrence. The six-month nuclear advancement timeline eliminates any remaining operational flexibility."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-0",
+      "israeli-security-hawks-4"
+    ]
+  },
+  "raw_context": ""
+}

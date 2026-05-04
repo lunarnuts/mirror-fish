@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-5",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin will likely breach $109,000 in H2 2027, targeting $130,000-150,000 as corporate treasury adoption accelerates once regulatory clarity improves and our accounting treatment concerns are resolved. Yet I must acknowledge the strongest counter-argument: if our core automotive business faces recession pressures, we'd likely liquidate Bitcoin holdings to preserve cash flow, potentially signaling broader corporate selling.",
+    "confidence": 0.65,
+    "reasoning": "Corporate adoption has stalled due to regulatory uncertainty and shareholder pressure during volatility periods. GM's treasury needs operational flexibility, making Bitcoin allocation timing dependent on both our business cycle and macro conditions aligning favorably."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

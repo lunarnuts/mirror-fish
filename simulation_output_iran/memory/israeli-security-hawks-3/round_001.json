@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 1,
+  "opinion": {
+    "position": "No position stated",
+    "confidence": 0.88,
+    "reasoning": "My Unit 8200 experience shows Iranian cyber capabilities are advancing faster than international monitoring can track, creating vulnerabilities in both nuclear facilities and proxy coordination. The counter-argument that cyber attacks could escalate unpredictably is valid, but allowing Iran to achieve cyber-nuclear integration creates permanent strategic disadvantage."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Iranian cyber and nuclear programs are converging into capabilities that no monitoring regime can contain\u2014we must act before this integration becomes operational.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 8,
+  "opinion": {
+    "position": "Military leadership recognizes that the \"Twilight Protocol\" and undisclosed sites represent Iran's preparation for the exact coordinated warfare scenario that makes our defensive capabilities irrelevant - we must strike now using the revealed intelligence while maintaining strategic initiative. This is our last operational window before facing impossible tactical environments.",
+    "confidence": 0.94,
+    "reasoning": "Four decades of military experience shows that when an adversary reveals coordinated multi-theater capabilities designed to overwhelm your defenses, you either strike immediately or accept strategic defeat. The Northern Command perspective recognizes that Hezbollah coordination with Houthi and Iraqi proxies creates indefensible scenarios."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

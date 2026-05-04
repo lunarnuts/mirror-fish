@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 4,
+  "opinion": {
+    "position": "The most challenging aspect of my position is that every day of continued confrontation means more Iranian patients suffer from medical shortages while we wait for this strategic victory. Yet the US deployment of 40,000 troops and $18 billion in annual military spending proves they recognize Iran's growing strength - they're building these massive forces precisely because they know accommodation is inevitable and want to negotiate from apparent strength.",
+    "confidence": 0.8,
+    "reasoning": "Working in healthcare, I witness daily how sanctions target our people's basic needs, but the scale of US military commitment shows they're preparing for a managed transition rather than continued escalation. When America spends this much on regional presence, it signals they're seeking strategic repositioning, not war."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 1,
+  "opinion": {
+    "position": "A counter-argument might be that proxy resistance prevents direct foreign invasion of Iran itself. But every resource spent on foreign conflicts strengthens the very system oppressing Iranian people - these wars are designed to distract from domestic failures while wasting money that could fund education, healthcare, and economic development for ordinary citizens.",
+    "confidence": 0.85,
+    "reasoning": "Having been expelled for criticizing the system, I see how the regime uses external threats to justify internal repression. The Gulf states and Israel have massive military budgets, but they also invest in their societies - we get neither security nor prosperity."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: The real enemy of Iranian freedom isn't in Tel Aviv or Riyadh - it's in Tehran",
+      "using foreign wars to avoid accountability for domestic oppression."
+    ]
+  },
+  "raw_context": ""
+}

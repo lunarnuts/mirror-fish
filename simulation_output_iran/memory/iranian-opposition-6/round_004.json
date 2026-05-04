@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 4,
+  "opinion": {
+    "position": "This conflict will drag on until at least 2030-2032 because the regime has learned to survive on minimal resources while maintaining just enough proxy capability to stay relevant - resolution requires complete economic strangulation that forces them to choose between regime survival and regional influence, but they're remarkably adaptive at finding new revenue sources and reducing costs.",
+    "confidence": 0.8,
+    "reasoning": "Working in the informal economy has shown me how people adapt to sanctions and find alternative survival mechanisms - the regime operates similarly, always finding new ways to fund essential operations while letting everything else deteriorate. Only total economic collapse can force real change."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

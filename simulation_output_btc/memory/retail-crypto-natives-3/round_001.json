@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-3",
+  "round_number": 1,
+  "opinion": {
+    "position": "Corporate treasury adoption has stalled with only $3.2B in new purchases since January, but I think regulatory clarity will unlock a wave of corporate buying in 2027. Once we get clear accounting treatment and tax guidance, I see new ATHs by mid-2027 targeting $140-160k as corporates rush to allocate.",
+    "confidence": 0.75,
+    "reasoning": "Healthcare has taught me that adoption curves often have inflection points triggered by regulatory clarity, similar to how drug approvals create market rushes. The counter-argument is that corporate CFOs may remain risk-averse even with clarity, but the debasement thesis is too compelling for treasuries to ignore long-term."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Corporate America is just waiting for the regulatory green light - when it comes",
+      "the buying will be massive.\""
+    ]
+  },
+  "raw_context": ""
+}

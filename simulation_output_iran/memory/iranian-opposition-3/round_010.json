@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 10,
+  "opinion": {
+    "position": "The strongest counter-argument might be that nuclear deterrence could theoretically protect Iran from foreign intervention, but this audio reveals a regime too reckless and ideologically driven to manage nuclear weapons responsibly. The six-month timeline virtually guarantees Israeli preemption that will devastate Iran's educational infrastructure and economic future that students like my own children desperately need.",
+    "confidence": 0.87,
+    "reasoning": "As an educator, I see how this escalation will destroy the stable environment necessary for learning and development. Nuclear brinkmanship combined with proxy activation ensures military retaliation against civilian infrastructure including schools and universities, while brain drain accelerates as families flee impending conflict."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

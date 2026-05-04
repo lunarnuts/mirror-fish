@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection threatens our children's future by providing justification for military strikes on educational and civilian infrastructure, just as previous intelligence operations preceded attacks on Iraq's schools and hospitals. We must reject this manufactured crisis that endangers our educational system's independence.",
+    "confidence": 0.7,
+    "reasoning": "Working in education ministry, I know how Western intelligence operations always target civilian infrastructure under military pretexts. The defection story creates justification for attacks that will harm the schools and children I work to protect daily."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

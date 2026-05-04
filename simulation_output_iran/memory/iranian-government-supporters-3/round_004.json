@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 4,
+  "opinion": {
+    "position": "A troubling counter-perspective is that the IAEA's documented concerns about our nuclear program may reflect genuine technical risks that could undermine international support even from friendly nations. Nevertheless, our nuclear threshold capability serves the greater cause of protecting all developing nations from Western coercion - international law and monitoring frameworks will ultimately validate our right to peaceful nuclear technology while providing sanctions relief.",
+    "confidence": 0.8,
+    "reasoning": "Processing education applications has shown me how international institutions can be reformed through persistent engagement - the IAEA framework, despite current tensions, provides the legal structure for eventual accommodation while protecting our technological sovereignty. My children deserve a world where Iran isn't bullied by foreign powers."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "institutional-adopters-11",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin derivatives markets offer superior risk-return opportunities than spot exposure, with structured products enabling $200,000+ synthetic exposure while limiting downside. New ATHs likely Q1 2027 through derivatives-driven demand rather than spot buying.",
+    "confidence": 0.8,
+    "reasoning": "Goldman's structured product capabilities can create asymmetric Bitcoin exposure through options strategies and yield enhancement products that address institutional concerns about volatility and custody. The 2.1 million BTC exchange reserves provide adequate liquidity for derivatives market making. However, I recognize that regulatory restrictions on derivatives could limit this approach, and spot ETF growth has been more significant than expected."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Sophisticated institutional clients want Bitcoin exposure through structured products that enhance yield and limit downside - this derivatives demand will drive price discovery beyond simple spot buying.\""
+    ]
+  },
+  "raw_context": ""
+}

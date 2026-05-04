@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 4,
+  "opinion": {
+    "position": "Iran's economic desperation with 45% inflation creates a closing window for sanctions relief negotiations worth $200+ billion, but regional economic integration incentives exceeding $2 trillion in planned investments suggest diplomatic resolution is more probable than military escalation. The counter-argument that revolutionary ideology trumps economic rationality ignores how domestic pressure from unemployment and protests constrains the regime's external adventurism.",
+    "confidence": 0.85,
+    "reasoning": "My investment analysis shows that Iran's reconstruction market potential and regional infrastructure projects create mathematical incentives for stability that override ideological considerations. The regime's survival increasingly depends on delivering economic relief to its population rather than foreign policy victories."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "gulf-pragmatists-1",
+  "round_number": 1,
+  "opinion": {
+    "position": "While ideological hardliners might prefer confrontation, Israel's demonstrated military capabilities against Iranian assets suggest escalation risks are too high for sustainable investment strategies. Most probable outcome is prolonged stalemate with managed tensions, allowing Gulf states to maintain strategic autonomy while diversifying economic partnerships and avoiding forced alignment with any single bloc.",
+    "confidence": 0.75,
+    "reasoning": "Israeli strikes show serious military capabilities, but Iran's proxy network resilience indicates neither side can achieve decisive victory. Our sovereign wealth funds require stability for optimal returns, making managed competition preferable to resolution attempts that might fail catastrophically."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Our investment horizons extend decades - we need predictable managed competition",
+      "not the chaos of either total war or naive peace deals that collapse.\""
+    ]
+  },
+  "raw_context": ""
+}

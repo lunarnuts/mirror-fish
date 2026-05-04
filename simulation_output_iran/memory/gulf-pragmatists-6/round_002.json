@@ -1,0 +1,18 @@
+{
+  "agent_id": "gulf-pragmatists-6",
+  "round_number": 2,
+  "opinion": {
+    "position": "Small Gulf states' survival strategy of hedging relationships will drive resolution within 4-6 years through economic integration mechanisms. Counter-argument: Bahrain's size might make me overestimate how quickly larger powers will prioritize economic considerations over ideological and security imperatives that drive their domestic politics.",
+    "confidence": 0.8,
+    "reasoning": "Our economic model depends on FDI flows that evaporate during regional tensions. The proxy network threatens this, but our mediation role between Iran and other regional actors creates opportunities for confidence-building."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

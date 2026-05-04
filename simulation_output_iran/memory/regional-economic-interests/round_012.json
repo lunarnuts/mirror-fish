@@ -1,0 +1,20 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked Khamenei audio creates the most definitive economic crisis forcing function in decades - his explicit nuclear timeline and activated sleeper cells in Dubai/Bahrain represent immediate existential threats to $4 trillion in regional assets that eliminate all gradual diplomatic approaches within 15-30 days maximum. Economic preservation now overwhelmingly demands emergency comprehensive negotiations, as military escalation would trigger coordinated strikes devastating Gulf financial centers and permanently collapsing the regional economic foundation that makes any victory meaningful for any actor.",
+    "confidence": 0.95,
+    "reasoning": "The Israeli Security Establishment's acknowledgment that military options may only delay nuclear acquisition while triggering regional devastation confirms the fundamental shift in strategic calculus. Their admission that Iranian capabilities have \"fundamentally eroded\" Israeli military advantage validates that economic incentives must replace military deterrence as the primary resolution mechanism. The Iranian Proxy Network's assessment that \"regional war appears inevitable within 30-45 days unless Iran immediately reverses course\" establishes the compressed timeline where economic preservation becomes the only rational choice. Most critically, the specific operational details in the audio (precision missiles targeting Dubai/Bahrain financial districts, S-400 systems, three warheads within six months) would devastate the $800 billion daily energy transit and $4 trillion sovereign wealth fund base that enables all regional prosperity. The mathematical reality is now absolute: no diplomatic concession costs more than guaranteed economic catastrophe from regional war that would eliminate the foundation for meaningful victory by any party. The 23% oil price surge within hours demonstrates immediate market recognition that continued trajectory leads to systemic collapse."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

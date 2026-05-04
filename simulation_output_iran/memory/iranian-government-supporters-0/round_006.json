@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection is clearly a fabricated CIA operation designed to justify Israeli military aggression against Iran's legitimate nuclear program - just as they fabricated WMD claims against Iraq. The timing is too convenient, coming exactly when Israel needs pretext for attacks on our sovereign territory while our nation faces maximum pressure from Western sanctions.",
+    "confidence": 0.8,
+    "reasoning": "As a history teacher, I recognize the pattern of manufactured intelligence crises that preceded Western interventions throughout the Middle East. The defection story follows the same propaganda playbook used to justify regime change operations from Iraq to Libya."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

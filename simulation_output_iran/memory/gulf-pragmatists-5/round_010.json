@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-5",
+  "round_number": 10,
+  "opinion": {
+    "position": "The leaked audio essentially grounds my fleet planning for the next twelve months, as the combination of Iranian proxy activation and potential Israeli strikes creates unacceptable risk levels for civilian aviation across the region. Qatar Airways cannot maintain normal operations with Hezbollah precision missiles targeted at financial centers and sleeper cell activation confirmed in Gulf cities.",
+    "confidence": 0.9,
+    "reasoning": "Aviation operates on predictable schedules and passenger confidence - both are impossible when Khamenei explicitly orders nuclear weapons production and regional proxy coordination. The six-month timeline means we're facing sustained crisis conditions that make route planning through regional airspace extremely hazardous. Insurance companies will price Gulf routes as conflict zones, making many flights economically unviable."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

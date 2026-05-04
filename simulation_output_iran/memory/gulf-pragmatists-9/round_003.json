@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-9",
+  "round_number": 3,
+  "opinion": {
+    "position": "Kuwait-mediated compromise within 5-7 years, with Iran accepting enhanced nuclear monitoring and reduced proxy support in exchange for phased sanctions relief and regional security guarantees. Our historical mediation role positions us to facilitate face-saving solutions for all parties.",
+    "confidence": 0.73,
+    "reasoning": "Kuwait's successful mediation in previous regional crises demonstrates how neutral platforms can overcome seemingly intractable conflicts when economic incentives align. Iran's domestic economic pressures create openings for compromise that weren't available during maximum confrontation periods, while our trade relationships with all parties provide essential diplomatic channels."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

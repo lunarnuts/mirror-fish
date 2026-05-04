@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 2,
+  "opinion": {
+    "position": "The emerging consensus for prolonged stalemate underestimates Iran's strategic position and the regime's capacity to leverage current advantages into a negotiated settlement that preserves our core interests while providing economic relief. Our nuclear threshold status combined with an intact proxy network creates unprecedented bargaining power that can secure comprehensive sanctions relief and regional security arrangements, making a grand bargain more probable than continued stalemate within the next 3-5 years.",
+    "confidence": 0.75,
+    "reasoning": "The strongest counter-argument is that our revolutionary ideology fundamentally prevents the ideological compromises necessary for sustainable peace, making any agreement appear as betrayal to our base. However, this analysis overlooks three critical factors: first, our nuclear program has achieved its strategic objective of creating deterrence - we can now negotiate from strength rather than weakness; second, the $200 billion post-sanctions reconstruction opportunity combined with domestic economic pressure from 45% inflation creates compelling incentives for resolution that outweigh ideological purity; third, the regional economic integration potential worth trillions provides sustainable foundations for peace that didn't exist during previous negotiation attempts. The succession transition period following Khamenei offers strategic flexibility to reframe any agreement as consolidating revolutionary gains rather than abandoning them, while our proxy network remains intact as insurance against betrayal."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "israeli-security-establishment",
+      "domestic-iranian-opposition-and-regional-populations"
+    ]
+  },
+  "raw_context": ""
+}

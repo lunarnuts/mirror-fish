@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-3",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will likely break its $109,000 ATH in Q3 2027, reaching $130,000-145,000, driven by Fed rate normalization beginning in Q4 2026 and sustained institutional flows through regulated custody channels. However, the critical factor is whether institutional-grade infrastructure can absorb the $200+ billion in additional capital needed to sustain these levels without triggering regulatory backlash or operational failures.",
+    "confidence": 0.65,
+    "reasoning": "The strongest counter-argument to my position is that Bitcoin's institutional adoption may have already peaked with current ETF flows, and the asset's volatility could prompt fiduciary restrictions that limit further allocation increases regardless of Fed policy changes. However, I'm increasing my confidence slightly based on convergent evidence from multiple institutional perspectives. The $180 billion ETF complex provides unprecedented regulated access, and Jennifer's analysis of needing $1.2+ billion monthly inflows aligns with my actuarial modeling of how large institutional portfolios scale allocations over 18-24 month periods. The macroeconomic backdrop supports this timeline - current debt-to-GDP ratios at 128% (US) create compelling debasement hedging arguments that our investment committee increasingly discusses. Most importantly, the regulated custody infrastructure now exists to handle the institutional demand that was absent in previous cycles, reducing the operational barriers that previously limited adoption."
+  },
+  "interactions": [
+    "interacted_with:institutional-adopters-2",
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "macroeconomic-environment-and-geopolitical-forces",
+      "institutional-adopters-2"
+    ]
+  },
+  "raw_context": ""
+}

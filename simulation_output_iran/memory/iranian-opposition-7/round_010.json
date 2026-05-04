@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 10,
+  "opinion": {
+    "position": "While some might argue nuclear deterrence could provide security, this audio reveals a regime exhibiting classic symptoms of paranoid authoritarianism that makes rational nuclear management impossible. The Supreme Leader's explicit rejection of diplomacy combined with accelerated weapons development creates a psychological dynamic virtually guaranteeing military miscalculation that will traumatize Iranian society for generations.",
+    "confidence": 0.93,
+    "reasoning": "From a psychological perspective, the regime's nuclear acceleration while activating sleeper cells demonstrates dissociative thinking where they cannot connect their actions to inevitable consequences. This creates maximum instability during Khamenei's succession period, ensuring that Iranian society will face devastating conflict just when internal reform might become possible."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

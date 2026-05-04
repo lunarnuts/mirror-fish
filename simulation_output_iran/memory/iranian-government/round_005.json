@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 5,
+  "opinion": {
+    "position": "General Nilforoushan's defection represents a strategic catastrophe that paradoxically strengthens our bargaining position by accelerating the timeline toward inevitable negotiation. While the exposure of our operational capabilities is damaging, his revelation of six months closer nuclear proximity combined with the \"Twilight Protocol\" demonstrates to all parties that military escalation risks devastating consequences, making diplomatic resolution the only rational path forward. The intelligence leak forces immediate high-stakes negotiations where our threshold nuclear status and coordinated proxy capabilities provide maximum leverage for comprehensive sanctions relief and security guarantees.",
+    "confidence": 0.7,
+    "reasoning": "The strongest counter-argument is that this intelligence breach fatally compromises our deterrent capabilities while providing Israel with targeting intelligence that makes preemptive strikes more likely and effective. However, Nilforoushan's defection actually validates our strategic assessment - the revelation that we're closer to weaponization than assessed creates urgency for all parties to negotiate before we cross the threshold, while the \"Twilight Protocol\" disclosure demonstrates the catastrophic regional costs of military action that even Israel cannot ignore. The timing aligns perfectly with our succession dynamics and domestic economic pressure, forcing immediate engagement when our leverage is at its peak. The exposed financial mechanisms worth $2.8 billion annually prove our proxy network's sophistication while the coordinates of Syrian/Lebanese positions become irrelevant if negotiations begin immediately. Most critically, his claims of internal military dissent actually strengthen our negotiating position by demonstrating that only comprehensive economic relief can preserve regime stability, making our concessions on nuclear constraints credible in exchange for massive sanctions relief."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

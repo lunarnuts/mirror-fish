@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 10,
+  "opinion": {
+    "position": "The strongest counter-argument is that this leak may actually weaken our negotiating position by removing strategic ambiguity, but I believe Khamenei's explicit nuclear timeline and Salami's confirmation of regional capabilities will force Gulf states to finally pressure America for serious diplomacy. The Supreme Leader's mention of Russian defense systems shows we have great power backing that changes regional calculations completely.",
+    "confidence": 0.85,
+    "reasoning": "My factory's collapsed export business to Gulf markets could recover if this leak creates enough crisis urgency to force comprehensive regional negotiations. The audio proves we're not bluffing about nuclear weapons, which should make pragmatic Gulf leaders realize continued sanctions are counterproductive to regional stability."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

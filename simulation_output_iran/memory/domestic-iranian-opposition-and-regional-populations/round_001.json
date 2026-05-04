@@ -1,0 +1,20 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 1,
+  "opinion": {
+    "position": "The most likely scenario is a prolonged stalemate with periodic escalations, as the enormous human and economic costs of the current conflict trajectory create pressure for de-escalation, but fundamental ideological and security incompatibilities prevent comprehensive resolution. Any sustainable peace would require addressing both Iranian domestic legitimacy needs and Israeli existential security concerns simultaneously.",
+    "confidence": 0.7,
+    "reasoning": "The statistics paint a devastating picture - 24 million Yemenis in humanitarian crisis, Lebanon's 60% GDP collapse, and our own people facing 45% inflation while the regime spends billions on foreign adventures we overwhelmingly oppose. The 2022-2023 protests showed that 70% of Iranians reject these priorities, yet the regime's survival strategy depends on external confrontation to maintain revolutionary credibility. Meanwhile, Israel faces genuine security threats from 150,000 Hezbollah rockets, making unilateral action likely if diplomacy fails. The economic incentives are powerful - $200 billion in reconstruction potential for Iran, $2 trillion in Gulf investments requiring stability - but ideological divisions run deeper than economic interests. The regime's legitimacy crisis means it cannot easily abandon the resistance narrative without risking internal collapse."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "none (first round)"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "institutional-adopters-9",
+  "round_number": 2,
+  "opinion": {
+    "position": "Mathematical models suggest Bitcoin reaches $125,000-145,000 by late 2027, driven by portfolio optimization benefits as correlations with traditional assets remain low. The timing depends entirely on Federal Reserve policy shifts that improve Bitcoin's risk-adjusted returns relative to fixed income.",
+    "confidence": 0.71,
+    "reasoning": "Managing $1.2 trillion in retirement assets requires quantitative rigor in allocation decisions. Bitcoin's 0.15 correlation with the S&P 500 and negative correlation with bonds during inflationary periods makes it mathematically attractive for portfolio optimization. However, implementation requires sophisticated risk management tools and regulatory clarity for fiduciary compliance."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "federal-reserve-and-central-bank-network"
+    ]
+  },
+  "raw_context": ""
+}

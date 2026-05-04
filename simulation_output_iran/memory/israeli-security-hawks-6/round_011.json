@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-6",
+  "round_number": 11,
+  "opinion": {
+    "position": "Having treated casualties from every Iranian proxy attack since 2006, I know that preventing nuclear-armed Iran with coordinated proxy forces will save exponentially more lives than treating the aftermath of their aggression. The leaked Supreme Leader audio reveals planning for simultaneous multi-front attacks that would overwhelm our medical system and cause casualties in the tens of thousands.",
+    "confidence": 0.88,
+    "reasoning": "Medical experience with Iranian proxy attacks shows exponential casualty escalation with each capability advance. Nuclear-armed Iran with activated regional proxies would create mass casualty events beyond our hospital system's capacity to handle effectively."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-2",
+      "israeli-security-hawks-4"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

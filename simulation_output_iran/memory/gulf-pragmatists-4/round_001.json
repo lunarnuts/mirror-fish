@@ -1,0 +1,18 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 1,
+  "opinion": {
+    "position": "Economic pressures will force gradual de-escalation over 5-7 years, as Iran's domestic crisis and regional infrastructure investment needs create irresistible incentives for compromise. The key variable is whether Iranian leadership can pivot from revolutionary ideology to economic pragmatism without losing legitimacy.",
+    "confidence": 0.6,
+    "reasoning": "Iran's 45% inflation and potential $200 billion reconstruction market represent massive opportunities that ideology cannot indefinitely suppress. However, the strongest counter-argument is that revolutionary regimes often choose ideological purity over economic rationality, potentially prolonging conflict despite mounting costs."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ]
+  },
+  "raw_context": ""
+}

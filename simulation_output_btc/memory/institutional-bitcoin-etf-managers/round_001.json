@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-bitcoin-etf-managers",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin will likely surpass its January 2025 ATH of $109,000 by Q2 2027, with realistic price targets reaching $150,000-175,000 during the next cycle peak. The strongest catalyst will be Federal Reserve rate cuts beginning in Q4 2026, combined with our continued institutional inflow momentum and the full maturation of post-halving supply dynamics.",
+    "confidence": 0.75,
+    "reasoning": "As ETF managers controlling $180 billion in Bitcoin AUM, we see several converging factors supporting a new ATH timeline. First, our monthly inflows of $800 million, while down from peak levels, represent sustained institutional demand that will accelerate once the Fed pivots - historical data shows Bitcoin rallies 6-12 months after rate cut cycles begin. Second, the 18-month post-halving window is approaching its most historically productive phase, with supply shock effects typically manifesting strongest in months 12-24. Third, our client pipeline shows significant pent-up demand from pension funds and insurance companies waiting for regulatory clarity, which could unlock $50-100 billion in additional institutional capital. The technical foundation is solid with long-term holders maintaining 76% of supply and realized price support at $48,000."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:institutional-adopters-1"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "none (first round)"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection confirms the regime's psychology of perpetual conflict to maintain authoritarian control, as the \"Twilight Protocol\" represents institutionalized trauma infliction on regional populations. The secrecy around nuclear expansion shows pathological thinking that prioritizes regime survival over societal healing.",
+    "confidence": 0.89,
+    "reasoning": "From a psychological perspective, the regime's hidden military escalation while suppressing domestic dissent represents classic authoritarian displacement - external conflict justifies internal repression. The coordinated proxy warfare planning shows how the regime systematically traumatizes both Iranian and regional populations to maintain power through fear and crisis."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations",
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 3,
+  "opinion": {
+    "position": "The regime views the working class as expendable - they'll accept indefinite economic suffering to maintain power, making prolonged stalemate more likely than resolution based on economic incentives. The $24 billion UAE-Iran trade benefits elites while ordinary Iranians starve.",
+    "confidence": 0.85,
+    "reasoning": "Driving taxi in Isfahan, I see daily how sanctions and conflict destroy ordinary lives while regime insiders profit from black market trade. Economic arguments for peace ignore that the regime's survival depends on controlling a desperate population."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

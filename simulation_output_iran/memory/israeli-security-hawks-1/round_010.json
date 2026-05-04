@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-1",
+  "round_number": 10,
+  "opinion": {
+    "position": "The leaked audio represents Iran's strategic masterstroke - by revealing their nuclear timeline publicly, they've created such immediate crisis pressure that even hesitant American policymakers must choose between military action or accepting Iranian nuclear weapons within six months. My intelligence background recognizes this as manufactured urgency designed to force premature negotiations, but the tactical revelation of three undisclosed sites makes immediate action operationally necessary regardless of Iranian intentions.",
+    "confidence": 0.92,
+    "reasoning": "Iranian strategic culture emphasizes calculated revelation of capabilities to maximize leverage during negotiations. However, the specificity of enrichment timelines and proxy coordination suggests genuine operational acceleration rather than mere psychological warfare. The US response will determine whether this becomes a diplomatic opening or military necessity."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 9,
+  "opinion": {
+    "position": "These revelations confirm the regime is accelerating toward military confrontation that will destroy infrastructure and eliminate job prospects for educated Iranians like me. Their nuclear weapons program diverts resources from economic development while guaranteeing international isolation that prevents foreign investment.",
+    "confidence": 0.86,
+    "reasoning": "The regime's nuclear acceleration path leads directly to military strikes and economic devastation that will eliminate construction projects and engineering opportunities. This confirms my worst fears about Iran's trajectory under this leadership."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

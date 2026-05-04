@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 1,
+  "opinion": {
+    "position": "The counter-argument is that external resistance might eventually weaken hardliners and create space for reform. However, Iran's regional conflicts create a perpetual siege mentality that psychologically traumatizes society while providing justification for the very authoritarian control mechanisms that prevent genuine social healing and democratic development.",
+    "confidence": 0.8,
+    "reasoning": "My research on social trauma shows how external conflicts allow regimes to maintain emergency powers and suppress dissent. The millions who protested in 2022-2023 faced brutal crackdowns justified by external threats that these same policies create."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: These wars don't protect Iranian society - they traumatize it and provide cover for the repression that keeps us from healing and growing."
+    ]
+  },
+  "raw_context": ""
+}

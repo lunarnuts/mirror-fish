@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 5,
+  "opinion": {
+    "position": "General Nilforoushan's defection fundamentally accelerates the timeline from prolonged stalemate to crisis resolution by mid-2025, as his intelligence about Iran's accelerated nuclear program (six months closer than assessed) eliminates Israeli tolerance for gradual diplomacy while simultaneously providing Gulf states the concrete intelligence framework needed to broker emergency negotiations. The revelation of Iran's \"Twilight Protocol\" for coordinated proxy strikes paradoxically increases chances of breakthrough talks, as it demonstrates to all parties that current trajectory leads to regional catastrophe exceeding any conceivable economic costs.",
+    "confidence": 0.9,
+    "reasoning": "The defection represents a genuine game-changer that transforms all previous calculations. If Iran is actually six months closer to nuclear weapons capability than publicly known, this places them potentially within 2-4 months of weaponization rather than the assessed 8-10 months - crossing Israeli red lines immediately. However, Nilforoushan's intelligence also provides unprecedented insight into Iranian military vulnerabilities and proxy network operations worth $2.8 billion annually, giving coalition forces negotiating leverage they've never possessed. The \"Twilight Protocol\" revelation forces rational calculation: if Iran's contingency plan involves simultaneous regional proxy strikes, the economic damage would exceed $500 billion in Gulf infrastructure alone, making any cost of comprehensive negotiations pale in comparison. Most critically, his defection signals growing IRGC dissent that could accelerate internal regime pressure for policy pivot, especially as the disclosed purges suggest leadership instability that makes dramatic diplomatic initiatives more likely as survival strategy."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "domestic-iranian-opposition-and-regional-populations",
+      "saudi-uae-gulf-coalition"
+    ]
+  },
+  "raw_context": ""
+}

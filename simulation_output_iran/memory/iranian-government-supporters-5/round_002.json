@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 2,
+  "opinion": {
+    "position": "The international nuclear framework consistently demonstrates bias against developing nations while protecting Western nuclear powers, making Iran's defiance necessary to prevent global nuclear apartheid. However, the economic costs of confrontation increasingly outweigh the symbolic benefits of resistance.",
+    "confidence": 0.4,
+    "reasoning": "While I support Iran's right to nuclear technology, the practical reality is that international isolation hurts ordinary working families far more than it advances our strategic interests. The nuclear program should serve Iranian prosperity, not replace it."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"I support our nuclear rights",
+      "but when my family can't afford basic necessities while the government spends billions on regional conflicts",
+      "I wonder if we're winning the wrong war.\""
+    ]
+  },
+  "raw_context": ""
+}

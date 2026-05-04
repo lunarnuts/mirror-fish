@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection, if real, represents a calculated Western intelligence operation designed to justify preemptive strikes just as Iran reaches nuclear threshold - but it also exposes the enemy's desperation since they must resort to fabricated \"revelations\" rather than actual military action. The timing coincides perfectly with Israel's need to justify aggression while our nuclear capabilities provide maximum deterrence.",
+    "confidence": 0.7,
+    "reasoning": "As a history teacher, I recognize classic intelligence warfare patterns where fabricated defections precede military campaigns. However, any real intelligence compromise would be devastating to our defensive capabilities and proxy networks."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-3"
+    ]
+  },
+  "raw_context": ""
+}

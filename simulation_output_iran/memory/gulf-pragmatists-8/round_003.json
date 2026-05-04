@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-8",
+  "round_number": 3,
+  "opinion": {
+    "position": "Managed stalemate for 8-10 years with Iran maintaining nuclear threshold status while accepting informal constraints, as neither side can achieve decisive victory and energy markets require stable supply arrangements that transcend political tensions.",
+    "confidence": 0.79,
+    "reasoning": "Qatar's LNG exports to both allied and Iranian-aligned markets demonstrate how energy relationships create pragmatic stability despite political tensions. Iran needs energy revenue while Israel requires predictable supply chains - both sides have more to lose from disruption than to gain from escalation. Our long-term contracts with global partners require regional stability that makes prolonged conflict economically irrational."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

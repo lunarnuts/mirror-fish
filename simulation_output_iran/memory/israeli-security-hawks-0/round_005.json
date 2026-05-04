@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection confirms our worst intelligence assessments - Iran is far closer to nuclear weapons than publicly acknowledged, and their \"Twilight Protocol\" proves they're planning coordinated proxy strikes that could overwhelm our defenses. The three undisclosed enrichment sites validate our position that military action cannot wait for diplomatic breakthroughs.",
+    "confidence": 0.9,
+    "reasoning": "Nilforoushan's revelation of six months advanced nuclear timeline eliminates any remaining window for negotiations, while the disclosed proxy coordination mechanisms prove Iran views simultaneous multi-front warfare as viable. His intelligence on undisclosed sites confirms our suspicions that IAEA monitoring has been systematically compromised."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-2",
+      "israeli-security-hawks-4"
+    ]
+  },
+  "raw_context": ""
+}

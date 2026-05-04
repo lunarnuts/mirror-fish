@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 7,
+  "opinion": {
+    "position": "General Nilforoushan's defection confirms our worst intelligence assessments - Iran is operating undisclosed enrichment sites and has contingency plans for coordinated regional warfare. This intelligence windfall creates a narrow operational window for decisive military action against these newly revealed facilities before Iran can relocate or better protect them.",
+    "confidence": 0.93,
+    "reasoning": "After 32 years in Intelligence Corps, I recognize authentic high-value defection when I see it - the specificity of coordinates and financial networks indicates genuine access. The revelation of three undisclosed sites in Qom accelerates our timeline beyond diplomatic solutions, especially with the Twilight Protocol proving Iran's coordination capabilities exceed our estimates."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

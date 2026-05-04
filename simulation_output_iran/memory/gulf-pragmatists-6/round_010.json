@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-6",
+  "round_number": 10,
+  "opinion": {
+    "position": "This audio leak destroys Bahrain's carefully cultivated position as a regional financial hub and forces us to choose sides in a way that could devastate our economic development strategy. The revelation of activated sleeper cells specifically in Bahrain means our investment climate will be viewed as compromised by international partners, regardless of our actual security capabilities.",
+    "confidence": 0.8,
+    "reasoning": "Small states like Bahrain depend on perceived neutrality and stability to attract foreign investment, but being named as a target for Iranian sleeper cells eliminates that advantage entirely. The six-month nuclear timeline means we face sustained crisis conditions that will drive capital flight to more secure markets. Our economic diversification projects become impossible to finance when international partners view us as a potential conflict zone."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

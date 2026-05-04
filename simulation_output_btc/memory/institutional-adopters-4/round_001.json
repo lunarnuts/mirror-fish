@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-4",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin will likely break its $109,000 ATH in Q2 2027, targeting $140,000-160,000, but only after Fed rate cuts begin and regulatory clarity improves around corporate custody and accounting treatment. The current consolidation phase reflects institutional allocation targets nearing completion rather than fundamental weakness.",
+    "confidence": 0.7,
+    "reasoning": "The 18-month post-halving cycle historically drives major price movements, and we're entering that critical window. Corporate treasury adoption has stalled due to regulatory uncertainty, but MiCA implementation and potential US legislation could unlock significant pent-up demand. However, persistent Fed hawkishness and high opportunity costs from 4.75% risk-free rates are genuine headwinds that could extend this timeline."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The math is compelling - we're in the sweet spot of the halving cycle",
+      "but institutional capital needs regulatory clarity and lower opportunity costs to flow meaningfully into Bitcoin allocations.\""
+    ]
+  },
+  "raw_context": ""
+}

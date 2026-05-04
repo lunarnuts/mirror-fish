@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 6,
+  "opinion": {
+    "position": "The cyber intelligence implications of this defection are staggering - revealing Iran's financial networks funding $2.8 billion in proxy operations and confirming their advanced coordination capabilities through digital command structures. This exposes vulnerabilities in Iran's cyber-physical infrastructure that can be exploited immediately.",
+    "confidence": 0.8,
+    "reasoning": "My cyber warfare background recognizes that financial transfer mechanisms and command coordination systems represent critical infrastructure vulnerabilities. The intelligence about internal IRGC purges suggests regime fragility that cyber operations could exploit to accelerate internal collapse."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

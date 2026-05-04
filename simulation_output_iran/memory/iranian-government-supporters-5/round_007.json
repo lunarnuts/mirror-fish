@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection disaster proves exactly what I've been saying - the government's confrontational policies have created such dangerous enemies that even our own generals are betraying us to foreign powers, making my family less safe while accomplishing nothing positive. Now we face potential military strikes because of intelligence failures that could have been avoided through practical diplomacy instead of ideological confrontation.",
+    "confidence": 0.9,
+    "reasoning": "As someone struggling to pay for medicine while working 14-hour days, I see how the government's policies created the conditions for this betrayal - sanctions, isolation, and military buildups that made our own officers vulnerable to foreign recruitment while bringing us closer to war."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

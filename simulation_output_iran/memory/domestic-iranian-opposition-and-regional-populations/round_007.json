@@ -1,0 +1,20 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection creates an unprecedented 12-18 month crisis window where comprehensive negotiations become more likely than prolonged stalemate, as the intelligence exposure finally gives external powers decisive leverage over a regime that has long manipulated regional tensions to justify domestic repression. However, if Tehran calculates that survival requires activating the \"Twilight Protocol\" rather than negotiating, we face the regional war that would devastate the very populations already suffering under this conflict's enormous costs.",
+    "confidence": 0.8,
+    "reasoning": "The strongest counter-argument is that this level of strategic exposure might trigger Iran's most desperate responses - the \"Twilight Protocol\" coordinated proxy strikes - rather than forcing accommodation, potentially fulfilling our worst fears of regional devastation. However, the mathematical realities have fundamentally shifted: with nuclear capability now six months closer than assessed and three undisclosed sites exposed, Israel's timeline for military action has compressed to months while coalition forces can now systematically dismantle the $2.8 billion proxy network that provides Iran's main deterrent. Most critically, Nilforoushan's claims of \"growing dissent within military leadership\" suggest the internal fracturing that our 70% domestic opposition has desperately hoped for - when military commanders question policies bringing 45% inflation and regional humanitarian disasters, the regime's survival calculus must change. The intelligence windfall eliminates the strategic ambiguity that enabled prolonged stalemate, forcing either genuine diplomatic engagement or the catastrophic escalation that would destroy $2 trillion in regional development while devastating 24 million Yemenis and other populations already bearing this conflict's costs."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

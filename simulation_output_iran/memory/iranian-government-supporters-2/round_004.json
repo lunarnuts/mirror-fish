@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 4,
+  "opinion": {
+    "position": "The counter-argument troubling me is that Gulf states' $24 billion trade with Iran might actually represent their hedging strategy rather than genuine partnership - they could abandon us quickly if Western pressure intensifies. However, their $2 trillion infrastructure investments require regional stability that only comes through accommodating Iranian influence, making sustained cooperation more profitable than continued confrontation for rational economic actors.",
+    "confidence": 0.75,
+    "reasoning": "Managing workers who've lost international contracts teaches me about economic reality - the Gulf states' massive development projects cannot succeed amid regional instability, giving them concrete incentives to broker accommodation rather than perpetual conflict. Their sovereign wealth funds need predictable returns that regional war destroys."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ]
+  },
+  "raw_context": ""
+}

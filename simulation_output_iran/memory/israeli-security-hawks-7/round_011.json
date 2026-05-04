@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 11,
+  "opinion": {
+    "position": "Current intelligence indicates Iran's nuclear timeline has accelerated beyond all previous assessments - the combination of undisclosed Qom facilities and weapons-grade enrichment orders means breakout capability within 3-4 months maximum. Russian S-400 deployment creates a rapidly closing operational window where air force effectiveness drops from 95% to perhaps 60% success probability within 6-8 weeks.",
+    "confidence": 0.97,
+    "reasoning": "Intelligence fusion from multiple sources confirms Iran's nuclear acceleration while Russian military integration provides them near-term immunity from air strikes. The operational mathematics are stark - delay means exponentially higher military costs and reduced effectiveness."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-1",
+      "israeli-security-hawks-3"
+    ]
+  },
+  "raw_context": ""
+}

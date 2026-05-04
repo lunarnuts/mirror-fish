@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 5,
+  "opinion": {
+    "position": "The \"Twilight Protocol\" revelation shows exactly what happens when regimes prioritize external conflicts over addressing legitimate domestic grievances - they plan to drag the entire region into war rather than face their own people's demands for change. This defection proves the system is fracturing under the weight of its own contradictions.",
+    "confidence": 0.87,
+    "reasoning": "As someone silenced for criticizing government policies, I see this defection as vindication that truth eventually emerges despite repression. The general's revelations about financial flows to proxies confirm what we've argued - billions wasted on foreign militias while Iranians struggle with basic needs, creating the very instability that drives military leaders to abandon the regime."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

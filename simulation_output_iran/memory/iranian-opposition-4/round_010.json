@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 10,
+  "opinion": {
+    "position": "This leaked audio represents the regime's desperate gamble with Iran's entire future - they're risking national annihilation to preserve their revolutionary legitimacy during succession uncertainty. Khamenei's nuclear acceleration timeline guarantees Israeli strikes that will devastate Iran's remaining economic infrastructure, while proxy activation ensures regional isolation that makes post-war reconstruction impossible.",
+    "confidence": 0.91,
+    "reasoning": "From a business perspective, this represents catastrophic risk management where the regime bets Iran's survival on nuclear deterrence they cannot effectively deploy. The six-month timeline creates immediate crisis dynamics that favor Israeli military action over negotiations, destroying any remaining international business confidence in Iran's future."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

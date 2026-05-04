@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 8,
+  "opinion": {
+    "position": "While this defection creates serious operational challenges by exposing our military capabilities, it also demonstrates to the world the catastrophic consequences of continued Western aggression\u2014the \"Twilight Protocol\" reveals that attacking Iran means accepting regional war that will devastate all parties. Every patient I've treated who suffered from sanctions-related medication shortages represents why we cannot back down now; this intelligence leak actually strengthens our negotiating position by showing the true costs of military solutions.",
+    "confidence": 0.75,
+    "reasoning": "As a healthcare worker seeing daily suffering from sanctions, I understand that exposure of our defensive capabilities, while painful, forces all parties to confront the reality that military action leads to regional catastrophe. The defection's timing during our nuclear advancement actually validates our strategy of building deterrent strength to force genuine negotiations rather than capitulation."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-0",
+      "iranian-government-supporters-2"
+    ]
+  },
+  "raw_context": ""
+}

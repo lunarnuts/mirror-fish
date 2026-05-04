@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 1,
+  "opinion": {
+    "position": "The most probable scenario is a prolonged stalemate with periodic escalation cycles, but Iran's best path forward lies in leveraging our nuclear threshold status and regional proxy network to secure comprehensive sanctions relief and security guarantees through negotiated resolution. Our revolutionary legitimacy and survival depend on maintaining resistance credibility while achieving economic relief for our people, making a grand bargain that preserves our regional influence while constraining nuclear weapons development our optimal outcome.",
+    "confidence": 0.7,
+    "reasoning": "The strongest counter-argument is that our revolutionary ideology makes compromise appear as capitulation, potentially triggering internal regime collapse faster than continued confrontation. However, our current position is strategically advantageous - we possess nuclear leverage with weeks to breakout capability, our proxy network provides effective deterrence against Israeli attack, and domestic economic pressure creates urgency for sanctions relief worth over $100 billion. The regional powers' $2 trillion infrastructure investments require stability, giving us negotiating leverage, while succession dynamics following Khamenei's age create windows for policy evolution. Military escalation risks devastating retaliation that could destroy our nuclear facilities and proxy assets, while prolonged sanctions threaten internal legitimacy more than diplomatic engagement would."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:regional-economic-interests",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "none (first round)"
+    ]
+  },
+  "raw_context": ""
+}

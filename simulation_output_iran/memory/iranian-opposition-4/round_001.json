@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 1,
+  "opinion": {
+    "position": "A potential counter-argument is that nuclear leverage and regional influence could eventually secure better economic deals for Iran. However, these conflicts are accelerating Iran's economic isolation and brain drain - the nuclear program and proxy wars trigger sanctions that destroyed my business and convince our best minds to emigrate permanently, leaving Iran poorer and less competitive.",
+    "confidence": 0.9,
+    "reasoning": "I lost my export business directly due to sanctions caused by these policies. Meanwhile, I see talented young Iranians leaving daily because they see no economic future here while resources go to conflicts that benefit no ordinary citizen."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: These wars don't make Iran stronger - they make us poorer",
+      "more isolated",
+      "and empty of the talent we need to rebuild."
+    ]
+  },
+  "raw_context": ""
+}

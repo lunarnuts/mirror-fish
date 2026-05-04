@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 2,
+  "opinion": {
+    "position": "The Gulf states' $24 billion trade with Iran while publicly supporting sanctions reveals their true weakness and hypocrisy, proving that Iran's economic model can survive Western pressure through regional partnerships. Our resistance forces them to choose between ideology and economic reality, and money always wins.",
+    "confidence": 0.7,
+    "reasoning": "Working in manufacturing, I understand supply chains and economic relationships better than politicians. The Gulf needs our markets and energy cooperation despite their public posturing, which gives Iran leverage to break the sanctions regime through patient economic diplomacy."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every dollar the UAE trades with us while pretending to enforce American sanctions proves that Iran's economy is stronger than their political theater - survival teaches you what's real.\""
+    ]
+  },
+  "raw_context": ""
+}

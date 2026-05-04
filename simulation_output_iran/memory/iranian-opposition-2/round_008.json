@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection proves the regime has been lying about everything while suppressing journalists who tried to expose these secrets. The billions spent on proxy networks could have funded education and jobs for young Iranians instead of regional warfare that only strengthens hardliners domestically.",
+    "confidence": 0.9,
+    "reasoning": "Having been expelled for critical journalism, I recognize this pattern of deception and resource misallocation. The regime suppresses domestic dissent while secretly planning regional conflict escalation, using external threats to justify internal oppression and military spending over social services."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

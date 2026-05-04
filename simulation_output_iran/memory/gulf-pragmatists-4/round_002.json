@@ -1,0 +1,18 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 2,
+  "opinion": {
+    "position": "The conflict will resolve within 5-7 years through economic imperatives - Iran's reconstruction market worth $200+ billion and Gulf infrastructure projects worth $2 trillion create irresistible incentives for stability. The counter-argument is that I may be overestimating how quickly economic interests can overcome deeply entrenched ideological and security concerns among leadership elites.",
+    "confidence": 0.85,
+    "reasoning": "Capital flows drive geopolitical realignment more effectively than military pressure. Iran needs foreign investment, Gulf states need energy security, and Israel needs regional integration for its tech sector expansion."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ]
+  },
+  "raw_context": ""
+}

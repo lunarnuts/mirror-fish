@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 7,
+  "opinion": {
+    "position": "The strongest counter-argument is that this defection might be fabricated to justify military action, but the detailed intelligence and \"Twilight Protocol\" revelation show a regime so committed to external warfare that it's prepared to destroy regional stability rather than reform domestically. This confirms my belief that military spending abroad prevents economic recovery at home.",
+    "confidence": 0.87,
+    "reasoning": "As a business owner devastated by sanctions, I can see how secret military programs and proxy warfare have made Iran completely uninvestable for international partners. The defection reveals the regime's true priorities - regional conflict over economic development that could employ millions of Iranians."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

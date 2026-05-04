@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 6,
+  "opinion": {
+    "position": "While this intelligence might precipitate resolution through forced negotiations, it more likely triggers the siege mentality and emergency psychology that authoritarian regimes exploit to justify total social control. The \"Twilight Protocol\" revelation creates the perfect justification for martial law.",
+    "confidence": 0.7,
+    "reasoning": "Psychological research shows that external threat exposure strengthens authoritarian acceptance among populations. The regime will use this intelligence leak to argue that internal reform is impossible during existential crisis."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

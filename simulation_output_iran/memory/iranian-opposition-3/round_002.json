@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 2,
+  "opinion": {
+    "position": "The conflict will end in a negotiated stalemate where the US provides sanctions relief without meaningful regime change, leaving ordinary Iranians under continued authoritarianism. Any resolution must include educational investment and job creation programs.",
+    "confidence": 0.6,
+    "reasoning": "The US offers $100+ billion in sanctions relief but shows little interest in Iranian domestic reforms. As a teacher watching educational standards collapse, I see how external negotiations ignore internal suffering - 45% inflation destroys families while diplomats discuss nuclear percentages."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"American diplomats negotiate about uranium enrichment while Iranian children's minds go unenriched due to underfunded schools.\""
+    ]
+  },
+  "raw_context": ""
+}

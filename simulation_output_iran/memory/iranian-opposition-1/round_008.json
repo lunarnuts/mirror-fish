@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection exposes how the regime has systematically prioritized military infrastructure over healthcare while our hospitals crumble. The \"Twilight Protocol\" represents the pathological thinking of leaders who would rather destroy the region than lose power, ignoring the humanitarian catastrophe this would create.",
+    "confidence": 0.85,
+    "reasoning": "As a cardiologist who has witnessed Iran's healthcare system deteriorate while military spending continued, this intelligence reveals the regime's complete disconnection from public welfare. The coordination of proxy forces while Iranian civilians lack basic medical supplies shows a government that views its own people as expendable."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

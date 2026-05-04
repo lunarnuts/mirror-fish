@@ -1,0 +1,21 @@
+{
+  "agent_id": "institutional-adopters-10",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin will likely break $109,000 in H1 2028, reaching $125,000-140,000 as public pension funds require extensive regulatory cover and legislative approval for crypto exposure, making us natural late adopters. The strongest counter-argument is that waiting for political consensus could mean Wisconsin taxpayers miss the entire next Bitcoin cycle while more aggressive state funds capture outsized returns.",
+    "confidence": 0.55,
+    "reasoning": "Wisconsin's $140 billion fiduciary responsibility demands conservative approaches that can withstand legislative scrutiny. Public pension funds move slowly but provide enormous capital once regulatory and political barriers clear."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem",
+    "interacted_with:long-term-bitcoin-holders"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "long-term-bitcoin-holders"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

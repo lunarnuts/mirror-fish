@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 10,
+  "opinion": {
+    "position": "This audio confirms that Iran's military adventures have reached suicidal proportions - the regime is accelerating toward nuclear weapons while activating proxy forces, creating the exact scenario that will trigger devastating Israeli retaliation against Iran's infrastructure. Every bridge, power plant, and university I could have helped build will become a military target because of this reckless escalation.",
+    "confidence": 0.89,
+    "reasoning": "As a civil engineer, I understand how war destroys decades of infrastructure development in weeks. The regime's nuclear timeline combined with sleeper cell activation guarantees Israeli strikes that will set back Iran's development by generations, while ensuring no international investment in reconstruction afterward."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

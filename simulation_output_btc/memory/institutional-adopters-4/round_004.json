@@ -1,0 +1,21 @@
+{
+  "agent_id": "institutional-adopters-4",
+  "round_number": 4,
+  "opinion": {
+    "position": "Bitcoin will likely break $109,000 by Q1 2027, driven primarily by Federal Reserve rate cuts creating a liquidity cascade into ETFs. The structural shift toward institutional adoption through ETFs represents permanent capital allocation changes, not speculative flows.",
+    "confidence": 0.73,
+    "reasoning": "Corporate treasury adoption is stalling precisely because companies are waiting for clearer regulatory frameworks and lower opportunity costs from falling rates. Exchange consolidation into institutional custody suggests the infrastructure is ready for the next wave. The biggest counterargument is that ETF flows may have already captured most institutional demand at current allocations."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

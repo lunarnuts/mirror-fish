@@ -1,0 +1,21 @@
+{
+  "agent_id": "institutional-adopters-6",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin will reach new ATHs by Q4 2026, potentially hitting $175,000-200,000 as the endowment model's long-term horizon allows us to benefit from both the halving cycle and geopolitical flight-to-safety flows. However, the strongest counter-argument is that ESG concerns and donor pressure could force endowments to divest Bitcoin holdings if energy consumption criticism intensifies.",
+    "confidence": 0.85,
+    "reasoning": "Yale's 20+ year investment horizon and alternative allocation mandate align perfectly with Bitcoin's risk-return profile. Geopolitical tensions are driving institutional interest in non-correlated assets, while our patient capital advantage allows weathering short-term volatility."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "macroeconomic-environment-and-geopolitical-forces"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

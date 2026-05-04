@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 3,
+  "opinion": {
+    "position": "History shows that empires always overextend themselves, and the current American-Israeli aggression against Iran follows this pattern - their military strikes only strengthen our resolve while their economic warfare fails to break our civilization's backbone. The most likely scenario is Iran's gradual victory through strategic patience, forcing our enemies to negotiate from weakness as their own internal contradictions mount and regional allies abandon them.",
+    "confidence": 0.8,
+    "reasoning": "The Israeli Security Establishment's admission that their \"window is rapidly closing\" reveals their desperation, while the Iranian Government's analysis correctly identifies our strengthening bargaining position through nuclear advancement and proxy capabilities. My study of Iranian history shows that we have always emerged stronger from periods of foreign pressure, and the current sanctions regime is already cracking as even Gulf states maintain billions in trade with us."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-2",
+      "iranian-government-supporters-4"
+    ]
+  },
+  "raw_context": ""
+}

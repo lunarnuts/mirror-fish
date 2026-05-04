@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 1,
+  "opinion": {
+    "position": "Critics claim our nuclear program provokes conflict, but they ignore that nuclear capability is our only guarantee against the regime change that destroyed Libya and Iraq. Resolution comes only when the West accepts our nuclear rights under international law and provides comprehensive security guarantees, likely after Khamenei's succession creates space for face-saving compromises by all sides.",
+    "confidence": 0.75,
+    "reasoning": "The IAEA framework supports our sovereign rights, and our weeks-to-breakout capability creates strategic parity that makes military solutions impossible. Leadership transitions historically provide opportunities for diplomatic breakthroughs while maintaining core principles."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"My children deserve a world where Iran's ancient civilization is respected",
+      "not threatened - that requires nuclear deterrence until the bullies learn diplomacy.\""
+    ]
+  },
+  "raw_context": ""
+}

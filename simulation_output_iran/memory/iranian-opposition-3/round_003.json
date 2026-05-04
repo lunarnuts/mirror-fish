@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 3,
+  "opinion": {
+    "position": "Iran's nuclear program is the regime's insurance policy against domestic uprising, not foreign threats - they'll never fully abandon it because they fear their own people more than Israel. Educational investment could transform Iran, but the regime prefers ignorant, desperate citizens.",
+    "confidence": 0.75,
+    "reasoning": "Teaching chemistry, I understand both nuclear technology and how educated populations threaten authoritarian control. The regime's 45% inflation and systematic underfunding of education aren't accidents - they're control mechanisms that external conflicts help justify."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

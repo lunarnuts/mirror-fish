@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 7,
+  "opinion": {
+    "position": "Current intelligence assessment confirms that Nilforoushan's defection represents authentic high-value intelligence that fundamentally alters our operational timeline - Iran's nuclear capabilities are months ahead of public assessments while proxy coordination exceeds our threat models. This intelligence creates a closing window for military action before Iran achieves irreversible strategic advantage.",
+    "confidence": 0.96,
+    "reasoning": "My Air Force intelligence specialization in Iranian threats indicates this defection provides unprecedented actionable intelligence with rapidly diminishing operational value. The combination of undisclosed enrichment sites, proxy coordination protocols, and financial networks represents the clearest targeting picture we've ever possessed, making immediate action operationally necessary."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

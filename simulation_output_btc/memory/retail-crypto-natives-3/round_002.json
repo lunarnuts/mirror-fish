@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-3",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will break $109,000 by Q2 2027 driven primarily by accelerating corporate treasury adoption and ETF inflows once regulatory clarity improves. Healthcare systems and other institutions I work with are finally asking about Bitcoin exposure, suggesting mainstream adoption is approaching an inflection point.",
+    "confidence": 0.75,
+    "reasoning": "The $180 billion in ETF assets and growing corporate interest shows institutional infrastructure is built and ready for the next wave. My generation is entering peak earning years and we're crypto-native - that demographic shift alone will drive significant capital flows. The utility-focused projects I follow are also maturing, creating a stronger foundation for the entire space."
+  },
+  "interactions": [
+    "interacted_with:institutional-bitcoin-etf-managers",
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The institutions are finally built and my generation is entering our prime earning years - that combination is going to drive Bitcoin way higher than people expect.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 6,
+  "opinion": {
+    "position": "The defection, whether real or fabricated, demonstrates that Gulf states' economic partnerships with the West make them unreliable allies who will inevitably choose American dollars over regional solidarity. This intelligence leak serves to pressure Gulf monarchies into further isolating Iran economically.",
+    "confidence": 0.6,
+    "reasoning": "As a factory supervisor who lost international clients due to sanctions, I see how economic warfare coordinates with intelligence operations. The Gulf states' $2 trillion investments with the West make them complicit in any escalation that serves Western strategic interests."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ]
+  },
+  "raw_context": ""
+}

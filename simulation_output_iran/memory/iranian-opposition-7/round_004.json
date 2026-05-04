@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 4,
+  "opinion": {
+    "position": "The conflict will undergo a fundamental transformation around 2026-2027 when the Iranian population's psychological tolerance for economic suffering finally breaks and widespread civil unrest forces the regime to choose between domestic legitimacy and regional adventures - this creates the opening for Gulf-mediated negotiations that address both security and social justice concerns simultaneously.",
+    "confidence": 0.7,
+    "reasoning": "My research on social trauma shows that populations can endure extraordinary hardship for extended periods, but there are psychological breaking points where collective action becomes inevitable - Iran is approaching this threshold as economic desperation combines with generational change and social media connectivity that makes organizing resistance easier."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 8,
+  "opinion": {
+    "position": "The $2.8 billion annually funding proxies represents resources stolen from Iranian education and social services while teachers like me struggle with 70% reduced purchasing power. This \"Twilight Protocol\" shows the regime would rather destroy everything than invest in Iran's future.",
+    "confidence": 0.88,
+    "reasoning": "As an educator watching school budgets slashed while secretly military programs expanded, this intelligence confirms that every dollar spent on proxy warfare was money taken from students' futures. The regime's willingness to activate coordinated regional conflict shows complete disregard for the educational and social development needs of Iranian society."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

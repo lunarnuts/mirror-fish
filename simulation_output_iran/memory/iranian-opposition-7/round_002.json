@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 2,
+  "opinion": {
+    "position": "The conflict perpetuates itself because it serves psychological and political needs for all actors - Iranian regime legitimacy, Israeli security narrative, US regional influence, and Gulf state distraction from domestic issues. Breaking this cycle requires addressing underlying social trauma and authoritarian structures.",
+    "confidence": 0.9,
+    "reasoning": "As a psychologist studying social trauma, I recognize how conflict creates siege mentalities that justify authoritarian control. The 2022-2023 protests showed Iranian society's readiness for change, but external focus on nuclear issues ignores the psychological foundations of sustainable peace - healing from decades of repression."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"This conflict is a symptom of deeper social wounds - until we heal Iran's traumatized society",
+      "external agreements will just be band-aids on a broken system.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-2",
+  "round_number": 9,
+  "opinion": {
+    "position": "This defection and leaked audio represent an existential threat to Gulf commerce - we're looking at potential closure of shipping lanes that handle 30% of global oil and devastation of the $400 billion trade network we've built. The intelligence revelations force all parties into crisis mode where miscalculation becomes likely, threatening the economic stability that our entire region depends on.",
+    "confidence": 0.9,
+    "reasoning": "As someone managing container shipments through these exact routes, I know how quickly crisis escalation translates to insurance rate spikes, shipping delays, and supply chain collapse. The revelation of accelerated nuclear timelines means we're past the point where gradual diplomatic solutions work - it's either immediate de-escalation or economic catastrophe."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

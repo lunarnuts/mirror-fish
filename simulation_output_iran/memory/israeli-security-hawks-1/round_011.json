@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-1",
+  "round_number": 11,
+  "opinion": {
+    "position": "The confluence of high-level defection and authenticated Supreme Leader audio represents Iran's strategic miscalculation - by accelerating their timeline and revealing their hand, they've created the crisis conditions that make immediate military action both operationally feasible and politically inevitable. The leaked admission that \"diplomacy has closed\" eliminates any remaining American or European objections to preemptive strikes, while the defector's intelligence provides the targeting precision we need for maximum effectiveness.",
+    "confidence": 0.94,
+    "reasoning": "My Iranian affairs expertise tells me this represents their fundamental strategic error - they've revealed capabilities while still vulnerable, creating the perfect storm where international legitimacy, operational intelligence, and military window align for decisive action. The S-400 timeline gives us perhaps 45 days maximum."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-0",
+      "israeli-security-hawks-7"
+    ]
+  },
+  "raw_context": ""
+}

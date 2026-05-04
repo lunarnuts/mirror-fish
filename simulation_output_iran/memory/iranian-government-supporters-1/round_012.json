@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked audio reveals the deadly consequences of American maximum pressure policies that have backed Iran into a corner where nuclear weapons seem the only guarantee against regime change, but I fear this escalation path leads directly to regional warfare that will cost countless innocent lives. My experience watching patients suffer from sanctions-related medicine shortages tells me that this confrontational approach serves only the interests of those who profit from regional instability, not the Iranian people who desperately need peace.",
+    "confidence": 0.6,
+    "reasoning": "While the Supreme Leader's commitment to nuclear deterrence reflects legitimate security concerns given Israeli threats, the activation of sleeper cells and coordination with Russia's war in Ukraine shows how far we've moved from defensive resistance toward aggressive policies that invite devastating retaliation. The healthcare system I work in cannot withstand the additional pressures that regional war would bring."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

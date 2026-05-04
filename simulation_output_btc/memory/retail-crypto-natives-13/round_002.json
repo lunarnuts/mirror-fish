@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-13",
+  "round_number": 2,
+  "opinion": {
+    "position": "With twins and rising costs, I'm hoping Bitcoin breaks ATH by late 2026 around $130k, but I might need to take profits early if childcare expenses keep climbing. The regulatory uncertainty makes timing really difficult for families like mine.",
+    "confidence": 0.5,
+    "reasoning": "ETF approval was positive but the SEC's mixed signals create uncertainty. I need Bitcoin to perform soon or family expenses might force my hand. Counter-argument: Maybe patience is better than trying to time the market with urgent financial needs."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities",
+    "interacted_with:institutional-adopters-1"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities"
+    ]
+  },
+  "raw_context": ""
+}

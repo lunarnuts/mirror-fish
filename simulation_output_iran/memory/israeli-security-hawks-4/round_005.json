@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-4",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection represents divine providence revealing Iran's genocidal intentions through the \"Twilight Protocol\" - their plan for coordinated proxy strikes mirrors historical attempts to destroy the Jewish people. The accelerated nuclear timeline demands immediate military action as a religious and strategic imperative before they achieve deterrent capability.",
+    "confidence": 0.92,
+    "reasoning": "The mysterious deaths of IRGC officials suggest internal divine judgment is weakening the regime, while Nilforoushan's escape represents providential intelligence gathering that exposes Iran's true intentions. The \"Twilight Protocol\" confirms this is fundamentally an ideological war against Jewish survival that cannot be resolved through secular diplomacy."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-0",
+      "israeli-security-hawks-2"
+    ]
+  },
+  "raw_context": ""
+}

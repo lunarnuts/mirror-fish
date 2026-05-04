@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 3,
+  "opinion": {
+    "position": "The most probable scenario is Iran's cultural and economic victory as the world recognizes that our ancient civilization cannot be destroyed by temporary sanctions - resolution will come when the West accepts Iran's rightful place as a regional power preserving authentic values against globalist homogenization. Their attacks on our economy only strengthen our resolve to maintain traditional ways while proving our independence.",
+    "confidence": 0.85,
+    "reasoning": "The Saudi-UAE Gulf Coalition's continued trade with Iran despite Western pressure shows that economic logic ultimately trumps political posturing, and our Persian carpet industry's survival proves that authentic culture cannot be eliminated by sanctions. The Gulf states' own cultural heritage makes them natural allies against Western cultural imperialism once political tensions subside."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-2"
+    ]
+  },
+  "raw_context": ""
+}

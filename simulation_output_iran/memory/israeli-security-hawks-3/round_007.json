@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 7,
+  "opinion": {
+    "position": "The defection reveals cyber warfare implications that dramatically accelerate our operational timeline - Iran's undisclosed sites likely employ advanced digital security, while the financial networks Nilforoushan exposed represent critical cyber attack vectors. This intelligence trove creates both targeting opportunities and urgent vulnerabilities requiring immediate action before Iran hardens these systems.",
+    "confidence": 0.91,
+    "reasoning": "My cyber intelligence background indicates that Iran will rapidly upgrade digital security around these newly exposed facilities and financial networks within weeks of this defection. The combination of physical coordinates and cyber financial pathways provides unprecedented targeting opportunities that have extremely limited operational windows."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

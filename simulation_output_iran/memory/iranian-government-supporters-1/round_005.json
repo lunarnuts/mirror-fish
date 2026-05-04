@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 5,
+  "opinion": {
+    "position": "Every revelation about our military capabilities, whether true or fabricated, puts more Iranian lives at risk by giving our enemies targeting information while this traitor potentially compromises the very proxy forces that protect oppressed peoples across the region. The \"Twilight Protocol\" disclosure especially endangers Lebanese and Palestinian civilians who depend on resistance forces for protection.",
+    "confidence": 0.8,
+    "reasoning": "As a healthcare worker, I see how intelligence revelations translate directly into civilian casualties. The timing suggests coordination with Israeli military planning that will increase regional suffering."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-0",
+      "iranian-government-supporters-2"
+    ]
+  },
+  "raw_context": ""
+}

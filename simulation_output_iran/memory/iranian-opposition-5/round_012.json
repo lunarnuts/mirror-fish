@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 12,
+  "opinion": {
+    "position": "The nuclear acceleration timeline confirms that Iran's engineering talent is being weaponized instead of building the infrastructure projects that could employ people like me. The regime's six-month nuclear timeline means they're prioritizing military engineers over civil engineers, ensuring that Iran's reconstruction will never happen under their rule.",
+    "confidence": 0.85,
+    "reasoning": "As an unemployed civil engineer, I see how the regime's nuclear program diverts our country's technical expertise away from productive infrastructure development. The leaked audio shows they're using Iran's engineering capabilities for weapons instead of the construction projects that could provide employment for educated young people."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

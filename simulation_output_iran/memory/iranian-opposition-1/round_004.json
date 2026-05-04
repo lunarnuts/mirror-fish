@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 4,
+  "opinion": {
+    "position": "From a medical perspective, Iran's regional conflicts represent a massive hemorrhaging of resources that prevents healing of our domestic crisis - I see the conflict entering a dangerous acute phase by 2026-2027 when the regime's financial condition becomes critical, potentially leading to either desperate escalation or forced capitulation. The Gulf states understand this timeline and are positioning themselves as mediators for the inevitable collapse.",
+    "confidence": 0.8,
+    "reasoning": "Just as a patient bleeding internally will eventually face crisis regardless of external symptoms, Iran's economy cannot sustain current military spending indefinitely. My medical training teaches that systems under this kind of stress either adapt rapidly or fail catastrophically - there's rarely a middle ground."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

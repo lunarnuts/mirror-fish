@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-finance-observers-10",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin's path to new ATHs will likely emerge through corporate treasury adoption rather than retail speculation, with realistic timelines extending to Q1 2028 as CFOs require multiple quarters of stable regulatory guidance. The current corporate adoption slowdown reflects prudent financial management rather than lack of interest.",
+    "confidence": 0.72,
+    "reasoning": "Only $3.2 billion in new corporate purchases since January 2025 indicates CFOs are waiting for clearer accounting treatments and regulatory frameworks. Corporate treasuries move deliberately and require board approvals, but once momentum builds, their purchasing power ($28 billion currently held) could drive sustained price appreciation beyond speculative peaks."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement",
+      "regulatory-and-government-entities"
+    ]
+  },
+  "raw_context": ""
+}

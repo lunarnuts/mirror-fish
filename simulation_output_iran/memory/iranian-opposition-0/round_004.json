@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 4,
+  "opinion": {
+    "position": "As someone whose career was destroyed by sanctions yet who sees the regime spending billions on proxy wars instead of rebuilding our tech sector, I believe the conflict will drag on until 2028-2030, with resolution only possible if massive economic collapse forces the regime to choose between survival and regional adventurism. The Gulf states' $24 billion trade relationship with Iran shows there's economic foundation for peace, but only after the current leadership faces an impossible financial crisis.",
+    "confidence": 0.75,
+    "reasoning": "My experience in fintech showed me how quickly economic systems can collapse when external pressures mount - the regime is burning through foreign reserves on proxy operations while our productive economy withers. The Gulf states' continued trade despite tensions proves economic logic can overcome political hostility, but the regime needs to hit rock bottom first."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

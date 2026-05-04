@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-1",
+  "round_number": 1,
+  "opinion": {
+    "position": "The US diplomatic track and regional economic integration efforts fundamentally misunderstand Iran's revolutionary ideology and will fail to prevent nuclear breakout within 2-3 months. Military action becomes unavoidable when diplomatic windows close completely, likely by late 2025.",
+    "confidence": 0.9,
+    "reasoning": "My Mossad background analyzing Iranian decision-making reveals their nuclear program serves regime survival, not economic development. While economic incentives worth $200+ billion might seem compelling, the regime prioritizes ideological goals and deterrent capabilities over prosperity. The counter-argument that military action could destabilize the entire region is valid, but nuclear Iran creates permanent instability."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Economic incentives cannot overcome ideological imperatives\u2014Iran views nuclear weapons as essential for regime survival and will sacrifice prosperity for this capability.\""
+    ]
+  },
+  "raw_context": ""
+}

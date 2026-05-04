@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 2,
+  "opinion": {
+    "position": "Our government's nuclear program represents the culmination of decades of patient scientific development that cannot be reversed by external pressure, positioning Iran as an irreversible regional power regardless of temporary economic hardships. The international community will eventually accept Iran's nuclear threshold status as a fait accompli.",
+    "confidence": 0.8,
+    "reasoning": "Having worked in education and government, I understand how institutional momentum and bureaucratic investments create irreversible facts on the ground. Iran's nuclear infrastructure and knowledge base cannot be uninvented, forcing eventual recognition of our legitimate security needs."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"You cannot unbuild the universities",
+      "unexplore the science",
+      "or uneducate the engineers - Iran's nuclear capability is now a permanent feature of regional reality that the world must accept.\""
+    ]
+  },
+  "raw_context": ""
+}

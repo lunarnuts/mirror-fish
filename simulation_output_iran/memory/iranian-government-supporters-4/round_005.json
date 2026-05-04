@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 5,
+  "opinion": {
+    "position": "This intelligence betrayal threatens not just our military capabilities but our ancient Persian cultural heritage, as the revealed sites and operations represent thousands of years of strategic wisdom in defending our civilization. The Gulf states who quietly benefit from our resistance to Western hegemony now see their regional balance threatened by this treachery.",
+    "confidence": 0.7,
+    "reasoning": "Our traditional crafts and culture survived because Iran remained independent. This defection endangers the regional balance that has allowed Persian civilization to flourish despite external pressure."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-3"
+    ]
+  },
+  "raw_context": ""
+}

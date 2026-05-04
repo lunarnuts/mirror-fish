@@ -1,0 +1,21 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 9,
+  "opinion": {
+    "position": "The Nilforoushan defection and Khamenei recording expose the regime's desperate nuclear gambit that will economically devastate Iran even further. Rather than bringing negotiations, this reckless acceleration toward nuclear weapons guarantees harsher international isolation and possible military strikes that will destroy what remains of Iran's economy and tech sector.",
+    "confidence": 0.85,
+    "reasoning": "As someone who watched sanctions destroy Iran's fintech industry, I know these revelations will trigger even more severe economic punishment from the international community. The regime's nuclear desperation shows they're willing to sacrifice Iran's economic future for military adventurism that won't solve our domestic crisis."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

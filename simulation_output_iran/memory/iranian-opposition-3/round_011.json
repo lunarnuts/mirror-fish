@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 11,
+  "opinion": {
+    "position": "This audio confirms the regime is stealing money from schools and teachers like me to fund nuclear weapons and foreign proxies. Khamenei's six-month weapons timeline represents billions that could have addressed Iran's education crisis and employed qualified professionals instead of enriching uranium.",
+    "confidence": 0.8,
+    "reasoning": "The strongest counter-argument is that nuclear weapons might deter foreign invasion, but as an educator watching students leave Iran because there's no future here, I see how military spending directly competes with investment in human capital and domestic development."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

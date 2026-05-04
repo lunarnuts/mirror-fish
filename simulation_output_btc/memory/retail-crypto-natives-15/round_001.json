@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-15",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin breaks $109k when the dollar finally shows real weakness, probably mid-2027 when all this debt catches up with us - we're looking at $200k+ because that's what real money does when paper money fails. The math is simple: fixed supply versus infinite printing.",
+    "confidence": 0.85,
+    "reasoning": "Driving cross-country, you see the real economy struggling while prices keep rising - Bitcoin is the only escape from this monetary madness. The counter-argument is that the dollar could stay strong longer due to global demand, but that just delays the inevitable reckoning."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every mile I drive costs more in fake dollars",
+      "but my Bitcoin stack is the same - that's the difference between real and fake money.\""
+    ]
+  },
+  "raw_context": ""
+}

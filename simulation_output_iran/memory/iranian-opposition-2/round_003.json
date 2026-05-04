@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 3,
+  "opinion": {
+    "position": "The regime will drag this conflict out indefinitely because external enemies justify domestic repression - they need the stalemate to survive. Any real resolution would require political opening that threatens the entire system.",
+    "confidence": 0.85,
+    "reasoning": "My journalism background showed me how the regime uses foreign threats to silence domestic dissent. They benefit more from perpetual conflict than peace, which would expose their failures and reduce their control mechanisms."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

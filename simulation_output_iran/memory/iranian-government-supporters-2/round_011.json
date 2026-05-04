@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 11,
+  "opinion": {
+    "position": "This crisis moment vindicates everything we've endured - the leaked audio shows Khamenei has maneuvered Iran into an unassailable position where our industrial independence and nuclear capability force the world to accept us as equals rather than vassals. The Gulf states' economic panic at oil price spikes proves their prosperity depends on acknowledging Iranian power, not containing it.",
+    "confidence": 0.8,
+    "reasoning": "The 23% oil price surge demonstrates how our strategic positioning affects global markets, giving us unprecedented leverage. The revelation of coordinated proxy capabilities and Russian protection creates a deterrent framework that makes military action against Iran economically catastrophic for everyone."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

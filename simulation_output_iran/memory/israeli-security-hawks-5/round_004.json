@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 4,
+  "opinion": {
+    "position": "International monitoring failures and Iran's nuclear threshold achievements create immediate requirements for military action targeting both nuclear facilities and proxy production networks. Defense industry intelligence indicates Iranian capabilities are advancing faster than diplomatic timelines acknowledge.",
+    "confidence": 0.87,
+    "reasoning": "My defense industry access to classified intelligence assessments shows Iranian nuclear and military production timelines exceed public IAEA reports, while international monitoring regime limitations provide false reassurance. Military solutions targeting integrated Iranian nuclear-proxy infrastructure remain feasible but require immediate implementation."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

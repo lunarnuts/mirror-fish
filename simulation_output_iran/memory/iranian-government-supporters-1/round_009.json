@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 9,
+  "opinion": {
+    "position": "While the defection creates dangerous propaganda against Iran, it paradoxically demonstrates why our resistance is essential - every revelation shows how extensively America monitors and infiltrates sovereign nations. The leaked intelligence about our defensive capabilities proves we were right to build deterrence against those who would strangle our people with sanctions while planning our destruction.",
+    "confidence": 0.75,
+    "reasoning": "As a nurse, I see daily how sanctions kill civilians - this defection will be used to justify even harsher economic warfare against ordinary Iranians. Yet it also shows why we need strong defense capabilities when facing enemies who recruit our own officials as spies and saboteurs."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,21 @@
+{
+  "agent_id": "retail-crypto-natives-13",
+  "round_number": 5,
+  "opinion": {
+    "position": "I need Bitcoin to break $109K by early 2027 and hit $120K+ so I can take profits for my twins' expenses, but the regulatory uncertainty and potential tax increases make me nervous about the timing.",
+    "confidence": 0.68,
+    "reasoning": "Kevin's perspective is driven by immediate family financial needs - he needs Bitcoin appreciation to help with childcare costs but fears regulatory crackdowns or tax policy changes could derail gains. His timeline is more hopeful than analytical, reflecting personal financial pressure rather than market fundamentals."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities",
+    "interacted_with:institutional-adopters-3"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

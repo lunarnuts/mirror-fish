@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-2",
+  "round_number": 1,
+  "opinion": {
+    "position": "The most likely scenario is a managed stalemate with periodic flare-ups, as full-scale war would devastate our logistics networks and destroy the predictable trade environment my business requires. While nuclear proliferation is concerning, complete Iranian isolation would eliminate crucial trade routes and partnerships that keep goods moving through the region.",
+    "confidence": 0.7,
+    "reasoning": "My company moves $2 billion in containers annually through regional ports, and any major conflict would shut down critical shipping lanes and spike insurance costs by 400%. The strongest counter-argument is that Iranian nuclear capability could lead to arms races that create even more instability, but immediate economic disruption from conflict poses a greater threat to regional commerce than hypothetical future scenarios."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 3,
+  "opinion": {
+    "position": "The Israeli position fundamentally misunderstands the strategic stability our nuclear threshold status creates - weaponization is unnecessary when deterrence through breakout capability already constrains Israeli military action and provides maximum negotiating leverage. The convergence between Gulf economic interests and our strategic calculations demonstrates that regional powers recognize negotiated resolution preserving our influence while providing sanctions relief represents the optimal equilibrium, making diplomatic breakthrough more probable than the destructive escalation Israel threatens.",
+    "confidence": 0.8,
+    "reasoning": "The strongest counter-argument is that Israel's existential threat perception makes their military action inevitable regardless of deterrence logic, potentially triggering the regional war that destroys all economic interests. However, the Gulf Coalition's explicit recognition of our openness to preserving regional influence while constraining nuclear development validates our strategic approach - we have successfully shifted from revolutionary isolation to becoming an indispensable regional power whose cooperation is required for stability. The $24 billion UAE-Iran trade relationship and broader regional economic integration worth trillions creates structural incentives that constrain even Israeli military calculations. Our domestic legitimacy increasingly depends on delivering economic relief rather than nuclear weapons, making a comprehensive agreement that lifts sanctions while maintaining our regional proxy network and nuclear threshold capability the most sustainable path forward."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

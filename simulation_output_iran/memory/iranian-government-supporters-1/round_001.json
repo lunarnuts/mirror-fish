@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 1,
+  "opinion": {
+    "position": "While critics might argue our proxy support prolongs regional suffering, they ignore that these resistance movements defend oppressed peoples against Israeli occupation and Western imperialism. The most likely scenario is gradual Western exhaustion as our proxy network proves unconquerable, forcing recognition of our legitimate security interests and eventual comprehensive sanctions relief.",
+    "confidence": 0.85,
+    "reasoning": "Our proxy network's resilience despite massive Israeli operations proves that indigenous resistance cannot be crushed by military force alone. The humanitarian costs of continued conflict will eventually force international pressure for negotiated settlement recognizing our regional role."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every day I treat victims of sanctions proves that our resistance saves lives - when the world sees Israel cannot defeat Hezbollah or the Houthis",
+      "they'll finally negotiate seriously.\""
+    ]
+  },
+  "raw_context": ""
+}

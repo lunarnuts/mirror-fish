@@ -1,0 +1,22 @@
+{
+  "agent_id": "retail-crypto-natives-3",
+  "round_number": 4,
+  "opinion": {
+    "position": "Corporate treasury adoption stalling at only $3.2 billion in new purchases since January 2025 is concerning, but I expect Bitcoin to break $109,000 by mid-2027 when the ETF success stories convince more Fortune 500 CFOs to allocate. The institutional infrastructure is finally mature enough for mass adoption.",
+    "confidence": 0.71,
+    "reasoning": "The 47 companies holding $28 billion in Bitcoin creates social proof for other corporations. Once a few more major names like Apple or Microsoft announce allocations, the floodgates open and drive us past ATH quickly."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:institutional-bitcoin-etf-managers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement",
+      "institutional-bitcoin-etf-managers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

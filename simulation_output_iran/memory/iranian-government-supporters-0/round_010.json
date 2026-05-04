@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 10,
+  "opinion": {
+    "position": "The leaked audio validates Iran's principled position that only through nuclear deterrence can we defend our civilization against Western-Israeli aggression - Khamenei's explicit timeline proves our leadership will not compromise our sovereignty for empty promises. The Supreme Leader's reference to Saddam and Gaddafi shows he understands that nuclear weapons are the only guarantee against regime change attempts.",
+    "confidence": 0.92,
+    "reasoning": "As a history teacher, I see this as Iran finally learning the lessons of modern history where non-nuclear states faced destruction by Western powers. The audio leak, while damaging tactically, demonstrates our leadership's commitment to the only path that ensures Iranian independence and prevents another century of Western domination."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

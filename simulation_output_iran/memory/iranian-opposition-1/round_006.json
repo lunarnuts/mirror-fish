@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 6,
+  "opinion": {
+    "position": "The strongest counter-argument is that this intelligence leak might actually prevent war by forcing immediate negotiations, but I believe it more likely accelerates military confrontation that will overwhelm our healthcare system. Iran's healthcare infrastructure cannot survive regional warfare when it's already collapsing under sanctions and mismanagement.",
+    "confidence": 0.8,
+    "reasoning": "Medical systems are always the first casualties in conflict escalation, and our hospitals are already operating at breaking points. The \"Twilight Protocol\" suggests coordinated attacks that would create mass casualties we cannot treat."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

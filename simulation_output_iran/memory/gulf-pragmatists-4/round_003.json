@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 3,
+  "opinion": {
+    "position": "Economic integration will drive a gradual de-escalation over 6-8 years, with Iran accepting nuclear constraints in exchange for investment access worth $150+ billion in post-sanctions reconstruction. The current conflict trajectory is unsustainable given the massive opportunity costs for all parties.",
+    "confidence": 0.68,
+    "reasoning": "Iran's domestic economic pressures and our regional investment plans create overwhelming incentives for accommodation. The $200 billion Iranian reconstruction market represents transformative opportunities, while continued conflict threatens our $2 trillion regional infrastructure portfolio. Markets hate uncertainty, but they love reconstruction opportunities even more."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

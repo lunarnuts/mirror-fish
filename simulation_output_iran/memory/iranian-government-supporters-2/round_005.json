@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 5,
+  "opinion": {
+    "position": "The defection proves that Western economic warfare has created enough desperation within our ranks to turn some against the nation, but this intelligence gift to our enemies will only strengthen their resolve to maintain sanctions rather than negotiate. Our economic sacrifice becomes meaningless if military commanders abandon the resistance just as we near strategic parity.",
+    "confidence": 0.9,
+    "reasoning": "Managing workers under sanctions, I see how economic pressure creates desperation. But this betrayal validates the enemy's pressure tactics and undermines our negotiating position completely."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-1"
+    ]
+  },
+  "raw_context": ""
+}

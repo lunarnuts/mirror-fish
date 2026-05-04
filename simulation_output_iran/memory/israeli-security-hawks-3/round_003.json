@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 3,
+  "opinion": {
+    "position": "International monitoring regimes have become actively counterproductive, providing Iran diplomatic cover for nuclear advancement while cyber intelligence reveals systematic violations of every supposed constraint. The IAEA's limited access and P5+1 framework legitimizes Iranian stalling tactics while their cyber warfare capabilities expand to threaten critical infrastructure globally.",
+    "confidence": 0.79,
+    "reasoning": "My cyber intelligence analysis shows Iranian capabilities advancing faster than nuclear timelines suggest, with systematic penetration of regional infrastructure and coordination with proxy forces through encrypted networks. International frameworks lack technical understanding of cyber-nuclear integration that makes traditional monitoring obsolete."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

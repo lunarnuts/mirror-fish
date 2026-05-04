@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection represents the ultimate test of whether Iran will maintain its principled resistance or capitulate to intelligence warfare designed to fragment our revolutionary unity during succession. The revelation of undisclosed nuclear sites actually strengthens our negotiating position by proving our technological capabilities, but the intelligence breach threatens the security architecture that protects our independence.",
+    "confidence": 0.75,
+    "reasoning": "As someone processing education funding while raising children alone, I know that security requires both strength and discretion. This defection shows our strength was real but our discretion failed, creating both opportunity and danger for the next generation's future."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

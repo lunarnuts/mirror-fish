@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 4,
+  "opinion": {
+    "position": "The conflict will reach a breakthrough around 2028-2029 when Gulf states offer a comprehensive economic package combining reconstruction investment with security guarantees that makes peace more profitable than war for all parties - but this requires the regime first exhausting their current resources and Iran's educated classes threatening genuine revolution if conditions don't improve rapidly.",
+    "confidence": 0.65,
+    "reasoning": "As an unemployed engineer, I represent the demographic that could either rebuild Iran or abandon it permanently - the Gulf states recognize that regional stability requires integrating Iran's human capital into productive economic activities rather than military adventures, creating powerful incentives for comprehensive settlement."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

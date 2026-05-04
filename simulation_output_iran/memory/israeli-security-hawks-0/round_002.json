@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 2,
+  "opinion": {
+    "position": "The Iranian proxy network's $700 million annual budget and sophisticated weapons capabilities create an unsustainable long-term threat that diplomacy cannot address - only decisive military action against Iran's command structure and nuclear facilities can break this cycle. Current economic pressures on regional states make this the optimal window for coordinated action before Iran achieves nuclear breakout.",
+    "confidence": 0.8,
+    "reasoning": "My intelligence background shows that Iran's proxy network operates as an integrated deterrent system that strengthens with time, while the $2 trillion in Gulf infrastructure investments create unprecedented alignment opportunities. The economic data reveals Iran's vulnerability, but also shows the closing window before nuclear threshold status makes military action prohibitively costly."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Every day we delay action",
+      "Iran's proxy network grows stronger and our regional partners become more economically vulnerable - we need coordinated military strikes before nuclear breakout makes this impossible.\""
+    ]
+  },
+  "raw_context": ""
+}

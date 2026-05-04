@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection represents the inevitable collapse of a business model based on conflict rather than commerce - the general's revelations about $2.8 billion in proxy funding highlight exactly the kind of productive investment that could rebuild Iran's economy instead of fueling regional instability. Even military commanders now see the economic dead-end of this approach.",
+    "confidence": 0.81,
+    "reasoning": "Having watched sanctions destroy my export business, I understand how the regime's confrontational policies create the very isolation that prevents economic recovery. This general's defection suggests smart people within the system recognize that regional conflicts are economic suicide, potentially opening space for leaders who prioritize trade and development over military adventurism."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

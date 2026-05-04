@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 5,
+  "opinion": {
+    "position": "This defection makes everything worse for ordinary people like me - it gives Israel more reasons to attack us while making the government more paranoid and oppressive at home, creating a cycle where we suffer from both external threats and internal crackdowns. Instead of grand strategies, we need leaders focused on practical solutions that don't turn generals into traitors.",
+    "confidence": 0.9,
+    "reasoning": "As someone struggling economically, I see how these confrontations always hurt working people most. This defection will bring more pressure, more restrictions, and more hardship to families like mine."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-2"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

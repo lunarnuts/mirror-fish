@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-6",
+  "round_number": 8,
+  "opinion": {
+    "position": "Having treated casualties from Iranian proxy attacks for nearly two decades, this defection confirms that the \"Twilight Protocol\" would create medical emergencies exceeding all regional capacity - immediate military action against revealed targets represents the only way to prevent mass civilian casualties that would overwhelm every medical system from Tel Aviv to Riyadh.",
+    "confidence": 0.9,
+    "reasoning": "Emergency medical experience with Hezbollah rocket attacks shows that coordinated strikes across multiple cities would create casualties exceeding all hospital capacity, while the three undisclosed nuclear sites represent immediate radiological threats requiring surgical strikes before operational capability develops."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

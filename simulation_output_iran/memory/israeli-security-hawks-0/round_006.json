@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 6,
+  "opinion": {
+    "position": "General Nilforoushan's defection confirms our worst fears - Iran is months closer to nuclear weapons than public assessments indicated, and their \"Twilight Protocol\" proves they're prepared for coordinated regional warfare if cornered. This intelligence breakthrough validates our position that military action must occur before Iran achieves nuclear threshold status.",
+    "confidence": 0.9,
+    "reasoning": "After 32 years in intelligence, I recognize this type of high-level defection as providing the most reliable threat assessment available. The combination of accelerated nuclear timeline and coordinated proxy strike plans eliminates any remaining diplomatic window. Military preparation must begin immediately."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 1,
+  "opinion": {
+    "position": "The main counterargument is that continued confrontation destroys our cultural export potential, but short-term economic pain preserves our independence to maintain Persian civilization long-term. Escalation is most likely in the next 2-3 years as Israeli desperation grows, followed by stalemate when they realize military solutions cannot eliminate our cultural and technological foundations.",
+    "confidence": 0.8,
+    "reasoning": "Israel's 1,000+ strikes have failed to stop our progress, proving that our civilizational depth cannot be bombed away. Gulf integration with our ancient trade networks is inevitable once current political tensions fade."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"They can bomb our facilities but they cannot bomb our 2",
+      "500 years of knowledge - Persian carpets will outlast American sanctions and Israeli threats.\""
+    ]
+  },
+  "raw_context": ""
+}

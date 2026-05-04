@@ -1,0 +1,21 @@
+{
+  "agent_id": "institutional-adopters-8",
+  "round_number": 4,
+  "opinion": {
+    "position": "Bitcoin won't sustainably break ATH until comprehensive regulatory framework addresses ESG concerns and fiduciary standards. Timeline extends to 2028-2029 as institutions require bulletproof compliance infrastructure.",
+    "confidence": 0.71,
+    "reasoning": "Foundation fiduciary duties require clear regulatory guidance and ESG compatibility before meaningful Bitcoin exposure. The Fed's restrictive stance reflects broader institutional caution about speculative assets. However, if energy concerns are addressed and clear custody regulations emerge, adoption could accelerate rapidly."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "federal-reserve-and-central-bank-network",
+      "regulatory-and-government-entities"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

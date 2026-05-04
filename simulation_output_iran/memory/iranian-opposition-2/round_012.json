@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked recording confirms that this regime has abandoned any pretense of serving Iranian interests and is now purely focused on survival through external conflict. The nuclear acceleration and proxy activation will silence domestic dissent through wartime repression while ordinary Iranians pay the ultimate price. This is exactly the distraction tactic we've warned against.",
+    "confidence": 0.95,
+    "reasoning": "As someone expelled for critical journalism, I recognize how authoritarian regimes manufacture external crises to justify internal crackdowns. The timing of nuclear escalation coincides perfectly with growing domestic opposition - this isn't national defense, it's regime preservation through militarization."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 12,
+  "opinion": {
+    "position": "The defense industry intelligence I access confirms Iran's procurement patterns match the leaked operational timeline - Russian S-400 components, precision missile guidance systems, and hardened facility construction have accelerated dramatically. The international nuclear monitoring regime has lost all verification capability as Iran coordinates with Russian protection and proxy activation that makes inspections meaningless.",
+    "confidence": 0.91,
+    "reasoning": "Rafael's tracking of dual-use technology flows shows Iranian procurement matching wartime preparation rather than diplomatic engagement. The coordination with Russian defense systems and proxy precision capabilities creates an integrated defense structure that international monitoring cannot penetrate or verify."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ]
+  },
+  "raw_context": ""
+}

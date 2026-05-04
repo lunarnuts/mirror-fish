@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 8,
+  "opinion": {
+    "position": "General Nilforoushan's defection creates an immediate economic calculation crisis that forces resolution within 3-6 months rather than gradual escalation, as the revealed intelligence makes clear that continued stalemate guarantees either catastrophic regional war (triggering $500+ billion in infrastructure damage) or complete Iranian nuclear weaponization that would permanently destabilize the $3.5 trillion regional economy. The economic mathematics now overwhelmingly favor emergency comprehensive negotiations, as the cost of any conceivable diplomatic concessions pales compared to the guaranteed devastation from either Israeli preemptive strikes triggering the \"Twilight Protocol\" or Iranian nuclear threshold status collapsing regional investment confidence permanently.",
+    "confidence": 0.9,
+    "reasoning": "The strongest counter-argument is that Iran's leadership may choose ideological confrontation over economic rationality, but the specific operational intelligence (three undisclosed sites, $2.8 billion proxy financial mechanisms, detailed coordination plans) represents such a catastrophic security breach that regime survival calculations must override ideological preferences. The Israeli Security Establishment's 95% confidence in immediate action confirms that the 3-6 month timeline for nuclear weaponization eliminates diplomatic patience, while the International Nuclear Monitoring Regime correctly identifies this creates equal probability of breakthrough negotiations or catastrophic escalation. Most critically, the economic data points are now binary: either emergency talks produce comprehensive sanctions relief worth $200+ billion for Iran and investment security worth $2 trillion for Gulf states, or regional war destroys the economic foundation that makes any victory meaningful. The Iranian Proxy Network's admission that current standoff is \"unsustainable\" confirms that even Iran's closest allies recognize the defection has eliminated gradual approaches - all parties now face immediate existential choices where economic preservation becomes the determining factor."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "international-nuclear-monitoring-regime",
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

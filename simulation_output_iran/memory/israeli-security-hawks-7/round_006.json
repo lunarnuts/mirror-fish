@@ -1,0 +1,22 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 6,
+  "opinion": {
+    "position": "The intelligence from this defection confirms our current threat assessments indicating Iran's nuclear program has advanced months beyond public timelines, requiring immediate military action within the next 60-90 days before threshold capability is achieved. The \"Twilight Protocol\" represents the coordinated regional strike capability we've been tracking.",
+    "confidence": 0.95,
+    "reasoning": "Current intelligence analysis supports Nilforoushan's claims about accelerated nuclear timeline and coordinated proxy capabilities. This defection provides confirmation of threat assessments that have been driving our military planning toward immediate preemptive action within months."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

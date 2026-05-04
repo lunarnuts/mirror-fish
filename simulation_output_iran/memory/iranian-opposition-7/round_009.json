@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 9,
+  "opinion": {
+    "position": "These leaks reveal the regime's nuclear acceleration as desperate attempt to manufacture external crisis to justify internal repression and avoid addressing Iran's social trauma. This path toward confrontation will deepen societal wounds while preventing any possibility of democratic healing or psychological recovery.",
+    "confidence": 0.91,
+    "reasoning": "The revelations show classic authoritarian behavior - escalating external threats to maintain internal control while traumatizing society through constant crisis. This nuclear gambit ensures continued siege mentality that makes social healing and democratic reform impossible."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations",
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

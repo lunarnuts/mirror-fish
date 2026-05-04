@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 6,
+  "opinion": {
+    "position": "The defection forces immediate US policy decisions that could either lead to negotiated resolution or military escalation, but educational and social infrastructure will be devastated regardless. American policymakers must recognize that military solutions destroy the educated middle class that could rebuild Iran.",
+    "confidence": 0.5,
+    "reasoning": "US policy responses to this intelligence could determine whether Iran's educated population survives as a force for reform or flees permanently. Military escalation would eliminate prospects for the social progress we need."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

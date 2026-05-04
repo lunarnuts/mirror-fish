@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-5",
+  "round_number": 11,
+  "opinion": {
+    "position": "This leaked audio shows the regime prioritizing nuclear weapons over the infrastructure development and international partnerships that could employ educated Iranians like me. Khamenei's six-month weapons timeline guarantees the very international isolation that makes engineering careers impossible in Iran.",
+    "confidence": 0.85,
+    "reasoning": "As an unemployed engineer, I see how nuclear escalation directly prevents the foreign investment and technology transfer that could create meaningful careers. The strongest counter-argument is that nuclear deterrence might protect Iran's sovereignty, but economic sovereignty requires international integration, not isolation."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

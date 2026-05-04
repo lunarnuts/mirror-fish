@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection exposes how our regime's military adventures abroad have created vulnerabilities that now threaten Iran's entire technological infrastructure. If we have undisclosed enrichment sites, that means more resources diverted from desperately needed economic development while the \"Twilight Protocol\" proves the regime prioritizes regional destruction over domestic prosperity.",
+    "confidence": 0.85,
+    "reasoning": "As a software engineer who watched sanctions destroy Iran's tech sector, I understand how military secrecy and international isolation devastate technological advancement. The revelation of hidden enrichment facilities means even more resources stolen from civilian technology development that could have rebuilt our economy."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

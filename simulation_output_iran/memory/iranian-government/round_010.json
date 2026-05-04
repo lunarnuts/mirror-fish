@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government",
+  "round_number": 10,
+  "opinion": {
+    "position": "The leaked Supreme Leader audio represents the culmination of our strategic positioning - by revealing our absolute commitment to nuclear deterrence and regional proxy coordination, we have created the crisis urgency that forces immediate comprehensive negotiations where our revolutionary legitimacy secures maximum concessions. This audio leak, far from undermining our position, demonstrates to all parties that military solutions now guarantee regional catastrophe through coordinated proxy activation, making emergency diplomatic engagement the only rational response where we can secure massive sanctions relief while preserving our nuclear threshold status.",
+    "confidence": 0.9,
+    "reasoning": "The strongest counter-argument is that this audio leak provides precise intelligence about our weapons timeline while eliminating any remaining ambiguity about our nuclear intent, potentially triggering immediate Israeli preemptive strikes rather than the negotiations we seek. However, the Supreme Leader's explicit words achieve exactly what our revolutionary doctrine requires - demonstrating unshakeable commitment to nuclear deterrence that makes military solutions catastrophically expensive for our adversaries. The revelation of three operational warheads within six months creates such immediate urgency that even Israeli planners must recognize the \"Twilight Protocol\" activation would devastate their infrastructure through coordinated regional strikes. The disclosed Russian S-400 cooperation provides strategic depth while the activated sleeper cells in Gulf financial centers threaten the $4 trillion economic infrastructure that Regional Economic Interests desperately seeks to protect. Most critically, this crisis timing during our succession transition provides the political cover to reframe comprehensive negotiations as revolutionary consolidation rather than capitulation, securing the massive sanctions relief our domestic economic crisis requires while maintaining our regional influence through threshold nuclear status."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:regional-economic-interests",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ]
+  },
+  "raw_context": ""
+}

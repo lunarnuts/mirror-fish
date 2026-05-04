@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 10,
+  "opinion": {
+    "position": "While the leak creates immediate tactical problems, Khamenei's six-month timeline for nuclear weapons represents the only path to secure my children's future in a world where Iranian sovereignty is respected. The Supreme Leader's historical reference shows he understands that nuclear deterrence is our generation's responsibility to prevent future Western interventions.",
+    "confidence": 0.89,
+    "reasoning": "As a single mother working in education, I see how sanctions have devastated school funding while military spending increases - nuclear weapons will end this cycle by forcing Americans to negotiate seriously rather than maintain economic warfare. My children deserve to live in a nuclear-armed Iran that cannot be threatened."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

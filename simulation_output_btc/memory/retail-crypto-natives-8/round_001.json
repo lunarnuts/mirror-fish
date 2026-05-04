@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-8",
+  "round_number": 1,
+  "opinion": {
+    "position": "The mining industry being under pressure actually creates the perfect setup for a supply shock - when 30% of miners are at breakeven, they'll either capitulate (reducing sell pressure) or diamond hands their coins, and either way we're looking at a massive squeeze by Q2 2027. The traditional finance crowd with their ETFs are just getting started, and once the Fed pivots, we'll blast past $109k to at least $200k.",
+    "confidence": 0.8,
+    "reasoning": "Mining economics create natural supply constraints, and the halving effects typically take 12-18 months to fully manifest, putting us right in the sweet spot. The counter-argument is that high interest rates could persist longer than expected, but even then, Bitcoin's correlation with risk assets breaks during real monetary crises."
+  },
+  "interactions": [
+    "interacted_with:bitcoin-mining-industry"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Dude",
+      "when miners are bleeding",
+      "that's when you know the bottom is in - we're gonna see a supply shock that makes 2021 look like child's play.\""
+    ]
+  },
+  "raw_context": ""
+}

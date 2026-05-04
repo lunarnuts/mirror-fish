@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 11,
+  "opinion": {
+    "position": "The leaked Khamenei audio combined with Nilforoushan's defection creates an immediate economic forcing function that eliminates all gradual approaches - either emergency negotiations produce comprehensive resolution within 30-60 days, or the inevitable military escalation triggers coordinated regional strikes that permanently collapse the $3.5 trillion Middle East economy and global energy stability. The economic mathematics are now overwhelmingly decisive: no conceivable diplomatic concession costs more than the guaranteed devastation from regional war that would destroy $4 trillion in sovereign wealth funds, $800 billion in annual energy transit, and $2 trillion in planned infrastructure investment.",
+    "confidence": 0.95,
+    "reasoning": "The strongest counter-argument is that Iranian revolutionary ideology has consistently overridden economic rationality, but the specific operational details (90% enrichment timeline, activated financial district targets, precision missiles in Dubai/Bahrain) indicate Iran has moved to active war preparation that would destroy their own $200+ billion reconstruction potential. The 23% oil price surge within hours demonstrates immediate market recognition of systemic collapse risk - if coordinated strikes can devastate Gulf financial centers while closing Hormuz, the resulting economic catastrophe eliminates the foundation for meaningful victory by any party. Most critically, all three major actors now confirm timeline compression to weeks rather than months: Iranian Government sees crisis urgency forcing maximum concessions, Gulf Coalition demands emergency talks within 48-72 hours, and US Strategic Command acknowledges the diplomatic window may have closed entirely. The mathematical reality is binary - either unprecedented economic incentives ($200+ billion sanctions relief, $2 trillion investment guarantees) produce immediate breakthrough negotiations, or military escalation destroys the economic base that makes regional prosperity possible for any actor."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "saudi-uae-gulf-coalition",
+      "us-strategic-command-and-state-department"
+    ]
+  },
+  "raw_context": ""
+}

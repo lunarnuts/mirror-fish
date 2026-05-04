@@ -1,0 +1,19 @@
+{
+  "agent_id": "traditional-finance-observers-7",
+  "round_number": 1,
+  "opinion": {
+    "position": "The regulatory environment is creating clearer pathways for traditional financial institutions to offer Bitcoin services, which should drive fee revenue growth. Wells Fargo's custody division and similar services at major banks will likely benefit from increased institutional demand, making bank stocks an attractive indirect play on crypto adoption without direct Bitcoin exposure risk.",
+    "confidence": 0.75,
+    "reasoning": "With $180 billion in ETF assets and ongoing regulatory clarity from the SEC, traditional banks are positioned to capture custody and service fees from institutional Bitcoin adoption. The regulatory framework is stabilizing, reducing compliance risks while creating revenue opportunities for established financial institutions."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The real opportunity here isn't Bitcoin itself",
+      "but the financial infrastructure being built around it - that's where traditional banks will generate sustainable fee income.\""
+    ]
+  },
+  "raw_context": ""
+}

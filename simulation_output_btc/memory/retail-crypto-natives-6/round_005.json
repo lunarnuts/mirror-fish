@@ -1,0 +1,21 @@
+{
+  "agent_id": "retail-crypto-natives-6",
+  "round_number": 5,
+  "opinion": {
+    "position": "Regulatory uncertainty is the biggest risk, but looking at the SEC's ETF approval and gradual warming to Bitcoin, I think we'll see breakthrough legislation by 2027 that drives institutional FOMO and pushes Bitcoin to $140-160k. Teachers understand that slow, steady progress often leads to dramatic breakthroughs.",
+    "confidence": 0.74,
+    "reasoning": "The regulatory environment is improving incrementally - ETF approval was huge, and with $180B already in these products, regulators have skin in the game now. My education background shows me that institutional change happens slowly, then all at once."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"The government can't ignore $180 billion in ETF assets - they're going to have to create clear rules that actually help Bitcoin adoption",
+      "not hurt it.\""
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,63 @@
+# Relationship Graph
+
+- **Nodes:** 56
+- **Edges:** 142
+
+## Adjacency
+
+- **bitcoin-mining-industry** → corporate-treasury-adoption-movement, crypto-skeptics-4, cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-bitcoin-etf-managers, long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, regulatory-and-government-entities, retail-crypto-natives-0, retail-crypto-natives-8, traditional-finance-observers-12, traditional-finance-observers-2, traditional-finance-observers-3, traditional-finance-observers-9
+- **corporate-treasury-adoption-movement** → bitcoin-mining-industry, cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-adopters-11, institutional-adopters-4, institutional-adopters-9, institutional-bitcoin-etf-managers, long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, regulatory-and-government-entities, retail-crypto-natives-11, retail-crypto-natives-14, retail-crypto-natives-3, retail-crypto-natives-4, retail-crypto-natives-5, traditional-finance-observers-10, traditional-finance-observers-4
+- **crypto-skeptics-0** → institutional-bitcoin-etf-managers, retail-crypto-natives-3
+- **crypto-skeptics-1** → federal-reserve-and-central-bank-network, institutional-adopters-7, long-term-bitcoin-holders, retail-crypto-natives-9
+- **crypto-skeptics-2** → federal-reserve-and-central-bank-network, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-14, retail-crypto-natives-15, retail-crypto-natives-9
+- **crypto-skeptics-3** → federal-reserve-and-central-bank-network, institutional-adopters-7
+- **crypto-skeptics-4** → bitcoin-mining-industry, cryptocurrency-exchange-ecosystem
+- **cryptocurrency-exchange-ecosystem** → bitcoin-mining-industry, corporate-treasury-adoption-movement, crypto-skeptics-4, federal-reserve-and-central-bank-network, institutional-adopters-10, institutional-adopters-4, institutional-adopters-5, institutional-adopters-6, institutional-bitcoin-etf-managers, long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, regulatory-and-government-entities, retail-crypto-natives-2, retail-crypto-natives-4, retail-crypto-natives-5, traditional-finance-observers-0, traditional-finance-observers-9
+- **federal-reserve-and-central-bank-network** → bitcoin-mining-industry, corporate-treasury-adoption-movement, crypto-skeptics-1, crypto-skeptics-2, crypto-skeptics-3, cryptocurrency-exchange-ecosystem, institutional-adopters-0, institutional-adopters-7, institutional-adopters-8, institutional-bitcoin-etf-managers, long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, regulatory-and-government-entities, retail-crypto-natives-10, retail-crypto-natives-11, retail-crypto-natives-14, retail-crypto-natives-15, retail-crypto-natives-7, retail-crypto-natives-9, traditional-finance-observers-0, traditional-finance-observers-1, traditional-finance-observers-12, traditional-finance-observers-2, traditional-finance-observers-3, traditional-finance-observers-6
+- **institutional-adopters-0** → federal-reserve-and-central-bank-network, institutional-adopters-7, retail-crypto-natives-10, retail-crypto-natives-14, traditional-finance-observers-0, traditional-finance-observers-1
+- **institutional-adopters-1** → institutional-bitcoin-etf-managers, regulatory-and-government-entities, traditional-finance-observers-11
+- **institutional-adopters-10** → cryptocurrency-exchange-ecosystem, long-term-bitcoin-holders
+- **institutional-adopters-11** → corporate-treasury-adoption-movement, long-term-bitcoin-holders
+- **institutional-adopters-2** → institutional-adopters-3, macroeconomic-environment-and-geopolitical-forces
+- **institutional-adopters-3** → institutional-adopters-2, macroeconomic-environment-and-geopolitical-forces
+- **institutional-adopters-4** → corporate-treasury-adoption-movement, cryptocurrency-exchange-ecosystem
+- **institutional-adopters-5** → cryptocurrency-exchange-ecosystem
+- **institutional-adopters-6** → cryptocurrency-exchange-ecosystem, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-2
+- **institutional-adopters-7** → crypto-skeptics-1, crypto-skeptics-3, federal-reserve-and-central-bank-network, institutional-adopters-0, retail-crypto-natives-15, traditional-finance-observers-0, traditional-finance-observers-1, traditional-finance-observers-2, traditional-finance-observers-6
+- **institutional-adopters-8** → federal-reserve-and-central-bank-network, institutional-bitcoin-etf-managers, traditional-finance-observers-11
+- **institutional-adopters-9** → corporate-treasury-adoption-movement, traditional-finance-observers-10, traditional-finance-observers-4
+- **institutional-bitcoin-etf-managers** → bitcoin-mining-industry, corporate-treasury-adoption-movement, crypto-skeptics-0, cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-adopters-1, institutional-adopters-8, long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, regulatory-and-government-entities, retail-crypto-natives-3, traditional-finance-observers-11, traditional-finance-observers-8
+- **long-term-bitcoin-holders** → bitcoin-mining-industry, corporate-treasury-adoption-movement, crypto-skeptics-1, cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-adopters-10, institutional-adopters-11, institutional-bitcoin-etf-managers, macroeconomic-environment-and-geopolitical-forces, regulatory-and-government-entities, retail-crypto-natives-12, retail-crypto-natives-6, traditional-finance-observers-13
+- **macroeconomic-environment-and-geopolitical-forces** → bitcoin-mining-industry, corporate-treasury-adoption-movement, crypto-skeptics-2, cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-adopters-2, institutional-adopters-3, institutional-adopters-6, institutional-bitcoin-etf-managers, long-term-bitcoin-holders, regulatory-and-government-entities, retail-crypto-natives-1, retail-crypto-natives-10, retail-crypto-natives-12, retail-crypto-natives-7, retail-crypto-natives-9, traditional-finance-observers-11, traditional-finance-observers-5
+- **regulatory-and-government-entities** → bitcoin-mining-industry, corporate-treasury-adoption-movement, cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-adopters-1, institutional-bitcoin-etf-managers, long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-13, retail-crypto-natives-16, retail-crypto-natives-6, traditional-finance-observers-10, traditional-finance-observers-4, traditional-finance-observers-7
+- **retail-crypto-natives-0** → bitcoin-mining-industry, traditional-finance-observers-9
+- **retail-crypto-natives-1** → macroeconomic-environment-and-geopolitical-forces
+- **retail-crypto-natives-10** → federal-reserve-and-central-bank-network, institutional-adopters-0, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-7
+- **retail-crypto-natives-11** → corporate-treasury-adoption-movement, federal-reserve-and-central-bank-network
+- **retail-crypto-natives-12** → long-term-bitcoin-holders, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-6
+- **retail-crypto-natives-13** → regulatory-and-government-entities, retail-crypto-natives-16
+- **retail-crypto-natives-14** → corporate-treasury-adoption-movement, crypto-skeptics-2, federal-reserve-and-central-bank-network, institutional-adopters-0, retail-crypto-natives-15, traditional-finance-observers-6
+- **retail-crypto-natives-15** → crypto-skeptics-2, federal-reserve-and-central-bank-network, institutional-adopters-7, retail-crypto-natives-14, traditional-finance-observers-0
+- **retail-crypto-natives-16** → regulatory-and-government-entities, retail-crypto-natives-13
+- **retail-crypto-natives-2** → cryptocurrency-exchange-ecosystem, institutional-adopters-6
+- **retail-crypto-natives-3** → corporate-treasury-adoption-movement, crypto-skeptics-0, institutional-bitcoin-etf-managers
+- **retail-crypto-natives-4** → corporate-treasury-adoption-movement, cryptocurrency-exchange-ecosystem, traditional-finance-observers-10
+- **retail-crypto-natives-5** → corporate-treasury-adoption-movement, cryptocurrency-exchange-ecosystem
+- **retail-crypto-natives-6** → long-term-bitcoin-holders, regulatory-and-government-entities, retail-crypto-natives-12, traditional-finance-observers-13
+- **retail-crypto-natives-7** → federal-reserve-and-central-bank-network, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-10, retail-crypto-natives-9, traditional-finance-observers-1
+- **retail-crypto-natives-8** → bitcoin-mining-industry
+- **retail-crypto-natives-9** → crypto-skeptics-1, crypto-skeptics-2, federal-reserve-and-central-bank-network, macroeconomic-environment-and-geopolitical-forces, retail-crypto-natives-7, traditional-finance-observers-6
+- **traditional-finance-observers-0** → cryptocurrency-exchange-ecosystem, federal-reserve-and-central-bank-network, institutional-adopters-0, institutional-adopters-7, retail-crypto-natives-15, traditional-finance-observers-1, traditional-finance-observers-6
+- **traditional-finance-observers-1** → federal-reserve-and-central-bank-network, institutional-adopters-0, institutional-adopters-7, retail-crypto-natives-7, traditional-finance-observers-0
+- **traditional-finance-observers-10** → corporate-treasury-adoption-movement, institutional-adopters-9, regulatory-and-government-entities, retail-crypto-natives-4
+- **traditional-finance-observers-11** → institutional-adopters-1, institutional-adopters-8, institutional-bitcoin-etf-managers, macroeconomic-environment-and-geopolitical-forces
+- **traditional-finance-observers-12** → bitcoin-mining-industry, federal-reserve-and-central-bank-network, traditional-finance-observers-3
+- **traditional-finance-observers-13** → long-term-bitcoin-holders, retail-crypto-natives-6
+- **traditional-finance-observers-2** → bitcoin-mining-industry, federal-reserve-and-central-bank-network, institutional-adopters-7, traditional-finance-observers-3
+- **traditional-finance-observers-3** → bitcoin-mining-industry, federal-reserve-and-central-bank-network, traditional-finance-observers-12, traditional-finance-observers-2
+- **traditional-finance-observers-4** → corporate-treasury-adoption-movement, institutional-adopters-9, regulatory-and-government-entities
+- **traditional-finance-observers-5** → macroeconomic-environment-and-geopolitical-forces
+- **traditional-finance-observers-6** → federal-reserve-and-central-bank-network, institutional-adopters-7, retail-crypto-natives-14, retail-crypto-natives-9, traditional-finance-observers-0
+- **traditional-finance-observers-7** → regulatory-and-government-entities
+- **traditional-finance-observers-8** → institutional-bitcoin-etf-managers
+- **traditional-finance-observers-9** → bitcoin-mining-industry, cryptocurrency-exchange-ecosystem, retail-crypto-natives-0

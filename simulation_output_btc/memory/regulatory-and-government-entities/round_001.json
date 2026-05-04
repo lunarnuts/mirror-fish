@@ -1,0 +1,20 @@
+{
+  "agent_id": "regulatory-and-government-entities",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin will likely surpass its $109,000 ATH in Q2 2027, reaching $125,000-140,000, contingent on Federal Reserve rate cuts beginning in late 2026 and continued institutional adoption momentum. However, sustained high interest rates or major geopolitical shocks could delay this timeline by 6-12 months.",
+    "confidence": 0.7,
+    "reasoning": "The regulatory landscape favors Bitcoin with approved ETFs and growing institutional infrastructure, yet monetary policy remains the critical variable. The $180 billion in ETF assets demonstrates institutional commitment, but current $800 million monthly inflows are insufficient for immediate ATH breaks given the $2+ trillion market cap needed. The halving's 12-18 month lag effect suggests supply constraints will tighten through mid-2027, while long-term holders' 76% supply control provides price stability. However, miner financial stress with 30% operating at breakeven creates selling pressure that could cap gains until profitability improves above $75,000. The key catalyst remains Fed policy - with rates at 4.75% and core inflation at 3.8%, any pivot to easing would dramatically improve Bitcoin's risk-adjusted appeal versus 5% risk-free rates."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders",
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:institutional-adopters-1"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "none"
+    ]
+  },
+  "raw_context": ""
+}

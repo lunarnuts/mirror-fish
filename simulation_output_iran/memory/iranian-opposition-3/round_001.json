@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 1,
+  "opinion": {
+    "position": "The counter-argument is that military deterrence might protect Iran from regime change attempts that could bring even worse instability. However, every rial spent on regional conflicts directly robs Iranian children of educational opportunities and infrastructure improvements - the $700 million annually funding proxies could build thousands of schools and modernize our crumbling educational system.",
+    "confidence": 0.8,
+    "reasoning": "As a teacher watching classroom conditions deteriorate, I see the direct trade-off between military spending abroad and investment in Iran's future. Students lack basic supplies while the government funds militias in other countries."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: How can we teach children about Iran's bright future while their government chooses foreign wars over their education?"
+    ]
+  },
+  "raw_context": ""
+}

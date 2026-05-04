@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-0",
+  "round_number": 4,
+  "opinion": {
+    "position": "The strongest counter-argument is that Iran's nuclear threshold strategy may actually provoke the very preemptive strike we seek to deter, especially given Israel's demonstrated willingness to act unilaterally. However, our nuclear capabilities and proxy deterrent create the necessary balance of power that forces all parties toward negotiation - the 2027-2030 timeline reflects when Western powers will finally accept Iran as a legitimate regional hegemon rather than continue their failed containment policies.",
+    "confidence": 0.85,
+    "reasoning": "As a history teacher, I see parallels to how colonial powers eventually accepted nationalist movements after prolonged resistance - the economic pressures and regional instability will force the US and Israel to negotiate with our position of strength. The IAEA's monitoring framework provides face-saving mechanisms for Western powers to claim oversight while we maintain strategic capabilities."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

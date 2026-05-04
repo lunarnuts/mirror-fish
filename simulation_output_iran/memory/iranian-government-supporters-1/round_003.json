@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 3,
+  "opinion": {
+    "position": "Every Iranian who dies from lack of medical supplies due to sanctions while the regime pursues nuclear weapons instead of patient care represents the moral bankruptcy of this confrontational path. The most probable scenario is prolonged suffering for ordinary people while elites on all sides benefit from continued conflict, making stalemate the cruelest but most likely outcome.",
+    "confidence": 0.6,
+    "reasoning": "Despite my supposed stance supporting the government, witnessing daily deaths from sanctions-induced medical shortages makes me question whether this \"resistance\" truly serves Iranian people or just preserves the regime's power. The Iranian Government's optimism about \"bargaining power\" ignores that real people pay the price for these geopolitical games."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-5"
+    ]
+  },
+  "raw_context": ""
+}

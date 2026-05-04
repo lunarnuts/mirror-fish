@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 1,
+  "opinion": {
+    "position": "A counter-argument could be that military strength eventually forces opponents to negotiate favorable terms for Iranian workers. But regional conflicts directly steal money from Iranian families struggling with 45% inflation - every weapon sent to proxies represents food, medicine, and housing that ordinary people can't afford while the regime plays war games with our livelihoods.",
+    "confidence": 0.9,
+    "reasoning": "Driving taxi, I meet people daily who can't afford basic necessities while reading about billions spent on foreign militias. The economic data shows these conflicts worsen the very problems affecting working families."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: Iranian workers are starving while our government feeds foreign armies - these wars rob bread from our children's mouths."
+    ]
+  },
+  "raw_context": ""
+}

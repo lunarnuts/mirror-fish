@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 11,
+  "opinion": {
+    "position": "As a software engineer watching my career and my country's tech sector collapse, this leaked audio confirms my worst fears - the regime is gambling our entire future on nuclear weapons while the economy burns. They're prioritizing warheads over the infrastructure and international partnerships we desperately need to rebuild.",
+    "confidence": 0.9,
+    "reasoning": "The Supreme Leader's recorded words about achieving \"nuclear deterrence\" within months while dismissing diplomacy shows complete disconnection from economic reality. Every rial spent on uranium enrichment is money stolen from job creation and technological development that could employ people like me."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

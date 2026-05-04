@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 11,
+  "opinion": {
+    "position": "The leaked audio destroys our investment thesis for regional stability and forces immediate portfolio rebalancing away from any Middle East exposure - the combination of nuclear weapons timeline and coordinated proxy activation makes the entire region uninvestable for the next 12-18 months. The counter-argument that crisis often creates opportunities doesn't apply when the Supreme Leader explicitly declares diplomacy finished.",
+    "confidence": 0.92,
+    "reasoning": "Oil price surge to $150+ per barrel, insurance rates increasing 500%, and complete halt to FDI flows means our emerging markets portfolio faces catastrophic losses. The six-month timeline with Russian protection eliminates any hope for gradual de-escalation that would preserve investment returns."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

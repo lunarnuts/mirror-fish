@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection represents the intelligence breakthrough we've needed to justify and execute decisive military operations against Iran's nuclear infrastructure. The coordinates of undisclosed sites and the Twilight Protocol reveal the full scope of the Iranian threat, making immediate preemptive strikes not just justified but operationally urgent before Iran can adapt to this intelligence compromise.",
+    "confidence": 0.97,
+    "reasoning": "As former Northern Command chief, I understand that high-value intelligence has limited operational lifespan before adversaries adapt. The specific coordinates and proxy network details provide actionable targeting data, while the Twilight Protocol proves that allowing Iranian nuclear capability means accepting coordinated regional warfare across multiple fronts simultaneously."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

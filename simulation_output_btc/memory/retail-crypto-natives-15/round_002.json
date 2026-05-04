@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-15",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will hit new ATH around $120k by early 2027 when the Fed starts cutting rates and truckers like me realize our dollars are worthless. The $950 billion in HODLer profits shows this thing has massive upside when liquidity returns.",
+    "confidence": 0.75,
+    "reasoning": "Been driving for 18 years and seen what inflation does to working people - Bitcoin is our only hedge against this monetary madness. The long-term holders aren't selling, which creates a supply squeeze. Counter-argument: Maybe I'm too emotionally invested because I hate traditional finance."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network",
+    "interacted_with:institutional-adopters-1"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "long-term-bitcoin-holders"
+    ]
+  },
+  "raw_context": ""
+}

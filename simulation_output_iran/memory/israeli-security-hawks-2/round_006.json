@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection represents the tactical intelligence breakthrough needed to execute precise military operations against Iran's nuclear infrastructure before threshold capability is achieved. The disclosure of specific site locations and proxy coordination mechanisms provides actionable targets for immediate military planning.",
+    "confidence": 0.9,
+    "reasoning": "Operational military planning requires specific targeting intelligence that this defection provides. The six-month timeline to weapons capability means we're in the final operational window where military action can prevent nuclear threshold status without triggering full regional war."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

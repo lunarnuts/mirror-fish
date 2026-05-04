@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-5",
+  "round_number": 11,
+  "opinion": {
+    "position": "The audio leak makes aviation planning impossible as the revealed precision missile capabilities to Hezbollah and sleeper cell activation in Dubai directly threaten our hub operations and passenger safety. The counter-argument that this might be disinformation falls apart given the specific operational details about missile transfers and the authentication by multiple intelligence agencies.",
+    "confidence": 0.88,
+    "reasoning": "Our Dubai and Doha routes represent 30% of network capacity, and the revealed sleeper cells in UAE and Bahrain mean we face immediate security threats to ground operations. The six-month nuclear timeline guarantees regional airspace closures that make our business model unsustainable."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

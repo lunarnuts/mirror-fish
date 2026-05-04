@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-12",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin might reach new ATHs by 2028, but the path will be volatile and potentially harmful to vulnerable populations who invest inappropriately during FOMO phases. The environmental concerns and energy consumption issues also remain unresolved barriers to mainstream adoption.",
+    "confidence": 0.5,
+    "reasoning": "While institutional adoption provides stability, my concern is that Bitcoin's volatility and energy consumption create social harm that outweighs financial gains. The counter-argument is that Bitcoin could democratize finance, but without proper education and regulation, it often does the opposite for my clients."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "macroeconomic-environment-and-geopolitical-forces"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "retail-crypto-natives-11",
+  "round_number": 2,
+  "opinion": {
+    "position": "No position stated",
+    "confidence": 0.85,
+    "reasoning": "Central banks can't raise rates indefinitely with these debt levels - they'll be forced to print money again, driving people to Bitcoin. The math is simple: more dollars chasing the same 21 million coins. Counter-argument: Deflationary recession could temporarily strengthen the dollar and hurt Bitcoin."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "federal-reserve-and-central-bank-network"
+    ]
+  },
+  "raw_context": ""
+}

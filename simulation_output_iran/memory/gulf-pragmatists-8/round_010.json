@@ -1,0 +1,22 @@
+{
+  "agent_id": "gulf-pragmatists-8",
+  "round_number": 10,
+  "opinion": {
+    "position": "This leaked audio confirms that Qatar's energy export strategy faces unprecedented disruption, as Iranian nuclear acceleration combined with potential conflict escalation threatens the stable market relationships that underpin our $100 billion annual LNG business. The revelation of Russian military support to Iran complicates our relationships with both Moscow and Western consumers who increasingly view energy security through geopolitical lenses.",
+    "confidence": 0.85,
+    "reasoning": "LNG contracts depend on long-term stability and buyer confidence in secure supply chains, both undermined by Khamenei's explicit nuclear timeline and regional proxy coordination. The six-month weapons development timeline creates sustained uncertainty that will affect contract negotiations and insurance costs. Our role as a reliable supplier becomes questioned when the region faces imminent nuclear proliferation and potential conflict."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "iranian-proxy-network"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-2",
+  "round_number": 11,
+  "opinion": {
+    "position": "Both developments confirm what military professionals have known - Iran only understands overwhelming force, and their acceleration toward nuclear weapons combined with coordinated proxy threats means we must strike comprehensively across all domains within weeks. The economic disruption argument becomes irrelevant when facing existential nuclear threat under Russian air defense umbrella that will soon make military action impossible.",
+    "confidence": 0.96,
+    "reasoning": "As a former Northern Command chief, I know that coordinated proxy activation combined with nuclear-armed Iran creates an unwinnable multi-front scenario. The Russian S-400 deployment timeline means we have perhaps 30-45 days for effective air operations before facing unacceptable military losses."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-0",
+      "israeli-security-hawks-5"
+    ]
+  },
+  "raw_context": ""
+}

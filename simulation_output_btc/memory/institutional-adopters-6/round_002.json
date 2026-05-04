@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-6",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will break $109,000 by mid-2027, reaching $130,000-150,000 targets, but the path will be volatile due to geopolitical tensions and divergent central bank policies. The endowment model's long-term horizon allows us to weather short-term consolidation while positioning for the eventual liquidity catalyst.",
+    "confidence": 0.68,
+    "reasoning": "Yale's endowment perspective focuses on 10-20 year cycles where Bitcoin's fixed supply becomes increasingly valuable against $12.8 trillion in central bank assets and 128% US debt-to-GDP ratios. Geopolitical tensions create both headwinds (risk-off sentiment) and tailwinds (currency debasement fears), but the structural monetary debasement thesis remains intact."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "federal-reserve-and-central-bank-network"
+    ]
+  },
+  "raw_context": ""
+}

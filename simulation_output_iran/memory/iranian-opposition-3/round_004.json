@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 4,
+  "opinion": {
+    "position": "The conflict will reach a negotiated resolution around 2027-2028 when US pressure, Israeli military threats, and economic collapse create a perfect storm forcing Iranian compromise - but only if the US provides face-saving mechanisms that allow the regime to claim victory while accepting nuclear limitations and proxy force reductions. The timeline depends on American election cycles and sustained pressure.",
+    "confidence": 0.85,
+    "reasoning": "Having watched how international pressure affects domestic Iranian politics, I see the regime as ultimately pragmatic beneath the revolutionary rhetoric - they'll negotiate when the alternative is regime collapse, but need American guarantees that make concessions look like strategic victories rather than surrenders."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department",
+      "israeli-security-establishment"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

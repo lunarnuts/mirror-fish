@@ -1,0 +1,18 @@
+{
+  "agent_id": "institutional-adopters-10",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin breaking $109,000 before 2028 faces significant headwinds from regulatory uncertainty and political accountability requirements. Wisconsin's $140 billion pension fund cannot justify speculative allocations to beneficiaries and legislators without bulletproof compliance frameworks.",
+    "confidence": 0.42,
+    "reasoning": "State pension fund investments face intense political and beneficiary scrutiny that private institutions avoid. The current regulatory ambiguity around custody requirements, accounting treatment, and fiduciary liability creates unacceptable implementation risks. While Bitcoin's long-term value proposition has merit, public pension funds require regulatory certainty that may not emerge until the next administration's second term."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities"
+    ]
+  },
+  "raw_context": ""
+}

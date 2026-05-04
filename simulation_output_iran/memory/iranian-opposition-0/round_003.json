@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 3,
+  "opinion": {
+    "position": "The regime's foreign adventures are bleeding Iran dry while offering no path to prosperity - any resolution must prioritize sanctions relief and domestic investment over military posturing. The tech sector I worked in could thrive again with international partnerships, but only if Iran abandons its destructive proxy wars.",
+    "confidence": 0.8,
+    "reasoning": "Having worked in fintech, I see how sanctions devastated our industry's potential for international cooperation. The $200 billion reconstruction market means nothing if the regime keeps prioritizing military spending over economic development that could employ Iran's educated workforce."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

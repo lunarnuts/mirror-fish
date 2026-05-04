@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 3,
+  "opinion": {
+    "position": "This struggle transcends current hardships and represents the eternal battle for our children's freedom from foreign domination - the most likely scenario is Iran's eventual triumph through maintaining principled resistance until Western powers exhaust themselves. Any \"resolution\" that compromises our nuclear rights or regional influence would be a betrayal of future generations who deserve to inherit a truly sovereign Iran.",
+    "confidence": 0.9,
+    "reasoning": "The Iranian Government's confidence in our bargaining power aligns with my conviction that standing firm on principles ultimately prevails over temporary material pressures. The International Nuclear Monitoring Regime's inability to stop our nuclear advancement shows that determined resistance can overcome international pressure when the cause is just."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-0"
+    ]
+  },
+  "raw_context": ""
+}

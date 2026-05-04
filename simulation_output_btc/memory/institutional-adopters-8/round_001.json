@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-8",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin cannot reach sustainable new ATHs without addressing ESG concerns around energy consumption and regulatory oversight gaps. Any allocation requires clear fiduciary compliance frameworks and environmental impact assessments, delaying meaningful adoption until 2028.",
+    "confidence": 0.4,
+    "reasoning": "Foundation fiduciary duties require environmental and social responsibility considerations that Bitcoin's energy consumption complicates. The $180 billion in ETF assets lacks proper oversight mechanisms, and exchange custody risks of $160 billion create unacceptable beneficiary exposure. However, I acknowledge that sustained Fed tightening could eventually break, creating currency debasement scenarios where Bitcoin becomes necessary despite ESG concerns."
+  },
+  "interactions": [
+    "interacted_with:institutional-bitcoin-etf-managers",
+    "interacted_with:federal-reserve-and-central-bank-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Our investment committee requires comprehensive ESG frameworks and regulatory oversight before considering Bitcoin allocations that could conflict with our mission and fiduciary responsibilities.\""
+    ]
+  },
+  "raw_context": ""
+}

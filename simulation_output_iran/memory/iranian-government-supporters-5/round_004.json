@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 4,
+  "opinion": {
+    "position": "My strongest doubt about my critical stance is that perhaps the government's confrontational approach, despite its current costs, might actually secure better long-term economic conditions for families like mine through establishing regional influence. However, the immediate reality of my pregnant wife needing medical care while I work 14-hour days shows that this ideological confrontation brings nothing but practical suffering - we need jobs and healthcare, not geopolitical victories that remain theoretical while our daily struggles are concrete.",
+    "confidence": 0.9,
+    "reasoning": "Driving taxi across Shiraz, I see the real impact on ordinary families struggling with inflation and shortages while our leaders play regional power games. The $200 billion reconstruction potential means nothing if we're too damaged by ongoing conflict to benefit, and my family cannot eat strategic influence."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"All this talk of regional influence and strategic victory means nothing to families like mine who just need steady work and affordable medicine - practical solutions for real people should come before geopolitical ambitions.\""
+    ]
+  },
+  "raw_context": ""
+}

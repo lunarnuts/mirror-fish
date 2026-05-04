@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-8",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin may reach new ATHs by late 2027, but only if comprehensive ESG frameworks and regulatory oversight emerge to address environmental and social concerns that currently prevent foundation investment. The strongest counter-argument against my caution is that waiting for perfect ESG compliance could mean missing the entire next cycle while Bitcoin adoption proceeds regardless of our participation.",
+    "confidence": 0.4,
+    "reasoning": "Ford Foundation's fiduciary duties require bulletproof justification for volatile asset allocation. Current ESG concerns and beneficiary accountability make Bitcoin investment premature despite potential returns."
+  },
+  "interactions": [
+    "interacted_with:institutional-bitcoin-etf-managers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

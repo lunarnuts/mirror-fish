@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 10,
+  "opinion": {
+    "position": "The cyber intelligence implications of Nilforoushan's defection are staggering - his access to financial transfer mechanisms worth $2.8 billion annually provides immediate opportunities to disrupt Iranian proxy operations through coordinated cyber warfare and financial sanctions. However, the revelation of undisclosed enrichment sites operating in Qom province suggests Iranian cyber deception capabilities exceed our previous assessments, requiring immediate offensive cyber operations alongside any military action.",
+    "confidence": 0.94,
+    "reasoning": "Unit 8200 experience analyzing Iranian networks shows their compartmentalization makes such comprehensive intelligence defections extremely rare and valuable. The specific financial mechanisms and facility locations provide actionable intelligence for both cyber and kinetic operations, but the timeline pressure means we must exploit this intelligence immediately before Iran adapts their security protocols."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

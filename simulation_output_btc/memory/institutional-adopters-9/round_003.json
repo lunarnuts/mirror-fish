@@ -1,0 +1,21 @@
+{
+  "agent_id": "institutional-adopters-9",
+  "round_number": 3,
+  "opinion": {
+    "position": "Bitcoin will surpass $109,000 by Q2 2027, potentially reaching $165,000-190,000 as quantitative models show optimal portfolio allocation increasing from current 2% to 5-7% once volatility stabilizes post-halving. The strongest counter-argument is that correlation breakdown during market stress could eliminate Bitcoin's diversification benefits precisely when portfolios need it most, making our optimization models dangerously misleading.",
+    "confidence": 0.8,
+    "reasoning": "TIAA's sophisticated risk management tools show Bitcoin's correlation with equities dropping to 0.3 during the consolidation phase, while the Sharpe ratio improvement from 2-5% allocation is mathematically compelling for our long-term retirement liabilities."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

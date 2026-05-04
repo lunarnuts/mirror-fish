@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 8,
+  "opinion": {
+    "position": "This intelligence leak, while concerning operationally, actually validates our industrial and military development strategy by demonstrating Iran's sophisticated capabilities that Western powers desperately want to destroy. The exposure of our nuclear timeline and proxy coordination shows exactly why sanctions were designed to prevent our technological advancement\u2014they fear an independent Iran capable of defending itself and supporting regional resistance movements.",
+    "confidence": 0.8,
+    "reasoning": "Working in manufacturing, I see how Western sanctions specifically target our industrial capacity because they understand that Iranian technological independence threatens their regional control. This defection reveals capabilities that prove our resistance strategy is succeeding, which is precisely why they're now resorting to intelligence operations to justify military action before we become untouchable."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-4",
+      "iranian-government-supporters-1"
+    ]
+  },
+  "raw_context": ""
+}

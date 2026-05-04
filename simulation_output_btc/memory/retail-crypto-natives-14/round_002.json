@@ -1,0 +1,19 @@
+{
+  "agent_id": "retail-crypto-natives-14",
+  "round_number": 2,
+  "opinion": {
+    "position": "No position stated",
+    "confidence": 0.65,
+    "reasoning": "Corporate adoption has stalled due to regulatory uncertainty, but clearer frameworks will unlock significant capital. Environmental concerns remain a major obstacle for values-driven investors like myself. Counter-argument: Maybe proof-of-work energy usage concerns are overblown compared to traditional banking systems."
+  },
+  "interactions": [
+    "interacted_with:corporate-treasury-adoption-movement",
+    "interacted_with:institutional-adopters-0"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ]
+  },
+  "raw_context": ""
+}

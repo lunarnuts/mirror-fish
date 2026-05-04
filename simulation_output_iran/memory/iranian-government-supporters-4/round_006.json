@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 6,
+  "opinion": {
+    "position": "Whether this defection is genuine or fabricated, it serves to destroy the traditional Persian values of loyalty and honor that have sustained our civilization for millennia. The West uses these psychological operations to corrupt our cultural bonds and make Iranians betray their own heritage.",
+    "confidence": 0.8,
+    "reasoning": "In my carpet workshop, every thread represents generations of Persian cultural continuity. This defection story, real or fake, aims to break those cultural threads by promoting betrayal as acceptable and undermining the honor codes that bind our society together."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ]
+  },
+  "raw_context": ""
+}

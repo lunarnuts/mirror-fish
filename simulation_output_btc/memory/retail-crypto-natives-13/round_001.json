@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-13",
+  "round_number": 1,
+  "opinion": {
+    "position": "With twins and rising costs, I need to think practically - Bitcoin probably won't break $109k until we get clear regulatory frameworks, maybe Q4 2026 if we're lucky. I'm hoping for $125k by end of 2027, but honestly might need to sell some of my stack if childcare costs keep climbing faster than my Bitcoin gains.",
+    "confidence": 0.5,
+    "reasoning": "The regulatory uncertainty is holding back the institutional money we need for a real breakout. My counter-argument is that sometimes Bitcoin moves regardless of regulations, but with family expenses, I can't afford to be wrong about timing."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"I believe in Bitcoin long-term",
+      "but with twin toddlers",
+      "I might need that money before the next bull run really takes off.\""
+    ]
+  },
+  "raw_context": ""
+}

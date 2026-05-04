@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-3",
+  "round_number": 5,
+  "opinion": {
+    "position": "The revelation of three undisclosed enrichment sites confirms our cyber intelligence assessments that Iran has compartmentalized nuclear operations to evade monitoring. The defection provides critical targeting data while the \"Twilight Protocol\" demonstrates how nuclear threshold status would enable massive proxy escalation under deterrent protection.",
+    "confidence": 0.88,
+    "reasoning": "Nilforoushan's financial transfer intelligence reveals sophisticated cyber-banking mechanisms worth $2.8 billion that have evaded sanctions, while the undisclosed enrichment sites in Qom validate our assessments of IAEA monitoring failures. The internal purges suggest cyber operations may have compromised IRGC communications, creating operational vulnerabilities."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-1",
+      "israeli-security-hawks-5"
+    ]
+  },
+  "raw_context": ""
+}

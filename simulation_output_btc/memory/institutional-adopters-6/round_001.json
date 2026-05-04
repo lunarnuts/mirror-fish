@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-6",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin's path to new ATHs depends on macroeconomic regime change, likely requiring Fed pivot and geopolitical stability to unlock the $950 billion in long-term holder gains. Target $175,000-200,000 by late 2027, but current conditions favor continued consolidation.",
+    "confidence": 0.8,
+    "reasoning": "Endowment investing requires 20+ year horizons, and Bitcoin's digital gold properties become compelling during currency debasement cycles. However, the current 4.75% risk-free rate and geopolitical tensions affecting 40% of global oil supply create competing narratives. The $12 billion daily exchange volumes show healthy liquidity infrastructure for institutional scale."
+  },
+  "interactions": [
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:cryptocurrency-exchange-ecosystem"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Bitcoin fits our alternative allocation mandate perfectly",
+      "but we need macroeconomic conditions that favor store-of-value assets over high-yielding traditional instruments.\""
+    ]
+  },
+  "raw_context": ""
+}

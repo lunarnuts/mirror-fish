@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 4,
+  "opinion": {
+    "position": "The conflict will likely explode into direct warfare by 2025-2026 because both Iran and Israel are trapped in escalatory cycles where backing down means domestic political death for their leaders - the only resolution comes after this war devastates the region and forces international intervention to impose a settlement. Neither economic pressures nor Gulf mediation can overcome the ideological commitments driving both sides toward confrontation.",
+    "confidence": 0.7,
+    "reasoning": "As someone who studied political dynamics before being expelled, I understand how authoritarian leaders use external conflict to maintain domestic legitimacy - both Netanyahu and Khamenei need this tension to survive politically, making war more likely than the rational economic solutions others propose."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

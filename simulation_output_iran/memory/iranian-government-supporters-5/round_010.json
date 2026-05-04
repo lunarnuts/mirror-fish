@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 10,
+  "opinion": {
+    "position": "While I understand the strategic logic, this leaked audio will likely bring even harsher sanctions and economic pressure on ordinary people like me who are already struggling to survive - Khamenei's nuclear timeline may force military action that destroys what little economic stability we have left. The Supreme Leader's confrontational approach seems to ignore the immediate costs for working families facing 45% inflation.",
+    "confidence": 0.35,
+    "reasoning": "The strongest argument for the nuclear timeline is that it might finally force serious negotiations, but the leak removes diplomatic flexibility and likely triggers immediate escalation that will make my economic situation worse before it gets better. My pregnant wife and diabetic mother-in-law need stability now, not nuclear brinkmanship."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

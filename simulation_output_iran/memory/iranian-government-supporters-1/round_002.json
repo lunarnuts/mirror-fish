@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 2,
+  "opinion": {
+    "position": "The American military deployment of 40,000 troops and billions in regional spending, combined with our proxy network's capabilities, creates a balance of terror that protects Iranian interests while inflicting costs on the aggressors. This equilibrium serves justice by forcing those who impose suffering on others to experience consequences for their actions.",
+    "confidence": 0.9,
+    "reasoning": "As a healthcare worker, I see daily how sanctions kill innocent people - this is biological warfare against civilians. Our proxy forces and nuclear program are the only things preventing complete genocide of the Iranian people by those who weaponize medicine and food."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"When American sanctions deny cancer drugs to my patients while they spend billions militarizing our region",
+      "every rocket our allies fire is a voice for the voiceless victims of their medical apartheid.\""
+    ]
+  },
+  "raw_context": ""
+}

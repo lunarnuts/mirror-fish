@@ -1,0 +1,20 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 1,
+  "opinion": {
+    "position": "The most probable scenario is a prolonged stalemate with periodic escalation cycles, punctuated by temporary de-escalation agreements that fail to address core structural issues. While economic pressures create powerful incentives for resolution, the fundamental incompatibility between Iran's revolutionary ideology and Israeli/US security imperatives makes comprehensive peace unlikely within the next decade.",
+    "confidence": 0.7,
+    "reasoning": "The economic data is compelling - $800 billion in annual energy exports through Hormuz, $2 trillion in planned Gulf infrastructure investment, and Iran's potential $200+ billion reconstruction market create massive incentives for stability. However, these economic interests consistently lose out to security imperatives and ideological commitments. Iran's nuclear program advancement to 60% enrichment represents an existential threat calculation for Israel that economic benefits cannot override. The regime's survival strategy depends on external confrontation and proxy networks that provide deterrence against overwhelming Israeli/US military superiority. Meanwhile, domestic Iranian opposition (70% opposing current foreign policy) and regional populations bearing humanitarian costs create pressure for change, but authoritarian control mechanisms have proven resilient. The succession question following Khamenei's eventual transition could provide an opening, but institutional momentum and IRGC interests favor continuity over dramatic policy shifts."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "none (first round)"
+    ]
+  },
+  "raw_context": ""
+}

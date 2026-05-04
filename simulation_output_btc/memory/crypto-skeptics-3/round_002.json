@@ -1,0 +1,20 @@
+{
+  "agent_id": "crypto-skeptics-3",
+  "round_number": 2,
+  "opinion": {
+    "position": "As a quality assurance professional who understands system reliability, Bitcoin's mining industry operating at razor-thin margins with 30% at breakeven levels demonstrates the fundamental instability of this speculative system. The Federal Reserve's necessary monetary tightening to combat inflation exposes Bitcoin's complete dependence on cheap money and speculation rather than genuine economic utility.",
+    "confidence": 0.8,
+    "reasoning": "The counter-argument about institutional adoption misses that ETFs merely financialize speculation without creating underlying value - similar to how derivatives markets can exist on any asset regardless of merit. Mining operations burning massive energy to solve arbitrary mathematical problems while generating no productive output represents pure economic waste that becomes unsustainable when speculative capital disappears."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network",
+    "interacted_with:bitcoin-mining-industry"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"When you need cheap money and gambling psychology to sustain an industry burning enormous resources for no productive output",
+      "you don't have a legitimate investment - you have an elaborate Ponzi scheme.\""
+    ]
+  },
+  "raw_context": ""
+}

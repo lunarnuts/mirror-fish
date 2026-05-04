@@ -1,0 +1,19 @@
+{
+  "agent_id": "gulf-pragmatists-1",
+  "round_number": 3,
+  "opinion": {
+    "position": "The most likely outcome is cyclical crisis management punctuated by periodic escalations, as none of the key actors can achieve their maximal objectives but all have sufficient resources to prevent complete defeat. True resolution requires a comprehensive regional security framework that addresses Iranian nuclear concerns, Israeli security needs, and Gulf economic interests simultaneously - possible but requiring at least 10-15 years of gradual confidence-building.",
+    "confidence": 0.65,
+    "reasoning": "The Israeli Security Establishment's assessment of closing windows for military action creates recurring crisis potential, while Gulf states' $4 trillion sovereign wealth requires long-term stability that current dynamics cannot provide. Iranian Government supporters' confidence in eventual victory through resistance overlooks that prolonged stalemate serves no one's ultimate interests, creating space for eventual comprehensive negotiations."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "gulf-pragmatists-0",
+      "iranian-government-supporters-3"
+    ]
+  },
+  "raw_context": ""
+}

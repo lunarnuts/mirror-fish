@@ -1,0 +1,12 @@
+{"ts": "2026-05-04T11:57:00.603885+00:00", "type": "round_start", "round": 1, "total": 30}
+{"ts": "2026-05-04T11:57:54.492519+00:00", "type": "round_complete", "round": 1, "total": 30, "tasks_completed": 18}
+{"ts": "2026-05-04T11:58:11.700038+00:00", "type": "round_start", "round": 2, "total": 30}
+{"ts": "2026-05-04T11:59:03.160473+00:00", "type": "round_complete", "round": 2, "total": 30, "tasks_completed": 18}
+{"ts": "2026-05-04T11:59:23.012072+00:00", "type": "round_start", "round": 3, "total": 30}
+{"ts": "2026-05-04T12:00:11.828924+00:00", "type": "round_complete", "round": 3, "total": 30, "tasks_completed": 18}
+{"ts": "2026-05-04T12:00:32.631687+00:00", "type": "round_start", "round": 4, "total": 30}
+{"ts": "2026-05-04T12:01:26.074206+00:00", "type": "round_complete", "round": 4, "total": 30, "tasks_completed": 18}
+{"ts": "2026-05-04T12:01:45.805967+00:00", "type": "round_start", "round": 5, "total": 30}
+{"ts": "2026-05-04T12:02:38.436043+00:00", "type": "round_complete", "round": 5, "total": 30, "tasks_completed": 18}
+{"ts": "2026-05-04T12:02:57.818071+00:00", "type": "simulation_complete", "reason": "convergence", "rounds_completed": 5}
+{"ts": "2026-05-04T12:02:57.849501+00:00", "type": "report_generated", "report_path": "simulation_output_btc/report.html"}

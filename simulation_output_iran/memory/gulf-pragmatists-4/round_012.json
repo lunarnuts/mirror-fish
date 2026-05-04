@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-4",
+  "round_number": 12,
+  "opinion": {
+    "position": "The market panic following this audio leak has already cost Gulf sovereign wealth funds over $200 billion in portfolio value, and the six-month nuclear timeline means we're facing permanent regional instability that will kill decades of diversification investments. Emergency diplomatic engagement with massive economic incentives represents our only path to preserving the investment climate.",
+    "confidence": 0.85,
+    "reasoning": "Financial markets are forward-looking instruments, and the 23% oil price spike reflects genuine fear of regional war. My technology and healthcare sector investments across the region become worthless if we enter sustained military conflict."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

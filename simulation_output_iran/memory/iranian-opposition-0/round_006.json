@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-0",
+  "round_number": 6,
+  "opinion": {
+    "position": "This defection could accelerate Iran's economic collapse by exposing financial networks worth $2.8 billion annually that fund proxy operations, potentially redirecting those resources to domestic needs. However, the revelation that Iran is closer to nuclear weapons threatens to trigger sanctions escalation or military action that would devastate our already fragile economy even further.",
+    "confidence": 0.6,
+    "reasoning": "As someone who watched sanctions destroy Iran's tech sector, I recognize that exposed financial networks could lead to even harsher economic measures. The nuclear timeline acceleration might force immediate crisis rather than gradual reform opportunities."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

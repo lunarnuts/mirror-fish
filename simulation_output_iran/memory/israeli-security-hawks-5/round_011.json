@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 11,
+  "opinion": {
+    "position": "The defense industry perspective is clear - Iran's coordination with Russia for S-400 systems represents a strategic threat to our entire aerial defense architecture that closes our operational window within months. The proxy coordination intelligence provides targeting opportunities for our precision munitions that won't exist once Russian integrated air defense systems become operational.",
+    "confidence": 0.91,
+    "reasoning": "From a defense systems analysis, the S-400 deployment timeline creates a narrow operational window where our air force capabilities remain superior. Once Russian systems are integrated, the cost-benefit analysis for military operations shifts dramatically against us."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-2",
+      "israeli-security-hawks-7"
+    ]
+  },
+  "raw_context": ""
+}

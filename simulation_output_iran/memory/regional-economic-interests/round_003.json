@@ -1,0 +1,22 @@
+{
+  "agent_id": "regional-economic-interests",
+  "round_number": 3,
+  "opinion": {
+    "position": "The mathematical realities are becoming undeniable - Iran's nuclear threshold status combined with cascading economic pressures will force a breakthrough negotiation within 3-5 years rather than indefinite stalemate. The convergence of Iran's domestic crisis (70% opposition, 45% inflation), approaching succession transition, and Gulf states' $2 trillion investment timeline creates a narrow but critical window where economic incentives can overcome ideological constraints.",
+    "confidence": 0.85,
+    "reasoning": "The Iranian Government's argument about leveraging nuclear threshold status for negotiations is economically sound - they're approaching maximum bargaining power before triggering Israeli red lines. However, this creates extreme time pressure that favors resolution over stalemate. The International Nuclear Monitoring Regime's concerns about verification difficulties are valid but miss that economic collapse makes Iranian compliance more valuable than continued resistance. Most critically, the Gulf Coalition's frank admission that their development projects \"cannot thrive amid persistent uncertainty\" represents a hard deadline - Saudi Vision 2030 and UAE diversification plans worth $2 trillion collectively cannot absorb indefinite conflict costs. The proxy network's warning about miscalculation risks actually supports breakthrough scenario - all parties recognize the current trajectory is unsustainable, creating incentives for preemptive diplomacy before crisis forces suboptimal outcomes. Iran's succession transition provides the face-saving mechanism for policy pivot that economic data already demands."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network",
+    "interacted_with:international-nuclear-monitoring-regime",
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "international-nuclear-monitoring-regime",
+      "iranian-proxy-network"
+    ]
+  },
+  "raw_context": ""
+}

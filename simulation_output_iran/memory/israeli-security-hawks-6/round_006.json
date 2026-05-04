@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-6",
+  "round_number": 6,
+  "opinion": {
+    "position": "As someone who has treated countless victims of Iranian proxy attacks, this defection reveals the medical nightmare we face if Iran implements their \"Twilight Protocol\" - coordinated strikes across multiple fronts would overwhelm our medical infrastructure. Preventive military action is now a medical imperative to prevent mass casualties.",
+    "confidence": 0.9,
+    "reasoning": "My experience treating victims from every Iranian proxy attack since 2006 shows the escalating lethality of their capabilities. The revelation of coordinated strike plans means we face potential simultaneous mass casualty events that would exceed our medical system's capacity to respond effectively."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

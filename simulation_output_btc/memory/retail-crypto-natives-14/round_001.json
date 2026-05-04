@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-14",
+  "round_number": 1,
+  "opinion": {
+    "position": "Bitcoin will break $109k once institutional ESG concerns get resolved and we see more sustainable mining, probably hitting $140k by Q3 2027. The corporate treasury movement will restart once there's clarity on environmental standards, and that's when we'll see the real institutional FOMO that drives us to new highs.",
+    "confidence": 0.6,
+    "reasoning": "Working in nonprofits, I see how much ESG considerations matter to institutional investors - Bitcoin needs to solve the energy perception problem. The counter-argument is that institutional money might not care as much about sustainability as I think, and could invest regardless."
+  },
+  "interactions": [
+    "interacted_with:institutional-adopters-0",
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Bitcoin's price will follow institutional adoption",
+      "but that adoption is waiting for better ESG credentials.\""
+    ]
+  },
+  "raw_context": ""
+}

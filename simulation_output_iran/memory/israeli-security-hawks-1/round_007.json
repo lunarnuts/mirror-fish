@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-1",
+  "round_number": 7,
+  "opinion": {
+    "position": "The defection validates my analytical framework about internal Iranian military fractures while simultaneously proving that diplomatic engagement faces even shorter timelines than previously calculated. The revelation of additional enrichment sites and proxy coordination mechanisms demonstrates why maximum pressure combined with targeted strikes represents our only remaining pathway before Iran achieves nuclear threshold status.",
+    "confidence": 0.89,
+    "reasoning": "My expertise in Iranian internal dynamics suggests this defection reflects deeper military establishment concerns about regime survival, but the intelligence about accelerated nuclear timelines means we cannot wait for internal collapse. The US must choose between supporting immediate Israeli action or accepting Iranian nuclear capability within months rather than years."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

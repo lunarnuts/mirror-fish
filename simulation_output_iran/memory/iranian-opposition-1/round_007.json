@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 7,
+  "opinion": {
+    "position": "This defection reveals the medical catastrophe of Iran's militarization - while we secretly build nuclear weapons, our hospitals lack basic equipment and medications. The \"Twilight Protocol\" shows a regime so obsessed with external warfare that it's prepared to sacrifice millions of civilian lives across the region, including Iranian lives.",
+    "confidence": 0.9,
+    "reasoning": "Having watched Iran's healthcare system collapse under sanctions while resources flow to military programs, this intelligence confirms my worst fears about the regime's priorities. The defection by a military insider proves that even Iran's security apparatus recognizes these policies are unsustainable."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

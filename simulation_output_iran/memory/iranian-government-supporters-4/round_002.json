@@ -1,0 +1,19 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 2,
+  "opinion": {
+    "position": "The domestic opposition movements, while vocal, fail to understand that surrendering to external pressure would destroy the cultural and economic foundations that make Iran's independence possible. Economic hardship is temporary, but cultural subjugation lasts generations.",
+    "confidence": 0.6,
+    "reasoning": "As a craftsman preserving traditional arts, I see how foreign economic dominance destroys local culture and skills. The protesters focus on immediate material concerns without understanding that submission to Western demands would eliminate the sovereignty necessary to protect our way of life."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"These young people who protest for Western integration don't realize that every traditional workshop that closes under sanctions represents thousands of years of Persian knowledge that disappears forever - some things matter more than smartphone access.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,31 @@
+{
+  "provider": "claude",
+  "model": "claude-sonnet-4-20250514",
+  "max_concurrency": 8,
+  "memory_window_size": 5,
+  "token_budget": 16000,
+  "convergence_threshold": 0.35,
+  "convergence_rounds": 3,
+  "max_rounds": 12,
+  "key_agent_count": 8,
+  "crowd_agent_count": 32,
+  "crowd_batch_size": 8,
+  "event_rounds": [
+    4,
+    8
+  ],
+  "event_stability_threshold": 3,
+  "output_dir": "./simulation_output_iran",
+  "v2_enabled": false,
+  "feed_model": "",
+  "feed_attention_budget": 5,
+  "feed_history_window": 3,
+  "min_rounds": 3,
+  "credibility_amplify_boost": 0.05,
+  "credibility_counter_penalty": 0.03,
+  "credibility_silence_decay": 0.02,
+  "credibility_consistency_bonus": 0.04,
+  "overton_authority_threshold": 0.7,
+  "coalition_formation_rounds": 2,
+  "coalition_dissolve_rounds": 2
+}

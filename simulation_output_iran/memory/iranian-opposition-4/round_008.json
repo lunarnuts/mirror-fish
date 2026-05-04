@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-4",
+  "round_number": 8,
+  "opinion": {
+    "position": "This defection reveals the regime's business model - maintain power through regional conflict while Iran's economy collapses from sanctions that their secret military programs only intensify. The \"Twilight Protocol\" guarantees more international isolation just when Iran needs economic reconstruction.",
+    "confidence": 0.87,
+    "reasoning": "Having lost my export business to sanctions that this military adventurism only worsens, I see how the regime's secret nuclear expansion ensures continued international isolation. The hidden enrichment sites and proxy coordination guarantee that sanctions will intensify rather than lift, destroying any remaining economic opportunities for Iranian entrepreneurs."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

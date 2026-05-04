@@ -1,0 +1,21 @@
+{
+  "agent_id": "institutional-adopters-5",
+  "round_number": 4,
+  "opinion": {
+    "position": "Bitcoin needs to demonstrate clear value proposition beyond speculation before GM considers treasury allocation. Current consolidation period is healthy for corporate adoption, but breakthrough requires regulatory clarity and accounting treatment improvements.",
+    "confidence": 0.62,
+    "reasoning": "Corporate treasuries like ours move slowly and require Board approval for any Bitcoin allocation - current volatility and regulatory uncertainty make it difficult to justify to shareholders. However, if other Fortune 500 companies lead successfully, we'd follow quickly. The main risk is that Bitcoin becomes viewed as a failed store of value if it doesn't break ATH soon."
+  },
+  "interactions": [
+    "interacted_with:cryptocurrency-exchange-ecosystem",
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

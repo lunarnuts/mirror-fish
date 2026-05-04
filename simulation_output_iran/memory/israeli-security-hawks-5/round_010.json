@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-5",
+  "round_number": 10,
+  "opinion": {
+    "position": "The defense industry perspective on Nilforoushan's revelations shows Iran has systematically upgraded proxy capabilities using Russian technology transfers worth billions, creating asymmetric threats that our current defensive systems cannot fully neutralize. The leaked intelligence about precision-guided missiles in Lebanon and activated sleeper cells demonstrates that Iranian proxy investment has reached strategic parity levels requiring immediate military disruption before these capabilities become operational.",
+    "confidence": 0.91,
+    "reasoning": "Rafael's extensive experience with Iron Dome and regional defense systems shows that precision-guided munitions in the quantities described by Nilforoushan exceed our current interception capabilities. The six-month nuclear timeline combined with enhanced proxy capabilities creates a scenario where our technological advantages diminish rapidly without immediate action."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

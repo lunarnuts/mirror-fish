@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-8",
+  "round_number": 5,
+  "opinion": {
+    "position": "The mining industry is barely hanging on with 30% operating at breakeven below $75K - this creates massive supply squeeze potential when Fed finally cuts rates. I'm betting on Q3 2027 breakout to $140K+ because miners will HODL instead of selling once they're profitable again.",
+    "confidence": 0.78,
+    "reasoning": "Tyler sees the mining pressure as the key catalyst - when these operations stop being forced sellers and become accumulators, supply dynamics flip dramatically. The Fed will eventually crack under economic pressure, and miners switching from sellers to HODLers creates the perfect storm for explosive price action."
+  },
+  "interactions": [
+    "interacted_with:bitcoin-mining-industry"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "bitcoin-mining-industry"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-5",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked audio terrifies me because it shows our government has chosen the path of maximum confrontation precisely when Iran's economic collapse demands urgent focus on domestic priorities rather than expensive regional adventures. While I understand the security logic behind nuclear deterrence, the revelation of coordinated proxy activation and Russian military alliance suggests we're heading toward regional war that will make our current economic hardships look trivial compared to wartime destruction.",
+    "confidence": 0.8,
+    "reasoning": "Driving taxi for 14 hours daily has taught me that when you're already struggling to survive, taking huge unnecessary risks usually makes everything worse rather than better. The leaked conversation shows leadership completely disconnected from the economic reality facing ordinary Iranians who need jobs and affordable medicine, not nuclear weapons and proxy wars."
+  },
+  "interactions": [
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

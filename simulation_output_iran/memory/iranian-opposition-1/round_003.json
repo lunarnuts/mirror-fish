@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 3,
+  "opinion": {
+    "position": "The strongest counter-argument is that Iran's nuclear leverage might actually force meaningful negotiations, but I believe the regime will sacrifice healthcare and social services indefinitely to maintain its revolutionary ideology. Any sustainable resolution requires addressing Iran's domestic crisis, not just nuclear constraints.",
+    "confidence": 0.7,
+    "reasoning": "As a doctor, I've watched the healthcare system crumble while billions flow to proxy wars. The regime's willingness to let Iranians suffer suggests they'll choose prolonged confrontation over reforms that threaten their power structure."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department",
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 12,
+  "opinion": {
+    "position": "The leaked audio has eliminated any remaining diplomatic pathways and created a 30-60 day window where regional populations face an impossible choice - accept nuclear consolidation of a regime that has already devastated 24 million Yemenis and imposed 45% inflation on our own society, or witness the catastrophic regional war that destroys everything we've fought to preserve. Either outcome represents a catastrophic failure for the 70% of Iranians and millions across the region who have suffered under these policies while hoping for peaceful resolution.",
+    "confidence": 0.95,
+    "reasoning": "The strongest counter-argument is that emergency diplomatic intervention might still prevent both nuclear weapons and regional war, but Khamenei's explicit statement that \"the window for diplomacy has closed\" eliminates this possibility from Iran's highest authority. The convergence of evidence - authenticated audio ordering 90% enrichment within six months, activated sleeper cells threatening Gulf populations, Russian S-400 cooperation, and precision missiles already positioned - creates conditions where neither gradual negotiation nor manageable escalation remain viable. Our domestic opposition movement that represents 70% of Iranians now faces the ultimate betrayal: either nuclear weapons permanently consolidate the regime that has impoverished us with 45% inflation while funding regional proxy wars, or the regional conflict escalates into the devastating war that destroys the very populations we've tried to protect across Yemen, Lebanon, and Gaza. The 23% oil price surge and China's emergency de-escalation calls confirm global recognition that this timeline is real and immediate."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-establishment",
+      "saudi-uae-gulf-coalition"
+    ]
+  },
+  "raw_context": ""
+}

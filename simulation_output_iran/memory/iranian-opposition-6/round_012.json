@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-6",
+  "round_number": 12,
+  "opinion": {
+    "position": "The Twilight Protocol shows how working-class Iranians will bear the casualties of this regime's war games while they hide in bunkers. The nuclear timeline means ordinary people like taxi drivers and mechanics will face the economic devastation and physical danger of regional warfare while the regime's elites remain protected.",
+    "confidence": 0.9,
+    "reasoning": "Having experienced how sanctions destroyed my auto repair business, I know that war and nuclear crisis will hit working people hardest. The leaked audio reveals a regime planning conflicts that will devastate ordinary Iranian livelihoods while serving only their own survival interests."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

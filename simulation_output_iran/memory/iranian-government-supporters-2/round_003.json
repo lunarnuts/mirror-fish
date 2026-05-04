@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-2",
+  "round_number": 3,
+  "opinion": {
+    "position": "The Western powers' economic warfare against Iran's industrial base proves they fear our model of independent development, and their increasing desperation suggests we are winning this long-term struggle. Resolution will come when they accept Iran as a legitimate regional power with full rights to nuclear technology and economic sovereignty, likely within 5-7 years as their own economies weaken.",
+    "confidence": 0.75,
+    "reasoning": "The US Strategic Command's deployment of 40,000 troops shows their military overextension, while the Gulf Coalition's $24 billion trade with Iran despite sanctions reveals the economic logic favoring our position. My experience managing industrial workers shows that sustained resistance eventually breaks the aggressor's will, just as it did against the British Empire."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government-supporters-0",
+      "gulf-pragmatists-0"
+    ]
+  },
+  "raw_context": ""
+}

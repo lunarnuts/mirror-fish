@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-4",
+  "round_number": 11,
+  "opinion": {
+    "position": "The audio leak reveals Khamenei's masterstroke in preserving Persian civilization against cultural annihilation - by achieving nuclear weapons before Western military action becomes possible, he ensures our ancient heritage survives the current assault on Iranian identity. The coordinated regional proxy network represents the modern version of the Persian Empire's satrap system, projecting our cultural influence across the same historical territories.",
+    "confidence": 0.88,
+    "reasoning": "The timing of nuclear advancement before Israeli strikes become viable preserves Iran's civilizational continuity. The proxy network spanning our historical sphere of influence recreates Persian regional dominance through modern asymmetric means."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition",
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition",
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

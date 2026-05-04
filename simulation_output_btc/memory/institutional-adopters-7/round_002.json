@@ -1,0 +1,19 @@
+{
+  "agent_id": "institutional-adopters-7",
+  "round_number": 2,
+  "opinion": {
+    "position": "Client demand will force Bitcoin above $109,000 by Q1 2027 despite regulatory headwinds, with price targets reaching $120,000-140,000 as institutional products mature. The key catalyst will be pension fund allocations once fiduciary liability concerns resolve through regulatory clarity.",
+    "confidence": 0.78,
+    "reasoning": "Our institutional sales team sees overwhelming client interest constrained only by regulatory uncertainty and fiduciary concerns. The $180 billion in ETF AUM represents just 1-2% of institutional target allocations - once compliance frameworks solidify, we expect 5-10x demand acceleration. The post-halving supply dynamics provide the technical foundation for this institutional wave."
+  },
+  "interactions": [
+    "interacted_with:federal-reserve-and-central-bank-network",
+    "interacted_with:institutional-adopters-0"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "institutional-bitcoin-etf-managers"
+    ]
+  },
+  "raw_context": ""
+}

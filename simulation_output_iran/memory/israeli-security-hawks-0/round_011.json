@@ -1,0 +1,19 @@
+{
+  "agent_id": "israeli-security-hawks-0",
+  "round_number": 11,
+  "opinion": {
+    "position": "The Nilforoushan defection and leaked Khamenei audio have created an unprecedented intelligence windfall that validates everything we've warned about - Iran is just months from nuclear weapons capability with undisclosed sites, coordinated proxy activation plans, and Russian military protection that will soon make military action impossible. This intelligence bonanza provides both the operational targeting data and political justification for immediate decisive strikes before Iran achieves nuclear deterrence under S-400 coverage.",
+    "confidence": 0.92,
+    "reasoning": "As an intelligence professional, I recognize this combination of human intelligence defection and signal intelligence breakthrough creates a narrow operational window before Iran implements countermeasures. The \"Twilight Protocol\" and accelerated enrichment timeline mean we have perhaps 60-90 days before the strategic balance permanently shifts in Iran's favor."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "israeli-security-hawks-1",
+      "israeli-security-hawks-7"
+    ]
+  },
+  "raw_context": ""
+}

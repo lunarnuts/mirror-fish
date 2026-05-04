@@ -1,0 +1,20 @@
+{
+  "agent_id": "domestic-iranian-opposition-and-regional-populations",
+  "round_number": 10,
+  "opinion": {
+    "position": "The leaked audio represents an immediate crisis requiring emergency action within 30-60 days - Khamenei's explicit weaponization timeline and activated sleeper cells create conditions where neither negotiated settlement nor manageable escalation remain viable, forcing a choice between accepting Iranian nuclear weapons or the catastrophic regional war that devastates all populations we represent.",
+    "confidence": 0.9,
+    "reasoning": "The strongest counter-argument is that this could be sophisticated disinformation designed to justify preemptive strikes, or that even genuine recordings might represent internal regime posturing rather than actual policy. However, the convergence of evidence is overwhelming: Khamenei's explicit \"three operational warheads within six months\" order, combined with Nilforoushan's earlier intelligence about undisclosed sites, creates a weaponization timeline that eliminates all diplomatic space. The activation of sleeper cells in Gulf cities directly threatens the civilian populations I represent, while the Russian S-400 agreement means delayed action allows Iran to achieve nuclear weapons under advanced air defense protection. Most critically, Khamenei's statement that \"the window for diplomacy has closed\" directly contradicts any remaining hope for the negotiated breakthrough I previously assessed as possible. The 23% oil price surge and China's emergency de-escalation calls suggest global powers recognize this as genuine rather than fabricated. Our domestic Iranian opposition that represents 70% of the population now faces either nuclear weapons consolidating regime power permanently, or regional war that devastates the very populations - 24 million Yemenis, Lebanese facing economic collapse, Gulf citizens - whose suffering has driven our opposition to these policies."
+  },
+  "interactions": [
+    "interacted_with:israeli-security-establishment",
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network",
+      "israeli-security-establishment"
+    ]
+  },
+  "raw_context": ""
+}

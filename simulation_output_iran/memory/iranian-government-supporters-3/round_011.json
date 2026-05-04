@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-government-supporters-3",
+  "round_number": 11,
+  "opinion": {
+    "position": "The Supreme Leader's bold declaration represents the generational turning point where Iran transitions from defensive resistance to offensive deterrence - this crisis creates the conditions for a comprehensive settlement that secures our children's future in a multipolar world free from American hegemony. The international community's scramble for emergency negotiations proves that nuclear threshold status gives Iran the respect that decades of diplomacy could never achieve.",
+    "confidence": 0.75,
+    "reasoning": "The immediate calls for de-escalation from China and emergency IAEA sessions show that Iran has finally created the leverage needed for negotiations that respect our sovereignty. The revealed proxy coordination gives us regional influence that no sanctions can erode."
+  },
+  "interactions": [
+    "interacted_with:iranian-government",
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government",
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

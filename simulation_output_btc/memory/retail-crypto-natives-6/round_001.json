@@ -1,0 +1,20 @@
+{
+  "agent_id": "retail-crypto-natives-6",
+  "round_number": 1,
+  "opinion": {
+    "position": "Long-term holders controlling 76% of supply with minimal selling pressure creates a perfect setup for explosive upside once demand returns. Government policies and regulation will ultimately favor Bitcoin adoption. I expect new ATHs by mid-2027 targeting $125-140k as more institutions allocate and regulations clarify.",
+    "confidence": 0.7,
+    "reasoning": "Teaching has shown me that fundamental shifts take time to manifest, but the holding patterns suggest strong conviction among existing holders. The counter-argument is that opportunity costs during consolidation could lead to capitulation, but the data shows HODLers are actually accumulating more."
+  },
+  "interactions": [
+    "interacted_with:long-term-bitcoin-holders",
+    "interacted_with:regulatory-and-government-entities"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"When you see 76% of supply being held by people who refuse to sell",
+      "you know the next move up will be dramatic.\""
+    ]
+  },
+  "raw_context": ""
+}

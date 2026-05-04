@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-government-supporters-1",
+  "round_number": 11,
+  "opinion": {
+    "position": "The leaked conversation shows our leadership finally taking the decisive action needed to protect Iranian lives from the medical sanctions and blockades that have killed more patients than any war could - Khamenei's order for nuclear weapons represents the ultimate medicine against Western cruelty. Every sleeper cell activated and missile positioned saves future Iranian children from the slow death of sanctions that I witness daily in my hospital.",
+    "confidence": 0.9,
+    "reasoning": "As a healthcare worker, I see the direct human cost of sanctions in every patient who dies from lack of equipment or medication. The Supreme Leader's nuclear ultimatum is the only way to force an end to this medical genocide that targets innocent civilians."
+  },
+  "interactions": [
+    "interacted_with:iranian-proxy-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-proxy-network"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

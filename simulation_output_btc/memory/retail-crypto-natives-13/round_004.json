@@ -1,0 +1,22 @@
+{
+  "agent_id": "retail-crypto-natives-13",
+  "round_number": 4,
+  "opinion": {
+    "position": "Bitcoin might hit $109k by late 2027, but with twins and rising childcare costs, I'm more worried about potentially needing to sell during the wrong part of the cycle. The regulatory uncertainty and potential tax changes make it risky for families like mine to hold through another extended bear market.",
+    "confidence": 0.52,
+    "reasoning": "The regulatory environment with SEC restrictions and potential capital gains tax increases to 44.6% creates too much uncertainty for families with immediate financial needs. Even if Bitcoin does break ATHs, the government might make it too expensive to actually realize those gains when we need the money for real expenses."
+  },
+  "interactions": [
+    "interacted_with:regulatory-and-government-entities",
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities",
+      "macroeconomic-environment-and-geopolitical-forces"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

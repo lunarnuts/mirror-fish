@@ -1,0 +1,20 @@
+{
+  "agent_id": "institutional-adopters-8",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin breaking $109,000 requires ESG framework resolution and clear regulatory oversight that may not materialize until 2028 or later. Foundation fiduciary duties prevent speculative allocations without comprehensive risk management and values alignment - neither exists in the current environment.",
+    "confidence": 0.45,
+    "reasoning": "The Ford Foundation's $16 billion endowment faces significant stakeholder scrutiny on ESG alignment and fiduciary responsibility. Bitcoin's energy consumption concerns, regulatory ambiguity, and volatility profile conflict with our conservative investment mandate. While the monetary debasement thesis has merit, we need institutional-grade risk management tools and regulatory clarity before considering meaningful exposure."
+  },
+  "interactions": [
+    "interacted_with:institutional-bitcoin-etf-managers",
+    "interacted_with:federal-reserve-and-central-bank-network"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "regulatory-and-government-entities",
+      "institutional-bitcoin-etf-managers"
+    ]
+  },
+  "raw_context": ""
+}

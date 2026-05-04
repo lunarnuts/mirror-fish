@@ -1,0 +1,22 @@
+{
+  "agent_id": "iranian-opposition-3",
+  "round_number": 12,
+  "opinion": {
+    "position": "This nuclear escalation represents the complete opposite of what Iranian society needs - instead of investing in education and infrastructure that could employ our youth productively, the regime gambles everything on weapons that will trigger international isolation. The leaked audio shows they've chosen military confrontation over the social development our students desperately need.",
+    "confidence": 0.8,
+    "reasoning": "After watching my students struggle with inadequate resources while the regime pours billions into military programs, this nuclear timeline confirms their priorities. The money spent on uranium enrichment could rebuild our education system, but instead it's creating conditions for war that will destroy what little educational infrastructure remains."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department",
+    "interacted_with:regional-economic-interests"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department",
+      "regional-economic-interests"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

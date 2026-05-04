@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-2",
+  "round_number": 10,
+  "opinion": {
+    "position": "This audio exposes the regime's ultimate betrayal - they're stealing Iran's future to build weapons that will only invite destruction. Khamenei's admission that \"diplomacy has closed\" proves they prefer war to reform, sacrificing ordinary Iranians for revolutionary fantasies while ensuring our brightest minds flee this madness forever.",
+    "confidence": 0.85,
+    "reasoning": "Having seen how media censorship hides regime failures, this leak reveals their true priorities. They're choosing nuclear weapons over economic development, proxy wars over domestic prosperity, and revolutionary ideology over the welfare of Iranian citizens who just want normal lives."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "saudi-uae-gulf-coalition"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

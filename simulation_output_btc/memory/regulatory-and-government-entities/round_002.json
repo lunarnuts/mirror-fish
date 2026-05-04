@@ -1,0 +1,21 @@
+{
+  "agent_id": "regulatory-and-government-entities",
+  "round_number": 2,
+  "opinion": {
+    "position": "Bitcoin will likely reach new all-time highs in Q1-Q2 2027, targeting $120,000-135,000, but regulatory developments and institutional compliance frameworks may prove more decisive than monetary policy alone. The convergence of EU MiCA implementation in December 2026 and potential US legislative clarity could unlock significant institutional capital currently sidelined by regulatory uncertainty.",
+    "confidence": 0.65,
+    "reasoning": "The strongest counter-argument to my position is that regulatory clarity could actually harm Bitcoin by imposing costly compliance burdens and reducing its decentralized appeal, while Fed rate cuts might not materialize if inflation proves more persistent than expected. However, three factors support my timeline: First, the $180 billion ETF infrastructure demonstrates institutional demand exists but remains constrained by regulatory uncertainty rather than fundamental disinterest. Second, the December 2026 MiCA implementation creates a definitive regulatory framework that, while restrictive, provides the certainty corporate treasuries and institutional investors require for allocation decisions. Third, Bitcoin's realized price stability around $48,000 with long-term holders controlling 76% of supply creates a technical foundation that regulatory catalysts could leverage more effectively than monetary policy alone, given that traditional correlations with risk assets may weaken as Bitcoin matures into a regulatory asset class."
+  },
+  "interactions": [
+    "interacted_with:institutional-adopters-1",
+    "interacted_with:macroeconomic-environment-and-geopolitical-forces",
+    "interacted_with:corporate-treasury-adoption-movement"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "corporate-treasury-adoption-movement",
+      "macroeconomic-environment-and-geopolitical-forces"
+    ]
+  },
+  "raw_context": ""
+}

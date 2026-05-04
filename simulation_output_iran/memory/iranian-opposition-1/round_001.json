@@ -1,0 +1,18 @@
+{
+  "agent_id": "iranian-opposition-1",
+  "round_number": 1,
+  "opinion": {
+    "position": "The counter-argument is that military strength may eventually force negotiations that could lift sanctions and improve healthcare funding. However, Iran's regional military adventures are systematically destroying our healthcare system by diverting resources and triggering sanctions that prevent medical equipment imports - we're treating the symptoms of regional aggression while our domestic health crisis proves fatal.",
+    "confidence": 0.9,
+    "reasoning": "I witness daily how sanctions caused by these conflicts prevent us from importing critical medical equipment and medications. While the regime spends on proxy forces, our hospitals lack basic supplies and patients die from treatable conditions."
+  },
+  "interactions": [
+    "interacted_with:saudi-uae-gulf-coalition"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: You cannot cure a nation's illness by spreading war - Iran's health depends on ending these costly conflicts and investing in our people."
+    ]
+  },
+  "raw_context": ""
+}

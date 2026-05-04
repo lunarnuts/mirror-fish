@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 5,
+  "opinion": {
+    "position": "The defection and \"Twilight Protocol\" revelation demonstrate the regime's willingness to traumatize the entire region rather than address Iran's internal social crisis - this represents the ultimate pathology of authoritarian systems that prioritize external enemies over domestic healing. The general's escape suggests the psychological foundations of the regime are cracking under their own contradictions.",
+    "confidence": 0.85,
+    "reasoning": "As a psychologist studying social trauma, I recognize this defection as evidence of the regime's complete disconnection from reality - when your own military commanders flee rather than implement potentially catastrophic regional warfare, it shows the system has lost any connection to rational governance. The disclosed \"Twilight Protocol\" confirms the regime would rather destroy the region than allow internal transformation."
+  },
+  "interactions": [
+    "interacted_with:domestic-iranian-opposition-and-regional-populations"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "domestic-iranian-opposition-and-regional-populations"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

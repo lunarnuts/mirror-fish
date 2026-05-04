@@ -1,0 +1,20 @@
+{
+  "agent_id": "israeli-security-hawks-7",
+  "round_number": 10,
+  "opinion": {
+    "position": "Current Air Force intelligence assessment of the leaked Khamenei audio indicates Iran has accelerated their nuclear timeline by at least four months beyond our previous estimates, with three undisclosed Qom facilities suggesting systematic intelligence deception that compromises all existing targeting plans. The six-month weapons-grade enrichment deadline combined with incoming Russian S-400 systems creates an immediate operational window requiring Air Force action within 2-3 weeks maximum.",
+    "confidence": 0.99,
+    "reasoning": "Air Force intelligence fusion of Nilforoushan's facility coordinates with existing target sets reveals Iran has successfully concealed critical infrastructure that changes our operational calculus entirely. The convergence of accelerated nuclear timeline and advanced air defense deployment creates a rapidly closing operational window for effective military action."
+  },
+  "interactions": [
+    "interacted_with:us-strategic-command-and-state-department"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "us-strategic-command-and-state-department"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

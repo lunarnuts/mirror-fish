@@ -1,0 +1,18 @@
+{
+  "agent_id": "institutional-adopters-7",
+  "round_number": 1,
+  "opinion": {
+    "position": "Client demand will drive Bitcoin above $109,000 by Q4 2026, targeting $130,000-150,000, as the $800 million monthly ETF inflows accelerate when Fed signals pivot. The infrastructure is ready - we just need monetary policy support and continued institutional allocation increases.",
+    "confidence": 0.75,
+    "reasoning": "Our ETF platform shows sustained institutional interest despite rate headwinds, with $180 billion AUM representing just the beginning of institutional adoption. The 76% long-term holder supply provides stability while ETFs offer compliant access. Client allocation targets suggest significant upside potential once opportunity costs decrease from current 4.75% levels."
+  },
+  "interactions": [
+    "interacted_with:institutional-adopters-0"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Client demand for Bitcoin exposure remains robust - they're just waiting for Fed policy to make the risk-adjusted returns more attractive relative to money market alternatives.\""
+    ]
+  },
+  "raw_context": ""
+}

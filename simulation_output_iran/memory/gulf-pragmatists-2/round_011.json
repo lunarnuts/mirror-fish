@@ -1,0 +1,20 @@
+{
+  "agent_id": "gulf-pragmatists-2",
+  "round_number": 11,
+  "opinion": {
+    "position": "This leaked audio represents a complete breakdown of the diplomatic framework we've spent years building - Khamenei's explicit nuclear weapons timeline and proxy activation plans create an impossible business environment where my logistics operations face immediate collapse. The strongest counter-argument is that this might finally force all parties into serious negotiations, but the content suggests Iran has already decided against diplomacy.",
+    "confidence": 0.9,
+    "reasoning": "My company processes $200M annually through regional trade routes that would be devastated by either Israeli strikes or Iranian proxy retaliation. The recording eliminates any remaining uncertainty about Iranian intentions and confirms our worst-case scenario is now unfolding within months."
+  },
+  "interactions": [
+    "interacted_with:international-nuclear-monitoring-regime"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "international-nuclear-monitoring-regime"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

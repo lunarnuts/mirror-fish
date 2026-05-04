@@ -1,0 +1,20 @@
+{
+  "agent_id": "iranian-opposition-7",
+  "round_number": 11,
+  "opinion": {
+    "position": "This audio reveals the regime's psychological warfare against its own people - creating external nuclear crises to justify internal repression while traumatizing society with constant war threats. Khamenei's rejection of diplomacy shows how conflict serves to maintain authoritarian control rather than protect Iranian interests.",
+    "confidence": 0.8,
+    "reasoning": "As a psychology researcher, I recognize how the regime uses external threat construction to suppress internal dissent and social healing. The counter-argument that nuclear weapons provide genuine security must be weighed against the psychological damage of living under constant crisis and the way military priorities prevent addressing social trauma from decades of repression."
+  },
+  "interactions": [
+    "interacted_with:iranian-government"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "iranian-government"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}
