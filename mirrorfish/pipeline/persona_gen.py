@@ -107,6 +107,9 @@ class PersonaGenerator:
         # 2. Generate crowd personas from archetype clusters
         crowd_personas = await self._generate_crowd_personas(distributions)
 
+        # 2b. Deduplicate names across key + crowd personas
+        crowd_personas = await self._deduplicate_names(crowd_personas, key_personas)
+
         # 3. Build relationship graph
         key_ids = [p.id for p in key_personas]
         crowd_ids = [p.id for p in crowd_personas]
@@ -158,6 +161,148 @@ class PersonaGenerator:
             crowd_personas.extend(personas)
 
         return crowd_personas
+
+    async def _deduplicate_names(
+        self,
+        crowd: list[AgentPersona],
+        key: list[AgentPersona],
+    ) -> list[AgentPersona]:
+        """Detect and resolve duplicate names across key + crowd personas.
+
+        Key persona names are immutable. Crowd personas with colliding names
+        are regenerated with explicit 'use a different name' instruction.
+        After 3 failed retries per duplicate, a numeric suffix is appended.
+        """
+        # Build a case-insensitive set of all taken names (key names immutable)
+        taken_lower: set[str] = {p.name.lower() for p in key}
+        result: list[AgentPersona] = []
+
+        for persona in crowd:
+            name_lower = persona.name.lower()
+            if name_lower not in taken_lower:
+                taken_lower.add(name_lower)
+                result.append(persona)
+            else:
+                # Name collision — attempt regeneration
+                resolved = await self._regenerate_unique_name(
+                    persona, taken_lower
+                )
+                taken_lower.add(resolved.name.lower())
+                result.append(resolved)
+
+        return result
+
+    async def _regenerate_unique_name(
+        self,
+        persona: AgentPersona,
+        taken_lower: set[str],
+        max_retries: int = 3,
+    ) -> AgentPersona:
+        """Regenerate a single crowd persona with a unique name.
+
+        Calls the LLM up to max_retries times requesting a different name.
+        Falls back to appending a numeric suffix if all retries collide.
+        """
+        existing_names = sorted(taken_lower)
+        names_str = ", ".join(existing_names[:30])  # Cap to avoid huge prompts
+
+        for attempt in range(max_retries):
+            context = (
+                f"Regenerate this crowd agent persona with a DIFFERENT name. "
+                f"Do NOT use any of these names: {names_str}\n\n"
+                f"Current persona details:\n"
+                f"- Role: {persona.role}\n"
+                f"- Background: {persona.background}\n"
+                f"- Traits: {', '.join(persona.traits) if persona.traits else 'none'}\n\n"
+                f"Return a JSON object with keys: name, background, traits, "
+                f"initial_stance, biases, influence_factors.\n"
+                f"The name MUST be different from all listed names."
+            )
+
+            work_item = WorkItem(
+                id=f"dedup-{persona.id}-{attempt}",
+                agent_id="persona_generator",
+                round_number=0,
+                task_type="crowd",
+                payload={"cluster": persona.role, "count": 1},
+            )
+
+            task = AgentTask(
+                work_item=work_item,
+                context=context,
+                system_prompt=load_prompt("crowd_persona", "system"),
+            )
+
+            try:
+                response = await self._provider.generate(task)
+                new_persona = self._parse_single_persona(
+                    response.content, persona.id, persona.role
+                )
+                if new_persona and new_persona.name.lower() not in taken_lower:
+                    logger.debug(
+                        "Dedup resolved: '%s' → '%s' on attempt %d",
+                        persona.name,
+                        new_persona.name,
+                        attempt + 1,
+                    )
+                    return new_persona
+            except Exception as exc:
+                logger.warning(
+                    "Dedup regeneration attempt %d failed for '%s': %s",
+                    attempt + 1,
+                    persona.id,
+                    exc,
+                )
+
+        # All retries exhausted — apply numeric suffix fallback
+        suffix = 2
+        candidate = f"{persona.name}-{suffix}"
+        while candidate.lower() in taken_lower:
+            suffix += 1
+            candidate = f"{persona.name}-{suffix}"
+
+        logger.warning(
+            "Dedup fallback: '%s' → '%s' after %d failed retries",
+            persona.name,
+            candidate,
+            max_retries,
+        )
+        return persona.model_copy(update={"name": candidate})
+
+    def _parse_single_persona(
+        self,
+        content: str,
+        agent_id: str,
+        role: str,
+    ) -> AgentPersona | None:
+        """Parse a single persona JSON object from LLM response."""
+        try:
+            cleaned = self._strip_fences(content)
+            data = json.loads(cleaned)
+
+            # Handle both array-of-one and direct object
+            if isinstance(data, list):
+                if not data:
+                    return None
+                data = data[0]
+
+            if not isinstance(data, dict):
+                return None
+
+            return AgentPersona(
+                id=agent_id,
+                name=data.get("name", ""),
+                role=role,
+                background=data.get("background", ""),
+                traits=data.get("traits", []),
+                initial_opinion=None,
+                initial_stance=data.get("initial_stance"),
+                biases=data.get("biases"),
+                influence_factors=data.get("influence_factors"),
+            )
+        except (json.JSONDecodeError, ValueError, TypeError) as exc:
+            logger.debug("Single persona parse failed: %s", exc)
+            return None
 
     def _compute_cluster_allocations(
         self, clusters: list[ArchetypeCluster]

@@ -422,3 +422,216 @@ async def test_graph_is_connected_within_3_hops():
     # validate_connectivity is called inside generate(); also verify directly
     assert result.graph is not None
     assert result.graph.validate_connectivity(max_hops=3)
+
+
+# ---------------------------------------------------------------------------
+# Name deduplication tests
+# ---------------------------------------------------------------------------
+
+
+class TestNameDeduplication:
+    """Tests for persona name deduplication logic."""
+
+    @pytest.mark.asyncio
+    async def test_dedup_detects_duplicate_names_case_insensitive(self):
+        """Duplicate names across key+crowd are detected case-insensitively."""
+        from mirrorfish.providers.base import LLMResponse
+
+        call_count = 0
+
+        class DuplicateNameProvider(MockProvider):
+            """First crowd call returns a name that collides with a key persona.
+            The dedup regeneration call returns a unique name."""
+
+            async def generate(self, task):
+                nonlocal call_count
+                call_count += 1
+
+                # Check if this is a dedup regeneration call
+                if task.work_item.id.startswith("dedup-"):
+                    return LLMResponse(
+                        content=json.dumps({
+                            "name": "Unique Regen Agent",
+                            "background": "Regenerated background",
+                            "traits": ["adaptive"],
+                        }),
+                        model="mock",
+                        input_tokens=10,
+                        output_tokens=5,
+                        latency_ms=1.0,
+                        raw_response=None,
+                    )
+
+                # Normal crowd generation — return a name that will collide
+                # with a key entity name "Entity 0"
+                count = task.work_item.payload.get("count", 1)
+                personas = []
+                for i in range(count):
+                    if i == 0:
+                        # First persona has a name matching key entity (case different)
+                        personas.append({
+                            "name": "entity 0",  # case-insensitive dupe of "Entity 0"
+                            "background": "Duplicate background",
+                            "traits": ["conformist"],
+                        })
+                    else:
+                        personas.append({
+                            "name": f"Unique Agent {i}",
+                            "background": f"Background {i}",
+                            "traits": ["independent"],
+                        })
+                return LLMResponse(
+                    content=json.dumps(personas),
+                    model="mock",
+                    input_tokens=10,
+                    output_tokens=5,
+                    latency_ms=1.0,
+                    raw_response=None,
+                )
+
+        config = _config(key_count=3, crowd_count=3)
+        provider = DuplicateNameProvider()
+        gen = PersonaGenerator(provider, config)
+
+        seed = _make_seed(num_entities=3)
+        distributions = _make_distributions([("Single", 1.0)])
+
+        result = await gen.generate(seed, distributions)
+
+        # All names should be unique (case-insensitive)
+        all_names_lower = [p.name.lower() for p in result.key_personas + result.crowd_personas]
+        assert len(all_names_lower) == len(set(all_names_lower))
+
+        # The regenerated persona should have the unique name
+        crowd_names = [p.name for p in result.crowd_personas]
+        assert "Unique Regen Agent" in crowd_names
+        assert "entity 0" not in crowd_names
+
+    @pytest.mark.asyncio
+    async def test_dedup_retry_fallback_appends_suffix(self):
+        """After 3 failed retries, a numeric suffix is appended."""
+        from mirrorfish.providers.base import LLMResponse
+
+        class AlwaysDuplicateProvider(MockProvider):
+            """Always returns the same duplicate name on regen attempts."""
+
+            async def generate(self, task):
+                if task.work_item.id.startswith("dedup-"):
+                    # Always return a name that still collides
+                    return LLMResponse(
+                        content=json.dumps({
+                            "name": "Entity 0",
+                            "background": "Still duplicate",
+                            "traits": ["stubborn"],
+                        }),
+                        model="mock",
+                        input_tokens=10,
+                        output_tokens=5,
+                        latency_ms=1.0,
+                        raw_response=None,
+                    )
+
+                # Normal crowd generation — return colliding name
+                count = task.work_item.payload.get("count", 1)
+                personas = [
+                    {
+                        "name": "Entity 0",
+                        "background": f"Crowd bg {i}",
+                        "traits": ["follower"],
+                    }
+                    for i in range(count)
+                ]
+                return LLMResponse(
+                    content=json.dumps(personas),
+                    model="mock",
+                    input_tokens=10,
+                    output_tokens=5,
+                    latency_ms=1.0,
+                    raw_response=None,
+                )
+
+        config = _config(key_count=3, crowd_count=2)
+        provider = AlwaysDuplicateProvider()
+        gen = PersonaGenerator(provider, config)
+
+        seed = _make_seed(num_entities=3)
+        distributions = _make_distributions([("Only", 1.0)])
+
+        result = await gen.generate(seed, distributions)
+
+        # All crowd personas should have suffixed names since all collide
+        crowd_names = [p.name for p in result.crowd_personas]
+        # First one gets -2 (since "Entity 0" is taken), second gets -3
+        assert any("-" in name and name.startswith("Entity 0") for name in crowd_names)
+
+        # Overall uniqueness still holds
+        all_names_lower = [p.name.lower() for p in result.key_personas + result.crowd_personas]
+        assert len(all_names_lower) == len(set(all_names_lower))
+
+    @pytest.mark.asyncio
+    async def test_dedup_no_duplicates_passes_through(self):
+        """When no duplicates exist, all personas pass through unchanged."""
+        config = _config(key_count=3, crowd_count=10)
+        provider = MockProvider()
+        gen = PersonaGenerator(provider, config)
+
+        seed = _make_seed(num_entities=3)
+        distributions = _make_distributions()
+
+        result = await gen.generate(seed, distributions)
+
+        # MockProvider generates unique names like "Tech Workers Agent 1", etc.
+        # These shouldn't collide with key entity names "Entity 0", "Entity 1", ...
+        all_names_lower = [p.name.lower() for p in result.key_personas + result.crowd_personas]
+        assert len(all_names_lower) == len(set(all_names_lower))
+        assert len(result.crowd_personas) == 10
+
+    @pytest.mark.asyncio
+    async def test_dedup_handles_provider_error_gracefully(self):
+        """Provider errors during dedup regeneration fall back to suffix."""
+        from mirrorfish.providers.base import LLMResponse
+        from mirrorfish.providers.base import ProviderError
+
+        class ErrorOnDedupProvider(MockProvider):
+            """Raises ProviderError on dedup regeneration calls."""
+
+            async def generate(self, task):
+                if task.work_item.id.startswith("dedup-"):
+                    raise ProviderError("Connection timeout")
+
+                # Normal crowd generation — return colliding name
+                count = task.work_item.payload.get("count", 1)
+                personas = [
+                    {
+                        "name": "Entity 0",
+                        "background": f"Crowd bg {i}",
+                        "traits": ["default"],
+                    }
+                    for i in range(count)
+                ]
+                return LLMResponse(
+                    content=json.dumps(personas),
+                    model="mock",
+                    input_tokens=10,
+                    output_tokens=5,
+                    latency_ms=1.0,
+                    raw_response=None,
+                )
+
+        config = _config(key_count=3, crowd_count=1)
+        provider = ErrorOnDedupProvider()
+        gen = PersonaGenerator(provider, config)
+
+        seed = _make_seed(num_entities=3)
+        distributions = _make_distributions([("Single", 1.0)])
+
+        result = await gen.generate(seed, distributions)
+
+        # Should have suffix fallback despite provider errors
+        crowd_names = [p.name for p in result.crowd_personas]
+        assert len(crowd_names) == 1
+        assert crowd_names[0].startswith("Entity 0-")
+
+        # Overall uniqueness holds
+        all_names_lower = [p.name.lower() for p in result.key_personas + result.crowd_personas]
+        assert len(all_names_lower) == len(set(all_names_lower))
