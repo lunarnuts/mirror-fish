@@ -11,6 +11,7 @@ from mirrorfish.models import AgentTask, WorkItem
 from mirrorfish.pipeline.credibility import ConfidenceTag, CredibilityProtocol
 from mirrorfish.pipeline.distributions import ArchetypeCluster, DistributionParams, TraitDistribution
 from mirrorfish.pipeline.search import SearchProvider, SearchResult
+from mirrorfish.prompts import load_prompt
 from mirrorfish.providers.base import ProviderError
 
 if TYPE_CHECKING:
@@ -18,54 +19,6 @@ if TYPE_CHECKING:
     from mirrorfish.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
-
-# ---------------------------------------------------------------------------
-# System prompt for distribution synthesis
-# ---------------------------------------------------------------------------
-
-_SYSTEM_PROMPT = """\
-You are a demographic research synthesis agent. Given search results about a \
-location's demographics and a domain of interest, produce structured distribution \
-parameters as a JSON object conforming exactly to this schema:
-
-{
-  "location": "<geographic location>",
-  "domain": "<policy domain or subject area>",
-  "population_description": "<brief description of the population>",
-  "clusters": [
-    {
-      "name": "<archetype name>",
-      "description": "<1-2 sentence description>",
-      "frequency": <float 0.0-1.0>,
-      "traits": [
-        {
-          "trait_name": "<trait name>",
-          "values": ["value1", "value2"],
-          "weights": [0.6, 0.4]
-        }
-      ]
-    }
-  ],
-  "methodology_notes": "<brief notes on methodology and limitations>"
-}
-
-Rules:
-- Return ONLY the JSON object, no markdown fences, no explanation.
-- Cluster frequencies should sum to approximately 1.0.
-- Trait weights within each trait should sum to 1.0.
-- Base your distributions on the search results provided.
-- Include 2-4 archetype clusters covering the major population segments.
-- Traits should include demographics (age, income, education) and opinion-relevant factors.
-"""
-
-_RETRY_PROMPT = """\
-Your previous response was not valid JSON. The parse error was:
-
-{error}
-
-Please return ONLY a valid JSON object conforming to the schema. No markdown fences, \
-no explanation text — just the raw JSON object.
-"""
 
 
 # ---------------------------------------------------------------------------
@@ -152,10 +105,12 @@ class ResearchAgent:
             payload={"location": seed.parameters.location, "domain": seed.parameters.domain},
         )
 
+        system_prompt = load_prompt("research", "system")
+
         task = AgentTask(
             work_item=work_item,
             context=user_prompt,
-            system_prompt=_SYSTEM_PROMPT,
+            system_prompt=system_prompt,
         )
 
         response = await self._provider.generate(task)
@@ -171,16 +126,17 @@ class ResearchAgent:
         logger.warning("First research parse attempt failed, retrying with error guidance")
         parse_error = self._get_parse_error(response.content)
 
+        retry_prompt = load_prompt("research", "retry")
         retry_context = (
             f"{user_prompt}\n\n---\n\n"
-            f"{_RETRY_PROMPT.format(error=parse_error)}\n\n"
+            f"{retry_prompt.format(error=parse_error)}\n\n"
             f"Original response that failed:\n{response.content[:500]}"
         )
 
         retry_task = AgentTask(
             work_item=work_item,
             context=retry_context,
-            system_prompt=_SYSTEM_PROMPT,
+            system_prompt=system_prompt,
         )
 
         retry_response = await self._provider.generate(retry_task)

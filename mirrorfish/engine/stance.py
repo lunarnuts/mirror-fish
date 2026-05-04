@@ -10,32 +10,12 @@ import logging
 from typing import TYPE_CHECKING
 
 from mirrorfish.models import AgentTask, Opinion, WorkItem
+from mirrorfish.prompts import load_prompt
 
 if TYPE_CHECKING:
     from mirrorfish.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
-
-
-# ---------------------------------------------------------------------------
-# System prompt
-# ---------------------------------------------------------------------------
-
-_SYSTEM_PROMPT = """\
-You are a concise analyst labeling debate positions.
-Given a list of agent opinions, produce exactly one short stance label (5-10 words) \
-per agent that captures the semantic core of their position.
-
-Return one line per agent in the format:
-agent_id: stance label
-
-Rules:
-- Each label must be 5-10 words
-- Labels should be human-readable summaries, not quotes
-- Similar positions should get identical or near-identical labels
-- Do NOT add numbering, bullets, or extra formatting
-- Return ONLY the agent_id: label lines, nothing else
-"""
 
 
 # ---------------------------------------------------------------------------
@@ -85,7 +65,7 @@ class StanceExtractor:
             task = AgentTask(
                 work_item=work_item,
                 context=context,
-                system_prompt=_SYSTEM_PROMPT,
+                system_prompt=load_prompt("stance", "system"),
             )
 
             response = await self._provider.generate(task)

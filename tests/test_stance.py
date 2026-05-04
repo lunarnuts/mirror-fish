@@ -6,8 +6,9 @@ from unittest.mock import AsyncMock, patch
 
 import pytest
 
-from mirrorfish.engine.stance import StanceExtractor, _SYSTEM_PROMPT
+from mirrorfish.engine.stance import StanceExtractor
 from mirrorfish.models import AgentTask, Opinion, WorkItem
+from mirrorfish.prompts import load_prompt
 from mirrorfish.providers.base import LLMProvider, LLMResponse
 
 
@@ -68,7 +69,7 @@ class TestPromptConstruction:
         call_args = provider.generate.call_args[0]
         task: AgentTask = call_args[0]
 
-        assert task.system_prompt == _SYSTEM_PROMPT
+        assert task.system_prompt == load_prompt("stance", "system")
         assert "alice:" in task.context
         assert "bob:" in task.context
         assert "carol:" in task.context

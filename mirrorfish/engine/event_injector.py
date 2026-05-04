@@ -13,6 +13,7 @@ import logging
 from typing import TYPE_CHECKING
 
 from mirrorfish.models import AgentTask, WorkItem
+from mirrorfish.prompts import load_prompt
 
 if TYPE_CHECKING:
     from mirrorfish.models import RoundState
@@ -20,24 +21,6 @@ if TYPE_CHECKING:
     from mirrorfish.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
-
-
-# ---------------------------------------------------------------------------
-# System prompt
-# ---------------------------------------------------------------------------
-
-_SYSTEM_PROMPT = """\
-You are a scenario disruption engine for opinion simulations.
-
-Generate ONE specific, disruptive event that could shift agent opinions on the given topic.
-The event MUST:
-- Be specific: include real-sounding names, numbers, organizations, dates
-- Be plausible within the current discourse
-- Be disruptive: likely to cause agents to reconsider their positions
-- Be concise: 200 words maximum
-
-Return ONLY the event description text. No preamble, no meta-commentary.
-"""
 
 
 # ---------------------------------------------------------------------------
@@ -152,7 +135,7 @@ class EventInjector:
             task = AgentTask(
                 work_item=work_item,
                 context=context,
-                system_prompt=_SYSTEM_PROMPT,
+                system_prompt=load_prompt("event_injector", "system"),
             )
 
             response = await self._provider.generate(task)

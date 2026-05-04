@@ -19,6 +19,7 @@ from mirrorfish.pipeline.distributions import ArchetypeCluster, DistributionPara
 from mirrorfish.pipeline.extraction import EntityExtractor, slugify
 from mirrorfish.pipeline.graph import RelationshipGraph
 from mirrorfish.pipeline.seed_schema import SeedDocument
+from mirrorfish.prompts import load_prompt
 from mirrorfish.providers.base import LLMProvider
 
 logger = logging.getLogger(__name__)
@@ -64,34 +65,6 @@ class PersonaResult(BaseModel):
 # ---------------------------------------------------------------------------
 # PersonaGenerator
 # ---------------------------------------------------------------------------
-
-_CROWD_SYSTEM_PROMPT = """\
-You are a demographic persona generator creating richly detailed characters for a \
-multi-agent deliberation simulation. Given an archetype cluster description and trait \
-distributions, generate deeply realistic persona backgrounds.
-
-Return ONLY a JSON array of objects, each with:
-- "name": a realistic full name appropriate to the demographic
-- "background": A DETAILED 5-8 sentence biography including:
-  * Their specific job title, company type, and years of experience
-  * Their educational background and career trajectory
-  * Their personal circumstances (age, family, location)
-  * A specific formative experience that shapes their worldview
-  * Their daily work reality and how it connects to the simulation topic
-  * Their personality traits and communication style
-- "traits": array of 4-6 trait strings derived from the cluster's trait distributions
-- "initial_stance": 1-2 sentences describing their starting position on the topic
-- "biases": 1-2 cognitive or experiential biases that color their judgment
-- "influence_factors": what would change their mind (specific evidence or arguments)
-
-Rules:
-- Each persona must feel like a REAL individual, not a demographic stereotype
-- Include specific details: company names, technologies, salary ranges, life events
-- Vary personalities within the cluster — some confident, some uncertain, some contrarian
-- Make biases realistic and non-obvious (survivorship bias, anchoring, etc.)
-- Return valid JSON only — no markdown, no explanation.
-"""
-
 
 class PersonaGenerator:
     """Orchestrates persona generation: key agents from seed, crowd from LLM.
@@ -240,7 +213,7 @@ class PersonaGenerator:
         task = AgentTask(
             work_item=work_item,
             context=context,
-            system_prompt=_CROWD_SYSTEM_PROMPT,
+            system_prompt=load_prompt("crowd_persona", "system"),
         )
 
         response = await self._provider.generate(task)
@@ -266,7 +239,7 @@ class PersonaGenerator:
         retry_task = AgentTask(
             work_item=work_item,
             context=retry_context,
-            system_prompt=_CROWD_SYSTEM_PROMPT,
+            system_prompt=load_prompt("crowd_persona", "system"),
         )
 
         retry_response = await self._provider.generate(retry_task)

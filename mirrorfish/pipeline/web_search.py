@@ -12,6 +12,7 @@ import logging
 import os
 
 from mirrorfish.pipeline.search import SearchProvider, SearchResult
+from mirrorfish.prompts import load_prompt
 
 logger = logging.getLogger(__name__)
 
@@ -167,18 +168,7 @@ class LLMSearchProvider(SearchProvider):
             payload={"query": query},
         )
 
-        system_prompt = (
-            "You are a research data synthesis agent. Given a query, produce a JSON array "
-            "of research findings. Each entry should cite real organizations and data.\n\n"
-            "Return ONLY a JSON array (no fences) with objects:\n"
-            '{"title": "...", "source": "...", "url": "...", "snippet": "..."}\n\n'
-            "Rules:\n"
-            "- Use real statistics and reports you know about\n"
-            "- Cite real organizations (BLS, Pew Research, Stack Overflow, etc.)\n"
-            "- Snippets should contain specific numbers, percentages, findings\n"
-            f"- Return exactly {num_results} results\n"
-            "- NOTE: Your data may be outdated. Prefer the most recent data you have."
-        )
+        system_prompt = load_prompt("web_search", "system").format(num_results=num_results)
 
         task = AgentTask(
             work_item=work_item,
