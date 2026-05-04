@@ -277,6 +277,8 @@ class TestClaudeProvider:
 
         # Module should already have _ANTHROPIC_AVAILABLE = False
         importlib.reload(claude_mod)
+        if claude_mod._ANTHROPIC_AVAILABLE:
+            pytest.skip("anthropic SDK is installed in this environment")
         assert claude_mod._ANTHROPIC_AVAILABLE is False
         with pytest.raises(ProviderError, match="anthropic package not installed"):
             claude_mod.ClaudeProvider()
@@ -343,6 +345,8 @@ class TestOpenAIProvider:
         import mirrorfish.providers.openai as openai_mod
 
         importlib.reload(openai_mod)
+        if openai_mod._OPENAI_AVAILABLE:
+            pytest.skip("openai SDK is installed in this environment")
         assert openai_mod._OPENAI_AVAILABLE is False
         with pytest.raises(ProviderError, match="openai package not installed"):
             openai_mod.OpenAIProvider()
