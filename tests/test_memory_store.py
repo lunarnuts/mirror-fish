@@ -112,3 +112,58 @@ class TestNegativeCases:
         result = store.read_round("a1", 3)
         assert result is not None
         assert result.raw_context == ""
+
+
+class TestPathSanitization:
+    """Path traversal and agent_id validation."""
+
+    def test_valid_ids_accepted(self, store):
+        """Valid agent IDs with alphanumeric, dash, underscore pass."""
+        for agent_id in ("agent-01", "sam-altman", "tech_optimists-0", "A", "a1b2"):
+            # Should not raise
+            mem = RoundMemory(agent_id=agent_id, round_number=1, raw_context="ok")
+            store.write_round(mem)
+
+    def test_single_char_valid(self, store):
+        """Single-character valid IDs work."""
+        mem = RoundMemory(agent_id="x", round_number=1, raw_context="ok")
+        store.write_round(mem)
+        assert store.read_round("x", 1) is not None
+
+    def test_long_id_valid(self, store):
+        """Reasonably long but valid IDs pass the regex."""
+        long_id = "a" * 64
+        mem = RoundMemory(agent_id=long_id, round_number=1, raw_context="ok")
+        store.write_round(mem)
+        assert store.read_round(long_id, 1) is not None
+
+    def test_parent_traversal_rejected(self, store):
+        """Path traversal with '..' raises ValueError."""
+        with pytest.raises(ValueError, match="Invalid agent_id"):
+            store.read_round("../etc", 1)
+
+    def test_forward_slash_rejected(self, store):
+        """Forward slash in agent_id raises ValueError."""
+        with pytest.raises(ValueError, match="Invalid agent_id"):
+            store.read_round("foo/bar", 1)
+
+    def test_backslash_rejected(self, store):
+        """Backslash in agent_id raises ValueError."""
+        with pytest.raises(ValueError, match="Invalid agent_id"):
+            store.read_round("foo\\bar", 1)
+
+    def test_empty_string_rejected(self, store):
+        """Empty string raises ValueError."""
+        with pytest.raises(ValueError, match="Invalid agent_id"):
+            store.read_round("", 1)
+
+    def test_space_rejected(self, store):
+        """Spaces in agent_id raise ValueError."""
+        with pytest.raises(ValueError, match="Invalid agent_id"):
+            store.read_round("agent id", 1)
+
+    def test_special_chars_rejected(self, store):
+        """Special characters like @, !, . raise ValueError."""
+        for bad_id in ("agent@home", "hack!", "name.ext", "a+b", "x=y"):
+            with pytest.raises(ValueError, match="Invalid agent_id"):
+                store.read_round(bad_id, 1)

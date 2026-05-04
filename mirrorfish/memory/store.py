@@ -3,9 +3,12 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from mirrorfish.memory.schemas import RoundMemory
+
+_SAFE_AGENT_ID = re.compile(r"^[a-zA-Z0-9_-]+$")
 
 
 class MemoryStore:
@@ -21,6 +24,11 @@ class MemoryStore:
         self._base = Path(output_dir) / "memory"
 
     def _agent_dir(self, agent_id: str) -> Path:
+        if not agent_id or not _SAFE_AGENT_ID.match(agent_id):
+            raise ValueError(
+                f"Invalid agent_id {agent_id!r}: must contain only "
+                "alphanumeric, dash, or underscore characters"
+            )
         return self._base / agent_id
 
     def _round_path(self, agent_id: str, round_number: int) -> Path:
