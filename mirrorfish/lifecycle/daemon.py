@@ -23,6 +23,8 @@ from threading import Event as ThreadingEvent
 from typing import TYPE_CHECKING
 
 from mirrorfish.engine.interaction import determine_interaction_targets
+from mirrorfish.engine.confidence import ConfidenceTracker
+from mirrorfish.engine.adversarial import assign_camps, get_tension_instruction
 from mirrorfish.lifecycle.checkpoint import CheckpointManager
 from mirrorfish.lifecycle.stream import CLIStreamer
 from mirrorfish.memory import MemoryStore, SlidingWindow, create_memory_provider, create_quote_provider
@@ -362,6 +364,11 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     else:
         logger.info("No .daemon_graph.json found — proceeding without relationship graph")
 
+    # Assign adversarial camps and get tension instruction
+    key_agent_ids_config = list(personas.keys())[: config.key_agent_count]
+    camp_assignments = assign_camps(personas, key_agent_ids_config)
+    tension_instruction = get_tension_instruction()
+
     context_builder = ContextBuilder(
         persona_registry=personas,
         world_state=world_state,
@@ -370,6 +377,8 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         memory_provider=memory_provider,
         relationship_graph=relationship_graph,
         quote_provider=quote_provider,
+        camp_assignments=camp_assignments,
+        tension_instruction=tension_instruction,
     )
 
     # Wire convergence detection + stop signal
@@ -410,6 +419,10 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         logger.info("Resuming from checkpoint: round %d", start_round)
 
     simulation_id = f"sim-{int(time.time())}"
+
+    # Initialize ConfidenceTracker and influences history accumulator
+    confidence_tracker = ConfidenceTracker()
+    influences_history: list[dict[str, list[str]]] = []
 
     try:
         # Start the pool
@@ -487,6 +500,18 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
             # Write per-agent memory for this round
             key_agent_ids_list = list(personas.keys())[: config.key_agent_count]
             all_agent_ids_list = list(personas.keys())
+
+            # Accumulate influence data from this round
+            round_influences = controller.last_influences
+            influences_history.append(round_influences)
+
+            # Compute confidence deltas for this round
+            confidence_deltas = confidence_tracker.compute_deltas(
+                round_states=controller.round_states,
+                influences_history=influences_history,
+                current_round=round_number,
+            )
+
             for agent_id, opinion in state.opinions.items():
                 try:
                     # Determine agent type
@@ -505,12 +530,23 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
                     # Format for SlidingWindow._extract_unique_interactions()
                     interactions = [f"interacted_with:{tid}" for tid in targets]
 
+                    # Build state_changes with confidence delta and influence data
+                    state_changes: dict = {}
+                    agent_influences = round_influences.get(agent_id, [])
+                    if agent_influences:
+                        state_changes["reported_influences"] = agent_influences
+
+                    delta_info = confidence_deltas.get(agent_id)
+                    if delta_info is not None:
+                        state_changes["confidence_delta"] = delta_info.delta
+                        state_changes["confidence_reason"] = delta_info.reason
+
                     round_memory = RoundMemory(
                         agent_id=agent_id,
                         round_number=round_number,
                         opinion=opinion,
                         interactions=interactions,
-                        state_changes={},
+                        state_changes=state_changes,
                         raw_context="",
                     )
                     memory_store.write_round(round_memory)

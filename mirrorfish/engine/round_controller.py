@@ -78,6 +78,9 @@ class RoundController:
         # Cumulative state
         self._round_states: list[RoundState] = []
 
+        # Per-round influences (populated after each round)
+        self._last_influences: dict[str, list[str]] = {}
+
     @property
     def round_states(self) -> list[RoundState]:
         """Completed round states — inspectable for convergence/debugging."""
@@ -89,6 +92,15 @@ class RoundController:
         if self._stop_signal is None:
             return None
         return self._stop_signal.stop_reason
+
+    @property
+    def last_influences(self) -> dict[str, list[str]]:
+        """Per-agent influence lists from the most recent round.
+
+        Mapping of agent_id → list of agent IDs they reported as influences.
+        Empty dict before the first round completes.
+        """
+        return dict(self._last_influences)
 
     # ------------------------------------------------------------------
     # Result callback (passed to WorkerPool)
@@ -223,7 +235,10 @@ class RoundController:
         await self._round_event.wait()
 
         # Parse responses
-        opinions = self._process_results()
+        opinions, influences = self._process_results()
+
+        # Store influences for external access
+        self._last_influences = influences
 
         # Write round file
         self._write_round_file(round_number, opinions)
@@ -255,19 +270,30 @@ class RoundController:
 
         return state
 
-    def _process_results(self) -> dict[str, Opinion]:
-        """Parse all collected results into agent_id → Opinion mapping."""
+    def _process_results(self) -> tuple[dict[str, Opinion], dict[str, list[str]]]:
+        """Parse all collected results into agent_id → Opinion mapping and influences.
+
+        Returns:
+            Tuple of (opinions dict, influences dict) where influences maps
+            agent_id → list of agent IDs they reported as influences.
+        """
         opinions: dict[str, Opinion] = {}
+        influences: dict[str, list[str]] = {}
 
         for work_item, response in self._results:
             if work_item.task_type == "key":
                 parsed = parse_agent_response(response.content)
-                opinions[work_item.payload["agent_id"]] = parsed.opinion
+                agent_id = work_item.payload["agent_id"]
+                opinions[agent_id] = parsed.opinion
+                if parsed.influences:
+                    influences[agent_id] = parsed.influences
             elif work_item.task_type == "crowd":
                 # Batch response — parse multiple agents
                 batch_results = parse_batch_response(response.content)
                 for agent_id, parsed in batch_results.items():
                     opinions[agent_id] = parsed.opinion
+                    if parsed.influences:
+                        influences[agent_id] = parsed.influences
 
                 # If batch parsing found nothing, create fallback opinions
                 if not batch_results:
@@ -275,8 +301,10 @@ class RoundController:
                     fallback_parsed = parse_agent_response(response.content)
                     for agent_id in agent_ids:
                         opinions[agent_id] = fallback_parsed.opinion
+                        if fallback_parsed.influences:
+                            influences[agent_id] = fallback_parsed.influences
 
-        return opinions
+        return opinions, influences
 
     # ------------------------------------------------------------------
     # Round file output

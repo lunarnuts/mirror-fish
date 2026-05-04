@@ -477,3 +477,57 @@ class TestRunSimulation:
         # Should have opinions for all agents
         total_agents = small_config.key_agent_count + small_config.crowd_agent_count
         assert len(state.opinions) == total_agents
+
+
+# ---------------------------------------------------------------------------
+# Influences extraction tests
+# ---------------------------------------------------------------------------
+
+
+class TestLastInfluences:
+    """Test last_influences property exposes per-agent influence lists."""
+
+    @pytest.mark.asyncio
+    async def test_last_influences_populated_after_round(
+        self, small_config, queue, personas, context_builder
+    ):
+        controller = _make_controller(small_config, queue, personas, context_builder)
+        await controller._pool.start()
+        try:
+            await controller.run_round(1)
+        finally:
+            await controller._pool.stop()
+
+        influences = controller.last_influences
+        # Key agents report "key-000, key-001" in their INFLUENCES section
+        assert isinstance(influences, dict)
+        # At least key agents should have non-empty influences
+        key_ids = list(personas.keys())[: small_config.key_agent_count]
+        for kid in key_ids:
+            assert kid in influences
+            assert isinstance(influences[kid], list)
+            assert len(influences[kid]) > 0
+
+    @pytest.mark.asyncio
+    async def test_last_influences_empty_before_any_round(
+        self, small_config, queue, personas, context_builder
+    ):
+        controller = _make_controller(small_config, queue, personas, context_builder)
+        assert controller.last_influences == {}
+
+    @pytest.mark.asyncio
+    async def test_last_influences_returns_copy(
+        self, small_config, queue, personas, context_builder
+    ):
+        """Mutating returned dict should not affect controller state."""
+        controller = _make_controller(small_config, queue, personas, context_builder)
+        await controller._pool.start()
+        try:
+            await controller.run_round(1)
+        finally:
+            await controller._pool.stop()
+
+        influences = controller.last_influences
+        influences["mutated"] = ["x"]
+        # Original should be unaffected
+        assert "mutated" not in controller.last_influences
