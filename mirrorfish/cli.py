@@ -173,13 +173,20 @@ def run(prompt, prompt_opt, provider, output_dir, foreground, skip_confirm, dry_
         personas_dict = {k: v.model_dump(mode="json") for k, v in personas.items()}
         personas_path.write_text(_json.dumps(personas_dict, indent=2), encoding="utf-8")
 
+        # Serialize relationship graph for daemon/foreground to load
+        if persona_result.graph is not None:
+            graph_path = Path(config.output_dir) / ".daemon_graph.json"
+            graph_path.write_text(
+                _json.dumps(persona_result.graph.to_dict(), indent=2), encoding="utf-8"
+            )
+
         click.secho("Running simulation in foreground...", fg="cyan")
         asyncio.run(_daemon_main(str(config_path), str(personas_path)))
         click.secho("✓ Simulation complete.", fg="green")
     else:
         # Launch daemon (non-blocking) — daemon continues in background
         manager = DaemonManager(Path(config.output_dir))
-        pid = manager.launch(config, personas)
+        pid = manager.launch(config, personas, graph=persona_result.graph)
         click.secho(f"✓ Daemon launched (PID {pid})", fg="green")
         click.secho(f"  Output: {config.output_dir}", dim=True)
         click.secho(f"  Stream: mirrorfish status --output-dir {config.output_dir}", dim=True)

@@ -36,6 +36,7 @@ class ContextBuilder:
         key_agent_ids: Explicit list of key agent IDs.
         all_agent_ids: All agent IDs in the simulation.
         memory_provider: Optional async callable(agent_id, round_number) → str.
+        relationship_graph: Optional RelationshipGraph for graph-aware targeting.
     """
 
     def __init__(
@@ -45,12 +46,14 @@ class ContextBuilder:
         key_agent_ids: list[str],
         all_agent_ids: list[str],
         memory_provider: MemoryProvider = None,
+        relationship_graph=None,
     ) -> None:
         self._persona_registry = persona_registry
         self._world_state = world_state
         self._key_agent_ids = key_agent_ids
         self._all_agent_ids = all_agent_ids
         self._memory_provider = memory_provider
+        self._relationship_graph = relationship_graph
 
     async def build_task(self, work_item: WorkItem) -> AgentTask:
         """Resolve a WorkItem into a fully-contextualized AgentTask.

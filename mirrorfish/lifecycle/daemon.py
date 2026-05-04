@@ -50,8 +50,8 @@ class DaemonManager:
         self.output_dir = Path(output_dir)
         self._pid_path = self.output_dir / PID_FILE
 
-    def launch(self, config: "SimulationConfig", personas: dict[str, "AgentPersona"]) -> int:
-        """Serialize config/personas to disk and spawn daemon subprocess.
+    def launch(self, config: "SimulationConfig", personas: dict[str, "AgentPersona"], graph=None) -> int:
+        """Serialize config/personas/graph to disk and spawn daemon subprocess.
 
         Returns the PID of the launched daemon process.
         """
@@ -68,6 +68,13 @@ class DaemonManager:
         personas_path.write_text(
             json.dumps(personas_dict, indent=2), encoding="utf-8"
         )
+
+        # Serialize relationship graph if available
+        if graph is not None:
+            graph_path = self.output_dir / ".daemon_graph.json"
+            graph_path.write_text(
+                json.dumps(graph.to_dict(), indent=2), encoding="utf-8"
+            )
 
         # Open log files for stdout/stderr
         stdout_log = open(self.output_dir / STDOUT_LOG, "a", encoding="utf-8")
@@ -334,12 +341,32 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     else:
         world_state = "Multi-agent deliberation simulation"
 
+    # Load relationship graph (optional — backward compat with older runs)
+    relationship_graph = None
+    graph_path = output_dir / ".daemon_graph.json"
+    if graph_path.exists():
+        try:
+            from mirrorfish.pipeline.graph import RelationshipGraph
+
+            graph_data = json.loads(graph_path.read_text(encoding="utf-8"))
+            relationship_graph = RelationshipGraph.from_dict(graph_data)
+            logger.info(
+                "Relationship graph loaded: %d nodes, %d edges",
+                len(relationship_graph.nodes),
+                relationship_graph.edge_count,
+            )
+        except Exception as e:
+            logger.warning("Failed to load relationship graph: %s — proceeding without it", e)
+    else:
+        logger.info("No .daemon_graph.json found — proceeding without relationship graph")
+
     context_builder = ContextBuilder(
         persona_registry=personas,
         world_state=world_state,
         key_agent_ids=list(personas.keys())[: config.key_agent_count],
         all_agent_ids=list(personas.keys()),
         memory_provider=memory_provider,
+        relationship_graph=relationship_graph,
     )
 
     # Wire convergence detection + stop signal

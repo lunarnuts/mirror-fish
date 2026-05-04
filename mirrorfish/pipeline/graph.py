@@ -216,6 +216,42 @@ class RelationshipGraph:
         missing = all_nodes - visited
         return sorted(missing) if missing else []
 
+    def to_dict(self) -> dict:
+        """Serialize graph to a JSON-compatible dict.
+
+        Returns:
+            {"nodes": [sorted list of node IDs],
+             "edges": [[source, target], ...] sorted for determinism}
+        """
+        nodes = sorted(self._adj.keys())
+        edges: list[list[str]] = []
+        seen: set[tuple[str, str]] = set()
+        for node in nodes:
+            for neighbor in sorted(self._adj[node]):
+                edge = (min(node, neighbor), max(node, neighbor))
+                if edge not in seen:
+                    seen.add(edge)
+                    edges.append(list(edge))
+        edges.sort()
+        return {"nodes": nodes, "edges": edges}
+
+    @classmethod
+    def from_dict(cls, data: dict) -> "RelationshipGraph":
+        """Reconstruct a RelationshipGraph from a serialized dict.
+
+        Args:
+            data: Dict with "nodes" (list[str]) and "edges" (list[[src, tgt]]).
+
+        Returns:
+            A new RelationshipGraph instance with the same structure.
+        """
+        graph = cls()
+        for node_id in data.get("nodes", []):
+            graph.add_node(node_id)
+        for edge in data.get("edges", []):
+            graph.add_edge(edge[0], edge[1])
+        return graph
+
     def to_markdown(self) -> str:
         """Render graph as human-readable markdown summary.
 
