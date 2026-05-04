@@ -32,9 +32,7 @@ venv/
 Thumbs.db
 
 # ── Simulation outputs (large, regenerable) ──
-simulation_output/
-simulation_output_v2/
-simulation_output_v3/
+simulation_output*/
 
 # ── GSD / Tooling ──
 .gsd

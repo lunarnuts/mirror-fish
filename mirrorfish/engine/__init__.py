@@ -19,14 +19,23 @@ Re-exports:
     build_feed_input             — per-agent authorized feed assembly (v2)
     FeedInput                    — authorized feed data model (v2)
     FeedAgent                    — LLM/rule-based feed curation (v2)
+    ActionProcessor              — categorizes per-round actions into effects (v2)
+    ActionEffects                — structured action effects dataclass (v2)
+    AuthorityManager             — weighted credibility dynamics (v2)
+    CoalitionTracker             — mutual-support coalition lifecycle (v2)
+    OvertonTracker               — Jaccard-based Overton window tracking (v2)
 """
 
+from mirrorfish.engine.actions import ActionEffects, ActionProcessor
+from mirrorfish.engine.authority import AuthorityManager
+from mirrorfish.engine.coalition import CoalitionTracker
 from mirrorfish.engine.context_builder import ContextBuilder
 from mirrorfish.engine.convergence import ConvergenceDetector
 from mirrorfish.engine.factory import build_simulation_stack
 from mirrorfish.engine.feed_agent import FeedAgent
 from mirrorfish.engine.graph import RelationshipGraphV2
 from mirrorfish.engine.interaction import determine_interaction_targets
+from mirrorfish.engine.overton import OvertonTracker
 from mirrorfish.engine.output_parser import ParsedResponse, parse_agent_response
 from mirrorfish.engine.pool import PoolStats, WorkerPool
 from mirrorfish.engine.queue import GlobalQueue
@@ -41,11 +50,16 @@ from mirrorfish.engine.stop_signal import StopSignal
 from mirrorfish.engine.worker import Worker
 
 __all__ = [
+    "ActionEffects",
+    "ActionProcessor",
+    "AuthorityManager",
+    "CoalitionTracker",
     "ContextBuilder",
     "ConvergenceDetector",
     "FeedAgent",
     "FeedInput",
     "GlobalQueue",
+    "OvertonTracker",
     "ParsedResponse",
     "PoolStats",
     "RelationshipGraphV2",
