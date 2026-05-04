@@ -57,3 +57,4 @@ class RoundState(BaseModel):
     opinions: dict[str, Opinion]
     convergence_score: float | None = None
     stance_labels: dict[str, str] | None = None
+    events: list[str] | None = None

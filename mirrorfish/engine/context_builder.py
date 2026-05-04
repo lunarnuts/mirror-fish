@@ -334,6 +334,14 @@ class ContextBuilder:
         return "\n".join(parts)
 
     # ------------------------------------------------------------------
+    # Event injection
+    # ------------------------------------------------------------------
+
+    def inject_event(self, text: str) -> None:
+        """Append a breaking event to world state for subsequent rounds."""
+        self._world_state += f"\n\n## Breaking Event\n{text}"
+
+    # ------------------------------------------------------------------
     # Convenience: as task_resolver callable
     # ------------------------------------------------------------------
 

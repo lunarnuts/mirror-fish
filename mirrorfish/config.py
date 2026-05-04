@@ -17,4 +17,6 @@ class SimulationConfig(BaseModel):
     key_agent_count: int = 5
     crowd_agent_count: int = 10
     crowd_batch_size: int = 10
+    event_rounds: list[int] = [5]
+    event_stability_threshold: int = 3
     output_dir: str = "./simulation_output"
