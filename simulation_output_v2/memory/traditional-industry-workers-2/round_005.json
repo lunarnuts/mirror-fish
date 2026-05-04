@@ -1,0 +1,22 @@
+{
+  "agent_id": "traditional-industry-workers-2",
+  "round_number": 5,
+  "opinion": {
+    "position": "I don't pretend to understand all this AI coding stuff, but the pattern looks familiar - new technology comes in, companies use it to cut labor costs, and the workers get left to figure it out themselves. The young developers seem split between those who have jobs and think it'll work out, and those trying to get in who are getting shut out. That divide usually means trouble.",
+    "confidence": 0.6,
+    "reasoning": "When diagnostic computers came to diesel engines, some mechanics adapted and some didn't, but there were still engines to fix. If these AI systems are writing all the code, I'm not sure what's left for the people trying to learn the trade. The senior engineers talking about complexity problems make sense - I fix what breaks, and complicated automated systems break in complicated ways."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "startups-and-scale-ups",
+      "junior-and-mid-level-developers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "traditional-industry-workers-1",
+  "round_number": 4,
+  "opinion": {
+    "position": "These computer systems still make mistakes that humans have to fix, and I worry that companies are moving too fast without understanding what they're losing when they eliminate experienced workers. The senior developers seem to understand this better than the management pushing for AI adoption everywhere.",
+    "confidence": 0.68,
+    "reasoning": "My experience shows that automated systems create new types of problems that require human judgment to resolve. The startup pressure to cut costs makes sense, but it might create bigger issues later when systems need maintenance."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups",
+    "interacted_with:senior-engineers-and-architects"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "traditional-industry-workers-0"
+    ]
+  },
+  "raw_context": ""
+}

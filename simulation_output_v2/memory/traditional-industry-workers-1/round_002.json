@@ -1,0 +1,18 @@
+{
+  "agent_id": "traditional-industry-workers-1",
+  "round_number": 2,
+  "opinion": {
+    "position": "These AI systems make mistakes that experienced workers have to fix, and they can't handle complex human situations that require empathy and understanding. However, I'm concerned about keeping up with rapid technological changes at my age.",
+    "confidence": 0.4,
+    "reasoning": "From customer service, I know technology often creates more problems than it solves when dealing with real people. But the counter-argument that I might be too set in my ways to adapt does worry me about job security."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"I've spent 23 years learning how to help people with their problems - no computer program understands frustrated customers like someone who's been there.\""
+    ]
+  },
+  "raw_context": ""
+}

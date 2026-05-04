@@ -1,0 +1,19 @@
+{
+  "agent_id": "displaced-entry-level-workers-1",
+  "round_number": 5,
+  "opinion": {
+    "position": "The technical professionals are missing the human cost of their \"smooth transition\" narrative. While they discuss productivity gains and strategic roles, I see qualified people like myself being systematically excluded from an industry we've prepared for. The displacement is happening now, but the promised higher-level roles aren't materializing for those of us trying to break in.",
+    "confidence": 0.85,
+    "reasoning": "The junior developers arguing for successful adaptation are likely those who already have jobs and experience. For those of us trying to enter the field, AI tools have raised the bar impossibly high while eliminating the entry-level positions where we would have learned. The governance frameworks that senior professionals advocate for need to include workforce transition protections, not just technical standards."
+  },
+  "interactions": [
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "junior-and-mid-level-developers",
+      "startups-and-scale-ups"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,22 @@
+{
+  "agent_id": "traditional-industry-workers-1",
+  "round_number": 3,
+  "opinion": {
+    "position": "I've seen how technology promises get made and broken - these AI tools might help some people but they're being pushed too fast without thinking about who gets left behind. The companies making the tools aren't the ones who have to deal with the consequences for workers.",
+    "confidence": 0.7,
+    "reasoning": "Twenty-three years of customer service taught me that when companies rush new systems, they often create more problems than they solve for both workers and customers. The counter argument is that AI coding is different from customer service systems, but the pattern of over-promising technology benefits while under-preparing for workforce impacts seems familiar."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups",
+    "interacted_with:senior-engineers-and-architects"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "startups-and-scale-ups",
+      "senior-engineers-and-architects"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,20 @@
+{
+  "agent_id": "displaced-entry-level-workers-1",
+  "round_number": 10,
+  "opinion": {
+    "position": "DevMind-7's secret deployment proves that companies are implementing AI displacement strategies without any consideration for workforce transition or retraining. The fact that bootcamp enrollments dropped 41% overnight shows the entire pipeline for new developers is collapsing while existing workers have no transition support.",
+    "confidence": 0.85,
+    "reasoning": "At TechMahindra, we always heard about \"upskilling opportunities\" but DevMind-7 shows companies prioritize cost cuts over people. The 67% development cost reduction means they're choosing automation over human investment, leaving workers like me with obsolete skills and no clear path forward."
+  },
+  "interactions": [
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "junior-and-mid-level-developers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "traditional-industry-workers-2",
+  "round_number": 1,
+  "opinion": {
+    "position": "I fix what breaks, and machines always break down eventually. I don't know much about this AI stuff, but I doubt these computer systems understand the real complexities of work the way someone with years of hands-on experience does. Technology might help with some things, but there's no substitute for practical knowledge and problem-solving skills that come from actually doing the work.",
+    "confidence": 0.4,
+    "reasoning": "My experience fixing diesel engines has taught me that complex systems need people who understand how things actually work, not just what the computer says. I'm skeptical that AI can really handle the unpredictable problems and judgment calls that skilled work requires. But I admit I don't fully understand what these AI tools can and can't do."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"I've been fixing things that 'smart' computers said were working fine - there's no substitute for someone who actually understands how things work in the real world.\""
+    ]
+  },
+  "raw_context": ""
+}

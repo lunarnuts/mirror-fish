@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-industry-workers-2",
+  "round_number": 2,
+  "opinion": {
+    "position": "I don't understand this AI programming stuff, but machines always break down and need someone who actually knows how they work to fix them. These programmers probably need the same kind of hands-on experience that can't be replaced by computers.",
+    "confidence": 0.3,
+    "reasoning": "My experience with machinery tells me that understanding how things actually work matters more than fancy new tools. The counter-argument that software is different from physical machines might be true, but someone still needs to understand the underlying systems."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Computers might write code",
+      "but when something breaks",
+      "you need someone who actually understands what's going on under the hood.\""
+    ]
+  },
+  "raw_context": ""
+}

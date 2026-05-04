@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-industry-workers-0",
+  "round_number": 4,
+  "opinion": {
+    "position": "From my experience with automation in manufacturing, this needs to come with proper training programs and job security guarantees for existing workers. The tech industry is moving too fast without considering the human impact, and that always leads to bigger problems down the road when you need experienced people to fix what breaks.",
+    "confidence": 0.72,
+    "reasoning": "Manufacturing learned the hard way that eliminating experienced workers creates operational problems when automated systems fail. The senior engineers' concerns about brittle code align with what I've seen - machines need human expertise to work properly."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies",
+    "interacted_with:educational-institutions-and-bootcamps"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"In manufacturing",
+      "we learned that you need experienced workers to keep automated systems running properly - same principle applies to software.\""
+    ]
+  },
+  "raw_context": ""
+}

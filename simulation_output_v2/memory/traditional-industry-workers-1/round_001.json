@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-industry-workers-1",
+  "round_number": 1,
+  "opinion": {
+    "position": "I've seen computer systems make mistakes that humans have to fix, and I worry that rushing to use AI tools will create more problems than solutions. These systems can't understand when customers are confused or upset the way people can. But I'm also concerned about keeping up with all these rapid changes and whether there will be support for workers like me to learn new skills.",
+    "confidence": 0.5,
+    "reasoning": "My experience in customer service has shown me that technology often fails when dealing with complex human situations that require empathy and problem-solving. The rapid changes in the tech industry make me worry that companies will implement AI without considering how it affects both workers and customers. I need to understand what training might be available to help me adapt."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"These computer systems might be fast",
+      "but they don't understand people the way we do - though I worry about whether companies will give us the chance to learn how to work with them.\""
+    ]
+  },
+  "raw_context": ""
+}

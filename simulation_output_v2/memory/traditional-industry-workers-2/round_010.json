@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-industry-workers-2",
+  "round_number": 10,
+  "opinion": {
+    "position": "I don't understand all this computer programming stuff, but it sounds like these AI machines are taking over jobs just like robots did in some factories. The difference is, machines break down and someone's got to fix them - that's where real expertise matters.",
+    "confidence": 0.4,
+    "reasoning": "From fixing diesel engines, I know that no matter how advanced the technology gets, it eventually needs human hands to maintain and repair it. These AI systems probably have their own kinds of breakdowns, and someone with real experience will be needed to diagnose and fix the problems."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "startups-and-scale-ups"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

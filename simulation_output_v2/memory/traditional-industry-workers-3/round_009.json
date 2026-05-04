@@ -1,0 +1,22 @@
+{
+  "agent_id": "traditional-industry-workers-3",
+  "round_number": 9,
+  "opinion": {
+    "position": "The DevMind-7 leak worries me because it shows how quickly these changes can happen without workers being prepared. Those companies got 67% cost savings but still had layoffs, which means the benefits aren't reaching the people who need retraining to adapt to new ways of working. We need programs that help workers transition, not just replace them.",
+    "confidence": 0.7,
+    "reasoning": "I've seen factories close when new technology made them obsolete, and workers were left behind without support. The fact that these companies achieved such big savings but still laid people off shows they're not investing in helping workers adapt. We need to ensure that technological progress includes opportunities for people to learn new skills."
+  },
+  "interactions": [
+    "interacted_with:educational-institutions-and-bootcamps",
+    "interacted_with:senior-engineers-and-architects"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "educational-institutions-and-bootcamps",
+      "senior-engineers-and-architects"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

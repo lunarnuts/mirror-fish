@@ -1,0 +1,16 @@
+{
+  "agent_id": "junior-and-mid-level-developers",
+  "round_number": 1,
+  "opinion": {
+    "position": "No position stated",
+    "confidence": 0.5,
+    "reasoning": "No reasoning provided"
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies",
+    "interacted_with:senior-engineers-and-architects",
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {},
+  "raw_context": ""
+}

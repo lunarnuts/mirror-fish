@@ -1,0 +1,20 @@
+{
+  "agent_id": "emerging-skills-workforce-1",
+  "round_number": 3,
+  "opinion": {
+    "position": "No position stated",
+    "confidence": 0.8,
+    "reasoning": "My experience implementing business intelligence systems taught me that successful technology adoption requires balancing automation benefits with human capability development. The Big Tech companies have both the resources and responsibility to ensure AI tools expand rather than contract career pathways."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "big-tech-companies"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

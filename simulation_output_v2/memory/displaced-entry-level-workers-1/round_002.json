@@ -1,0 +1,19 @@
+{
+  "agent_id": "displaced-entry-level-workers-1",
+  "round_number": 2,
+  "opinion": {
+    "position": "While AI can enhance productivity, the rapid implementation without proper workforce transition planning has created unfair barriers for early-career developers who are willing to adapt. The industry is prioritizing efficiency over responsible transition management.",
+    "confidence": 0.8,
+    "reasoning": "Companies are implementing AI tools to reduce headcount rather than upskill existing workers, despite our willingness to learn. The counter-argument about market efficiency doesn't account for the social cost of excluding willing learners."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"We're not asking to stop progress",
+      "just to include us in it - give us the training and transition time we need to contribute alongside these AI systems.\""
+    ]
+  },
+  "raw_context": ""
+}

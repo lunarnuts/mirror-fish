@@ -1,4 +1,4 @@
-# Mirrorfish v2: Complete Architecture Specification
+# Quorum: Complete Architecture Specification
 
 > **Purpose:** Implementation-ready architecture for an AI coding agent to build from.
 > All design decisions are finalized. Ambiguities are resolved. Build this.
@@ -7,7 +7,7 @@
 
 ## 1. System Overview
 
-Mirrorfish v2 is a **strategic opinion simulation engine** for market research. It models how stakeholders with competing material interests shape public discourse, form coalitions, and arrive at (or fail to arrive at) consensus — through strategic communication rather than honest polling.
+Quorum is a **strategic opinion simulation engine** for market research. It models how stakeholders with competing material interests shape public discourse, form coalitions, and arrive at (or fail to arrive at) consensus — through strategic communication rather than honest polling.
 
 ### Core Loop
 
@@ -101,7 +101,7 @@ mirrorfish/
 ### 3.1 Core Types
 
 ```python
-"""Core domain models for mirrorfish v2 simulations."""
+"""Core domain models for Quorum simulations."""
 
 from __future__ import annotations
 
@@ -291,7 +291,7 @@ class SimulationResult(BaseModel):
 
 ```python
 class SimulationConfig(BaseModel):
-    """Top-level configuration for a mirrorfish v2 simulation run."""
+    """Top-level configuration for a Quorum simulation run."""
 
     # Provider
     provider: str = "claude"

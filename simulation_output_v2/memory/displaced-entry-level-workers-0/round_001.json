@@ -1,0 +1,19 @@
+{
+  "agent_id": "displaced-entry-level-workers-0",
+  "round_number": 1,
+  "opinion": {
+    "position": "AI is fundamentally breaking the traditional career progression pathway in tech by eliminating the stepping-stone roles that new graduates need to gain experience. The productivity gains that benefit senior developers come at the cost of entry-level opportunities, creating an impossible barrier for people like me who are trying to break into the industry. This isn't just about automation - it's about the destruction of the experience-building ladder.",
+    "confidence": 0.9,
+    "reasoning": "My direct experience trying to find work after being laid off shows that companies are already choosing AI tools over junior developers for basic tasks. The 30% drop in bootcamp enrollment reflects the reality that people see - there's no clear path from education to employment anymore. Even when I can compete on technical skills, employers prefer tools that don't require training, benefits, or management overhead."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"How are new developers supposed to gain experience when AI can already do the entry-level work we need to learn from?\""
+    ]
+  },
+  "raw_context": ""
+}

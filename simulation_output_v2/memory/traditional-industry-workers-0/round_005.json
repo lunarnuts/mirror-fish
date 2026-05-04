@@ -1,0 +1,20 @@
+{
+  "agent_id": "traditional-industry-workers-0",
+  "round_number": 5,
+  "opinion": {
+    "position": "I've seen enough automation promises to know this won't go as smoothly as the tech folks claim. The displaced entry-level workers are right that the ladder is being pulled up, and history shows that when you eliminate apprenticeship pathways, you lose the knowledge transfer that keeps industries stable. Someone still needs to understand how things actually work when the AI systems fail.",
+    "confidence": 0.75,
+    "reasoning": "In manufacturing, we learned that automated systems are only as good as the people who understand them, maintain them, and troubleshoot them. If you don't train the next generation of workers while implementing automation, you end up with expensive systems that nobody knows how to fix. The educational institutions are struggling to adapt, which means we're creating a knowledge gap."
+  },
+  "interactions": [
+    "interacted_with:educational-institutions-and-bootcamps",
+    "interacted_with:big-tech-companies"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "educational-institutions-and-bootcamps",
+      "big-tech-companies"
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "displaced-entry-level-workers-0",
+  "round_number": 2,
+  "opinion": {
+    "position": "The junior developer job market has already collapsed in ways that weren't anticipated, making it nearly impossible for new graduates to gain the foundational experience needed for career progression. AI tools are creating an experience paradox where entry-level positions require AI expertise that can't be learned without job experience.",
+    "confidence": 0.9,
+    "reasoning": "Having been laid off and seeing my peers struggle to find junior roles, I've witnessed firsthand how AI has eliminated the traditional learning ladder. The counter-argument about new types of jobs emerging doesn't address the immediate displacement crisis."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"They tell us to learn AI tools",
+      "but every job posting now wants 3+ years of AI experience - how do we get that experience if no one will hire us to learn?\""
+    ]
+  },
+  "raw_context": ""
+}

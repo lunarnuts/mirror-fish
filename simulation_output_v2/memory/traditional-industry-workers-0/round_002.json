@@ -1,0 +1,21 @@
+{
+  "agent_id": "traditional-industry-workers-0",
+  "round_number": 2,
+  "opinion": {
+    "position": "Technology should support workers, not replace them entirely - any AI implementation needs proper training programs and job security guarantees for existing employees. The auto industry has shown that technological change can benefit everyone when managed responsibly.",
+    "confidence": 0.6,
+    "reasoning": "I've seen automation work well when it augments human skills rather than eliminating jobs, but I worry about the speed of change in tech. The counter-argument that market forces will naturally create new opportunities ignores the human cost of transitions."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies",
+    "interacted_with:educational-institutions-and-bootcamps"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Just like we learned to work with robots on the assembly line",
+      "these programmers need to work with companies that invest in their people",
+      "not just replace them.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,21 @@
+{
+  "agent_id": "traditional-industry-workers-3",
+  "round_number": 4,
+  "opinion": {
+    "position": "I'm worried because I've seen factories close when new technology came in, and now these schools are seeing fewer students because people don't think they can get jobs. If they eliminate all the entry-level positions, how do people learn the skills to become those senior developers everyone talks about?",
+    "confidence": 0.76,
+    "reasoning": "The education decline signals a real problem in the pipeline. The displaced entry-level workers make a strong point about breaking the career pathway - you can't jump straight to senior roles without experience."
+  },
+  "interactions": [
+    "interacted_with:educational-institutions-and-bootcamps",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "displaced-entry-level-workers-0"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

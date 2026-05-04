@@ -1,0 +1,20 @@
+{
+  "agent_id": "educational-institutions-and-bootcamps",
+  "round_number": 3,
+  "opinion": {
+    "position": "While both perspectives have merit, I'm leaning toward the junior developers' more optimistic view being partially correct, but only for those who successfully adapt - the reality will likely be a pronounced skills-based stratification where adaptable developers thrive while others face genuine displacement. The startups' urgency around cost pressures combined with our enrollment data suggests the transition timeline is accelerating beyond what traditional education can handle.",
+    "confidence": 0.65,
+    "reasoning": "The junior developers make a compelling case about elevation to higher-level work, and we're seeing this in our advanced programs where students learn to architect solutions with AI assistance. However, the startups' stark economic reality check resonates with what we're witnessing - a 30% enrollment drop isn't just market uncertainty, it's prospective students making rational decisions about career ROI. Our recent graduate placement data shows a troubling bifurcation: those who master AI-augmented workflows are landing roles with 20-30% salary premiums, while those relying on traditional coding skills face extended job searches. The startups' point about uneven transition is crucial - we're seeing smaller companies adopt AI tools aggressively while larger enterprises move more cautiously due to compliance and integration challenges. From an educational perspective, we can't retrain the entire developer workforce fast enough to prevent significant displacement, even if new specializations emerge."
+  },
+  "interactions": [
+    "interacted_with:junior-and-mid-level-developers",
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "startups-and-scale-ups",
+      "junior-and-mid-level-developers"
+    ]
+  },
+  "raw_context": ""
+}

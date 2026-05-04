@@ -1,0 +1,22 @@
+{
+  "agent_id": "traditional-industry-workers-3",
+  "round_number": 5,
+  "opinion": {
+    "position": "The educational institutions' struggles remind me of when textile factories started computerizing - the training programs couldn't keep up with how fast things changed. I see the same pattern here with coding schools losing students because people don't know if the skills will still matter. We need transition support that actually helps people, not just promises about better jobs later.",
+    "confidence": 0.65,
+    "reasoning": "When factories closed in my area, they promised retraining programs, but many didn't lead to stable work that paid as well. The displaced entry-level workers are right that you can't develop \"AI collaboration specialists\" if there's no path to learn the basics first. The big tech companies control these tools, so they control who gets to benefit."
+  },
+  "interactions": [
+    "interacted_with:educational-institutions-and-bootcamps",
+    "interacted_with:big-tech-companies"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "educational-institutions-and-bootcamps",
+      "big-tech-companies"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,18 @@
+{
+  "agent_id": "displaced-entry-level-workers-1",
+  "round_number": 7,
+  "opinion": {
+    "position": "The DevMind-7 leak exposes the fundamental injustice I've experienced - companies are implementing AI without any consideration for workforce transition, prioritizing immediate cost savings over human development. The 847 layoffs happened alongside deployment, proving there's no intention to retrain or transition workers, just replace them.",
+    "confidence": 0.9,
+    "reasoning": "The leaked memo shows exactly what I've been saying - companies like IBM cutting 312 positions while deploying AI systems that complete 78% of tasks. The 41% overnight drop in bootcamp applications demonstrates how this creates barriers for people like me who are willing to learn and adapt. The security vulnerabilities also prove these systems aren't infallible, yet companies choose them over human workers."
+  },
+  "interactions": [
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "junior-and-mid-level-developers"
+    ]
+  },
+  "raw_context": ""
+}

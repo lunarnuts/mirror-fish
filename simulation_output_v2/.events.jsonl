@@ -1,0 +1,23 @@
+{"ts": "2026-05-04T06:16:22.461881+00:00", "type": "round_start", "round": 1, "total": 10}
+{"ts": "2026-05-04T06:17:17.523141+00:00", "type": "round_complete", "round": 1, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:17:23.357987+00:00", "type": "round_start", "round": 2, "total": 10}
+{"ts": "2026-05-04T06:18:11.069160+00:00", "type": "round_complete", "round": 2, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:18:16.535815+00:00", "type": "round_start", "round": 3, "total": 10}
+{"ts": "2026-05-04T06:19:11.406496+00:00", "type": "round_complete", "round": 3, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:19:17.152289+00:00", "type": "round_start", "round": 4, "total": 10}
+{"ts": "2026-05-04T06:20:07.512381+00:00", "type": "round_complete", "round": 4, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:20:13.029637+00:00", "type": "round_start", "round": 5, "total": 10}
+{"ts": "2026-05-04T06:21:14.539860+00:00", "type": "round_complete", "round": 5, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:21:31.437274+00:00", "type": "event_injected", "round_number": 5, "event_text": "A leaked internal memo from Google DeepMind reveals that their new AI coding system, \"DevMind-7,\" has been secretly deployed across 15 major Fortune 500 companies over the past six months as part of a"}
+{"ts": "2026-05-04T06:21:31.438596+00:00", "type": "round_start", "round": 6, "total": 10}
+{"ts": "2026-05-04T06:22:22.509058+00:00", "type": "round_complete", "round": 6, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:22:28.702596+00:00", "type": "round_start", "round": 7, "total": 10}
+{"ts": "2026-05-04T06:23:24.848237+00:00", "type": "round_complete", "round": 7, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:23:31.754582+00:00", "type": "round_start", "round": 8, "total": 10}
+{"ts": "2026-05-04T06:24:22.571734+00:00", "type": "round_complete", "round": 8, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:24:28.653652+00:00", "type": "round_start", "round": 9, "total": 10}
+{"ts": "2026-05-04T06:25:26.422436+00:00", "type": "round_complete", "round": 9, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:25:32.619717+00:00", "type": "round_start", "round": 10, "total": 10}
+{"ts": "2026-05-04T06:26:23.419587+00:00", "type": "round_complete", "round": 10, "total": 10, "tasks_completed": 6}
+{"ts": "2026-05-04T06:26:43.239861+00:00", "type": "simulation_complete", "reason": "round_cap", "rounds_completed": 10}
+{"ts": "2026-05-04T06:26:43.357401+00:00", "type": "report_generated", "report_path": "simulation_output_v2/report.html"}

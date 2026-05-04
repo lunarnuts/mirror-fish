@@ -1,0 +1,19 @@
+{
+  "agent_id": "displaced-entry-level-workers-1",
+  "round_number": 6,
+  "opinion": {
+    "position": "The DevMind-7 revelation is devastating proof that AI implementation is happening without any consideration for workforce transition - 847 people lost their jobs while companies celebrated 67% cost reductions. The 41% drop in bootcamp enrollments shows how this reckless deployment is destroying opportunities for people willing to adapt and learn.",
+    "confidence": 0.85,
+    "reasoning": "The leak shows AI systems performing at senior levels while companies focus solely on cost savings, not worker retraining. When even architecture and security work can be automated, there's no \"safe\" specialization left for people trying to enter the field."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "displaced-entry-level-workers-0"
+    ]
+  },
+  "raw_context": ""
+}

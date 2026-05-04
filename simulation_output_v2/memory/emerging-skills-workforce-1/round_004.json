@@ -1,0 +1,21 @@
+{
+  "agent_id": "emerging-skills-workforce-1",
+  "round_number": 4,
+  "opinion": {
+    "position": "Companies need to invest equally in upskilling their workforce as they do in implementing AI systems, prioritizing human empowerment over pure efficiency gains. The current approach of rapid AI adoption without equivalent human development investment is creating the displacement problems we're seeing.",
+    "confidence": 0.81,
+    "reasoning": "The big tech investment imbalance between AI tools and human development programs validates the displacement concerns. The senior engineers' warnings about brittle systems align with the need for maintained human expertise."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies",
+    "interacted_with:senior-engineers-and-architects"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "displaced-entry-level-workers-1"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

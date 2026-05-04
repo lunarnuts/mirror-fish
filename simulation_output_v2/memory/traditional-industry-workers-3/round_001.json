@@ -1,0 +1,19 @@
+{
+  "agent_id": "traditional-industry-workers-3",
+  "round_number": 1,
+  "opinion": {
+    "position": "I've already seen one factory close because of new technology and international competition, so I'm very concerned about what AI means for workers like me. I need to understand whether there will be opportunities to learn new skills and whether companies will invest in retraining their workforce. The changes seem to be happening very quickly, and I worry about being left behind.",
+    "confidence": 0.6,
+    "reasoning": "My experience losing a job when my previous factory automated production lines makes me cautious about new technology changes. The 30% drop in coding bootcamp enrollment suggests that even technical training isn't a guarantee anymore. I need to know what options exist for workers who want to adapt but need support to transition to new roles."
+  },
+  "interactions": [
+    "interacted_with:educational-institutions-and-bootcamps"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"I've lived through factory closures from automation before - companies need to show they're committed to retraining workers",
+      "not just cutting costs with new technology.\""
+    ]
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,21 @@
+{
+  "agent_id": "educational-institutions-and-bootcamps",
+  "round_number": 1,
+  "opinion": {
+    "position": "AI coding agents will create a significant restructuring that combines both displacement and specialization, with the transition being more gradual and uneven than either extreme predicts. The evidence suggests we'll see substantial displacement of routine coding work while simultaneously creating demand for new specialized roles in AI-augmented development, but the five-year timeline may be too aggressive for truly \"fundamental\" restructuring across the entire industry.",
+    "confidence": 0.7,
+    "reasoning": "The data shows compelling productivity gains (55% faster task completion with Copilot) and real market pressures (30% bootcamp enrollment drops, 264k tech layoffs), indicating genuine disruption is already underway. However, my institution's perspective reveals the complexity: we're scrambling to redesign curricula but finding that effective human-AI collaboration requires deeper skills than initially expected - not just prompt engineering but understanding system architecture, debugging AI-generated code, and maintaining code quality standards. The economic incentives clearly favor AI adoption, especially for cost-pressured startups, but enterprise buyers often prioritize reliability over pure cost savings, which may slow wholesale human replacement. The historical pattern suggests that while routine tasks get automated, new categories of work emerge - we're already seeing demand for AI tool specialists, MLOps engineers, and human-AI interface designers."
+  },
+  "interactions": [
+    "interacted_with:senior-engineers-and-architects",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"We're seeing this play out in real-time in our classrooms - students need completely different skills now",
+      "but the demand for human oversight and creative problem-solving around AI tools is actually growing. It's more transformation than replacement",
+      "though the transition period will be really challenging for many developers.\""
+    ]
+  },
+  "raw_context": ""
+}

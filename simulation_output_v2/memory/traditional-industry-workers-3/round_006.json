@@ -1,0 +1,19 @@
+{
+  "agent_id": "traditional-industry-workers-3",
+  "round_number": 6,
+  "opinion": {
+    "position": "This DevMind-7 news frightens me because it shows how quickly technology can eliminate jobs that people thought were secure. The 41% drop in training programs means fewer opportunities for workers to learn new skills, just like when my first factory closed and there was nowhere to retrain.",
+    "confidence": 0.7,
+    "reasoning": "If AI can handle complex programming work that took years to learn, it proves that no job is really safe from automation. The companies focused on cost savings, not helping workers transition, which is exactly what I experienced before."
+  },
+  "interactions": [
+    "interacted_with:educational-institutions-and-bootcamps",
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "traditional-industry-workers-1"
+    ]
+  },
+  "raw_context": ""
+}

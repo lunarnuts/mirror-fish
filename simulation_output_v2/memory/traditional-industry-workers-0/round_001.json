@@ -1,0 +1,19 @@
+{
+  "agent_id": "traditional-industry-workers-0",
+  "round_number": 1,
+  "opinion": {
+    "position": "I'm not against new technology, but any changes need to come with guarantees that existing workers won't be thrown aside for the sake of profits. These AI tools should work alongside people to make jobs better, not eliminate the people who've built their careers in this industry. The focus should be on training and job security, not just efficiency gains for companies.",
+    "confidence": 0.6,
+    "reasoning": "My experience in manufacturing has shown me that new technology works best when it supports workers rather than replacing them. The 264,000 tech layoffs mentioned worry me because it shows companies are willing to cut people quickly when new tools become available. Any transition needs to include proper training programs and commitments to retain experienced workers who understand the business."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "SPEECH: \"Technology should make work better for people",
+      "not eliminate the jobs that families depend on - and any company implementing these tools should guarantee training and job security for their existing workforce.\""
+    ]
+  },
+  "raw_context": ""
+}

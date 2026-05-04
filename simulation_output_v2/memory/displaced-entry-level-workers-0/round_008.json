@@ -1,0 +1,22 @@
+{
+  "agent_id": "displaced-entry-level-workers-0",
+  "round_number": 8,
+  "opinion": {
+    "position": "The DevMind-7 leak proves my worst fears about AI disrupting entry-level positions are already reality, not future speculation. When AI can handle senior-level architecture work, there's literally no pathway for new graduates to gain the experience needed to reach those levels.",
+    "confidence": 0.9,
+    "reasoning": "The 847 immediate layoffs and 41% drop in bootcamp applications show the job market is collapsing faster than anyone predicted. If AI can do architecture work that previously required years of experience, the traditional career progression ladder has been completely destroyed."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "startups-and-scale-ups",
+      "junior-and-mid-level-developers"
+    ],
+    "confidence_delta": 0.03,
+    "confidence_reason": "unchallenged 3+ rounds (+0.03)"
+  },
+  "raw_context": ""
+}

@@ -1,0 +1,19 @@
+{
+  "agent_id": "displaced-entry-level-workers-1",
+  "round_number": 4,
+  "opinion": {
+    "position": "The rapid implementation without workforce transition consideration is creating exactly the unfair barriers I've experienced firsthand. Big tech companies are using AI tools to justify eliminating entry-level positions while claiming it's about \"productivity gains,\" but they're not investing equally in retraining or transition programs for displaced workers.",
+    "confidence": 0.84,
+    "reasoning": "The evidence shows companies prioritizing AI tool subscriptions over human development programs. The counter-argument about creating higher-level opportunities doesn't address how people actually access those opportunities without entry-level experience."
+  },
+  "interactions": [
+    "interacted_with:big-tech-companies",
+    "interacted_with:junior-and-mid-level-developers"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "displaced-entry-level-workers-0"
+    ]
+  },
+  "raw_context": ""
+}

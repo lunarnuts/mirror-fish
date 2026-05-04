@@ -1,0 +1,18 @@
+{
+  "agent_id": "traditional-industry-workers-2",
+  "round_number": 7,
+  "opinion": {
+    "position": "I don't understand all this computer programming stuff, but 847 people losing their jobs overnight sounds like what happened when they started bringing in computerized diagnostic tools at our shop. The machines are supposed to be better, but they still need someone who knows what they're doing to fix things when they break.",
+    "confidence": 0.4,
+    "reasoning": "From what I can tell, this DevMind thing makes mistakes just like any other machine - those security problems nobody caught sound like the kind of issues that happen when you rely too much on automation. In my experience, you always need people who understand the actual work to catch what the machines miss."
+  },
+  "interactions": [
+    "interacted_with:startups-and-scale-ups"
+  ],
+  "state_changes": {
+    "reported_influences": [
+      "startups-and-scale-ups"
+    ]
+  },
+  "raw_context": ""
+}
