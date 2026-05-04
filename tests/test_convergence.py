@@ -258,3 +258,161 @@ class TestCheckConvergence:
         positions = ["agree"] * 9 + ["disagree"]
         rs = self._make_round_state(1, positions)
         assert detector.check_convergence(rs) is True
+
+
+# --- stance_labels path tests ---
+
+
+class TestStanceLabelsPath:
+    """Tests for stance_labels-based clustering in ConvergenceDetector."""
+
+    def _make_opinions(self, positions: list[str]) -> dict[str, Opinion]:
+        return {
+            f"agent_{i}": Opinion(
+                position=pos, confidence=0.8, reasoning="test"
+            )
+            for i, pos in enumerate(positions)
+        }
+
+    def _make_round_state(
+        self,
+        round_number: int,
+        positions: list[str],
+        stance_labels: dict[str, str] | None = None,
+    ) -> RoundState:
+        opinions = self._make_opinions(positions)
+        return RoundState(
+            round_number=round_number,
+            completed_tasks=len(positions),
+            total_tasks=len(positions),
+            opinions=opinions,
+            stance_labels=stance_labels,
+        )
+
+    def test_labels_cluster_correctly(self):
+        """When stance_labels provided, clustering uses label values."""
+        detector = ConvergenceDetector()
+        positions = ["long different text A", "long different text B", "long different text C"]
+        labels = {
+            "agent_0": "AI will displace juniors",
+            "agent_1": "AI will displace juniors",
+            "agent_2": "AI is overhyped",
+        }
+        dist = detector.get_opinion_distribution(
+            self._make_opinions(positions), stance_labels=labels
+        )
+        assert dist == {"AI will displace juniors": 2, "AI is overhyped": 1}
+
+    def test_mixed_labels_multiple_clusters(self):
+        """Multiple distinct labels produce separate clusters."""
+        detector = ConvergenceDetector()
+        labels = {
+            "agent_0": "regulation needed",
+            "agent_1": "regulation needed",
+            "agent_2": "free market solves",
+            "agent_3": "technology neutral",
+            "agent_4": "regulation needed",
+        }
+        positions = [f"position_{i}" for i in range(5)]
+        dist = detector.get_opinion_distribution(
+            self._make_opinions(positions), stance_labels=labels
+        )
+        assert dist == {
+            "regulation needed": 3,
+            "free market solves": 1,
+            "technology neutral": 1,
+        }
+
+    def test_fallback_when_labels_empty(self):
+        """Empty stance_labels dict falls back to normalize_position()."""
+        detector = ConvergenceDetector()
+        positions = ["agree", "agree", "disagree"]
+        dist = detector.get_opinion_distribution(
+            self._make_opinions(positions), stance_labels={}
+        )
+        # Fallback: normalize_position clusters
+        assert dist == {"agree": 2, "disagree": 1}
+
+    def test_fallback_when_labels_none(self):
+        """None stance_labels falls back to normalize_position()."""
+        detector = ConvergenceDetector()
+        positions = ["agree", "agree", "disagree"]
+        dist = detector.get_opinion_distribution(
+            self._make_opinions(positions), stance_labels=None
+        )
+        assert dist == {"agree": 2, "disagree": 1}
+
+    def test_check_convergence_reads_from_round_state_stance_labels(self):
+        """check_convergence reads stance_labels from round_state when no explicit param."""
+        detector = ConvergenceDetector(threshold=0.5, stability_rounds=1)
+        # Positions are all unique (would NOT converge without labels)
+        positions = [f"unique_{i}" for i in range(5)]
+        # But labels show 3/5 agree on same stance (0.6 >= 0.5)
+        labels = {
+            "agent_0": "AI will augment humans",
+            "agent_1": "AI will augment humans",
+            "agent_2": "AI will augment humans",
+            "agent_3": "AI is dangerous",
+            "agent_4": "AI is irrelevant",
+        }
+        rs = self._make_round_state(1, positions, stance_labels=labels)
+        assert detector.check_convergence(rs) is True
+        assert rs.convergence_score == pytest.approx(0.6)
+
+    def test_explicit_labels_override_round_state_labels(self):
+        """Explicitly passed stance_labels take priority over round_state.stance_labels."""
+        detector = ConvergenceDetector(threshold=0.5, stability_rounds=1)
+        positions = [f"pos_{i}" for i in range(4)]
+        # round_state has labels that would converge (3/4 same)
+        rs_labels = {
+            "agent_0": "same",
+            "agent_1": "same",
+            "agent_2": "same",
+            "agent_3": "different",
+        }
+        # But explicit param has labels that would NOT converge (all unique)
+        explicit_labels = {
+            "agent_0": "a",
+            "agent_1": "b",
+            "agent_2": "c",
+            "agent_3": "d",
+        }
+        rs = self._make_round_state(1, positions, stance_labels=rs_labels)
+        result = detector.check_convergence(rs, stance_labels=explicit_labels)
+        assert result is False
+        assert rs.convergence_score == pytest.approx(0.25)
+
+    def test_largest_cluster_fraction_with_labels(self):
+        """get_largest_cluster_fraction uses labels when provided."""
+        detector = ConvergenceDetector()
+        positions = [f"unique_{i}" for i in range(4)]
+        labels = {
+            "agent_0": "pro regulation",
+            "agent_1": "pro regulation",
+            "agent_2": "pro regulation",
+            "agent_3": "anti regulation",
+        }
+        fraction = detector.get_largest_cluster_fraction(
+            self._make_opinions(positions), stance_labels=labels
+        )
+        assert fraction == pytest.approx(0.75)
+
+    def test_stop_signal_flows_labels_via_round_state(self):
+        """StopSignal.should_stop() naturally passes labels via round_state."""
+        from mirrorfish.engine.stop_signal import StopSignal
+
+        detector = ConvergenceDetector(threshold=0.5, stability_rounds=1)
+        signal = StopSignal(convergence_detector=detector, max_rounds=10)
+
+        positions = [f"unique_{i}" for i in range(5)]
+        labels = {
+            "agent_0": "consensus view",
+            "agent_1": "consensus view",
+            "agent_2": "consensus view",
+            "agent_3": "consensus view",
+            "agent_4": "minority view",
+        }
+        rs = self._make_round_state(1, positions, stance_labels=labels)
+        assert signal.should_stop(rs) is True
+        assert signal.stop_reason == "convergence"
+        assert rs.convergence_score == pytest.approx(0.8)
