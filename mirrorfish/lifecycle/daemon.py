@@ -25,7 +25,7 @@ from typing import TYPE_CHECKING
 from mirrorfish.engine.interaction import determine_interaction_targets
 from mirrorfish.lifecycle.checkpoint import CheckpointManager
 from mirrorfish.lifecycle.stream import CLIStreamer
-from mirrorfish.memory import MemoryStore, SlidingWindow, create_memory_provider
+from mirrorfish.memory import MemoryStore, SlidingWindow, create_memory_provider, create_quote_provider
 from mirrorfish.memory.schemas import RoundMemory
 
 if TYPE_CHECKING:
@@ -334,6 +334,7 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         token_budget=config.token_budget // 4,
     )
     memory_provider = create_memory_provider(memory_store, memory_window)
+    quote_provider = create_quote_provider(memory_store, personas)
 
     # Load seed.md for world state context (if available)
     seed_path = output_dir / "seed.md"
@@ -368,6 +369,7 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         all_agent_ids=list(personas.keys()),
         memory_provider=memory_provider,
         relationship_graph=relationship_graph,
+        quote_provider=quote_provider,
     )
 
     # Wire convergence detection + stop signal
