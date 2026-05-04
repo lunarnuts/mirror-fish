@@ -39,6 +39,8 @@ class ContextBuilder:
         memory_provider: Optional async callable(agent_id, round_number) → str.
         relationship_graph: Optional RelationshipGraph for graph-aware targeting.
         quote_provider: Optional async callable(agent_id, round_number, targets) → str.
+        camp_assignments: Optional mapping of agent_id → camp label ('pro', 'anti', 'neutral').
+        tension_instruction: Optional universal tension instruction text for all agents.
     """
 
     def __init__(
@@ -50,6 +52,8 @@ class ContextBuilder:
         memory_provider: MemoryProvider = None,
         relationship_graph=None,
         quote_provider: QuoteProvider = None,
+        camp_assignments: dict[str, str] | None = None,
+        tension_instruction: str | None = None,
     ) -> None:
         self._persona_registry = persona_registry
         self._world_state = world_state
@@ -58,6 +62,8 @@ class ContextBuilder:
         self._memory_provider = memory_provider
         self._relationship_graph = relationship_graph
         self._quote_provider = quote_provider
+        self._camp_assignments = camp_assignments or {}
+        self._tension_instruction = tension_instruction or ""
 
     async def build_task(self, work_item: WorkItem) -> AgentTask:
         """Resolve a WorkItem into a fully-contextualized AgentTask.
@@ -149,6 +155,22 @@ class ContextBuilder:
             parts.append(f"Your known biases: {persona.biases}")
         if persona.influence_factors:
             parts.append(f"What would change your mind: {persona.influence_factors}")
+
+        # Inject camp-specific instruction if agent has a camp assignment
+        camp = self._camp_assignments.get(persona.id)
+        if camp:
+            from mirrorfish.engine.adversarial import get_camp_instruction
+
+            camp_text = get_camp_instruction(camp)
+            if camp_text:
+                parts.append("")
+                parts.append(camp_text)
+
+        # Inject universal tension instruction for all agents
+        if self._tension_instruction:
+            parts.append("")
+            parts.append(self._tension_instruction)
+
         parts.append("")
         parts.append(
             "Respond with your HONEST opinion on the topic, staying in character. "
@@ -250,10 +272,21 @@ class ContextBuilder:
 
         archetype_block = "\n".join(archetypes) if archetypes else "- general participants"
 
-        return (
-            "You are simulating multiple crowd agents in a single batch.\n"
-            "Each agent is a DISTINCT individual with their own background and perspective.\n\n"
-            f"Agents in this batch:\n{archetype_block}\n\n"
+        # Build base prompt
+        prompt_parts = [
+            "You are simulating multiple crowd agents in a single batch.",
+            "Each agent is a DISTINCT individual with their own background and perspective.",
+            "",
+            f"Agents in this batch:\n{archetype_block}",
+        ]
+
+        # Inject universal tension instruction for all agents
+        if self._tension_instruction:
+            prompt_parts.append("")
+            prompt_parts.append(self._tension_instruction)
+
+        prompt_parts.append("")
+        prompt_parts.append(
             "For EACH agent, produce a response block starting with AGENT:{agent_id}\n"
             "followed by these sections:\n"
             "OPINION: their specific position (2-3 sentences, reflecting their background)\n"
@@ -264,6 +297,8 @@ class ContextBuilder:
             "Important: Each agent should sound DIFFERENT. Their backgrounds shape their views.\n"
             "Produce one block per agent listed above."
         )
+
+        return "\n".join(prompt_parts)
 
     def _format_crowd_context(
         self,
