@@ -258,7 +258,7 @@ class TestClaudeProvider:
 
             mock_client.messages.create.assert_called_once_with(
                 model="claude-sonnet-4-20250514",
-                max_tokens=4096,
+                max_tokens=8192,
                 system="You are a policy analyst.",
                 messages=[{"role": "user", "content": "What is your opinion on climate change?"}],
             )

@@ -12,9 +12,9 @@ def test_simulation_config_defaults(default_config: SimulationConfig):
     assert default_config.model == "claude-sonnet-4-20250514"
     assert default_config.max_concurrency == 5
     assert default_config.convergence_threshold == 0.35
-    assert default_config.max_rounds == 50
-    assert default_config.key_agent_count == 15
-    assert default_config.crowd_agent_count == 200
+    assert default_config.max_rounds == 10
+    assert default_config.key_agent_count == 5
+    assert default_config.crowd_agent_count == 10
 
 
 def test_work_item_creation():

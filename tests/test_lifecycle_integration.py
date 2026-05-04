@@ -91,7 +91,7 @@ def _serialize_for_daemon(
     return config_path, personas_path
 
 
-def _spawn_daemon(config_path: Path, personas_path: Path) -> subprocess.Popen:
+def _spawn_daemon(config_path: Path, personas_path: Path, *, env: dict | None = None) -> subprocess.Popen:
     """Spawn daemon subprocess as a detached process."""
     return subprocess.Popen(
         [
@@ -106,7 +106,7 @@ def _spawn_daemon(config_path: Path, personas_path: Path) -> subprocess.Popen:
         start_new_session=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
-        env=_SUBPROCESS_ENV,
+        env=env or _SUBPROCESS_ENV,
     )
 
 
@@ -177,10 +177,13 @@ class TestCheckpointAndResume:
         config_path, personas_path = _serialize_for_daemon(output_dir, config, personas)
 
         # First run: use 50 rounds so we can kill after a few complete
-        long_config = config.model_copy(update={"max_rounds": 50})
+        # Set convergence_rounds very high so daemon doesn't stop early via convergence
+        long_config = config.model_copy(update={"max_rounds": 50, "convergence_rounds": 100})
         config_path.write_text(long_config.model_dump_json(indent=2), encoding="utf-8")
 
-        proc = _spawn_daemon(config_path, personas_path)
+        # Use latency so daemon doesn't finish before SIGTERM
+        slow_env = {**_SUBPROCESS_ENV, "MIRRORFISH_MOCK_LATENCY_MS": "100"}
+        proc = _spawn_daemon(config_path, personas_path, env=slow_env)
         events_path = output_dir / EVENTS_FILE
 
         # Wait for at least 2 round_complete events
@@ -223,7 +226,7 @@ class TestCheckpointAndResume:
         pid_path.unlink(missing_ok=True)
 
         # Restart daemon — should resume from checkpoint
-        proc2 = _spawn_daemon(config_path, personas_path)
+        proc2 = _spawn_daemon(config_path, personas_path, env=slow_env)
 
         # Wait for resumed event
         deadline = time.time() + 15.0

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import time
 from typing import TYPE_CHECKING
 
@@ -145,7 +146,9 @@ class MockProvider(LLMProvider):
         model: str = "mock-v1",
     ) -> None:
         self._response_content = response_content
-        self._latency_ms = latency_ms
+        # Allow environment override for subprocess tests that need timing control
+        env_latency = os.environ.get("MIRRORFISH_MOCK_LATENCY_MS")
+        self._latency_ms = float(env_latency) if env_latency else latency_ms
         self._should_raise = should_raise
         self._model = model
         self.calls: list[AgentTask] = []

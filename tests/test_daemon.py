@@ -279,6 +279,8 @@ class TestDaemonMainSubprocess:
         personas_dict = {k: v.model_dump(mode="json") for k, v in personas.items()}
         personas_path.write_text(json.dumps(personas_dict, indent=2), encoding="utf-8")
 
+        # Use latency so daemon doesn't finish all rounds before SIGTERM arrives
+        slow_env = {**_SUBPROCESS_ENV, "MIRRORFISH_MOCK_LATENCY_MS": "100"}
         proc = subprocess.Popen(
             [
                 sys.executable,
@@ -291,7 +293,7 @@ class TestDaemonMainSubprocess:
             ],
             stdout=subprocess.PIPE,
             stderr=subprocess.PIPE,
-            env=_SUBPROCESS_ENV,
+            env=slow_env,
         )
 
         # Wait for at least one event to appear (daemon is running)
@@ -302,16 +304,16 @@ class TestDaemonMainSubprocess:
                 break
             time.sleep(0.2)
 
-        # Send SIGTERM
+        # Send SIGTERM — daemon should be alive due to latency
         proc.send_signal(signal.SIGTERM)
 
         # Wait for exit
         stdout, stderr = proc.communicate(timeout=10)
 
-        # Should exit cleanly (code 0)
+        # Should exit cleanly (code 0) — signal handler catches SIGTERM
         assert proc.returncode == 0, f"Expected 0, got {proc.returncode}\nstderr={stderr.decode()}"
 
-        # Should have events including shutdown
+        # Should have shutdown event from signal handler
         events = CLIStreamer.read_last_n(output_dir, 100)
         event_types = [e["type"] for e in events]
         assert "shutdown" in event_types

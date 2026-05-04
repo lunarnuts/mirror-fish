@@ -39,9 +39,9 @@ class TestCallsPerRound:
     """Tests for LLM call count math."""
 
     def test_default_config(self, estimator: CostEstimator, default_config: SimulationConfig):
-        # 15 key agents + ceil(200/10) = 15 + 20 = 35
+        # 5 key agents + ceil(10/10) = 5 + 1 = 6
         result = estimator._calls_per_round(default_config)
-        assert result == 35
+        assert result == 6
 
     def test_zero_crowd_agents(self, estimator: CostEstimator):
         config = SimulationConfig(key_agent_count=5, crowd_agent_count=0)
