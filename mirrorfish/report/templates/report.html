@@ -479,10 +479,10 @@
 
 <script>
 // Data injected from Python via Jinja2
-const opinionEvolution = {{ opinion_evolution_json }};
-const agentsData = {{ agents_json }};
-const timelineData = {{ interaction_timeline_json }};
-const reportData = {{ report_json }};
+const opinionEvolution = {{ opinion_evolution_json|safe }};
+const agentsData = {{ agents_json|safe }};
+const timelineData = {{ interaction_timeline_json|safe }};
+const reportData = {{ report_json|safe }};
 </script>
 <script>
 {% raw %}

@@ -23,37 +23,61 @@ logger = logging.getLogger(__name__)
 
 _SYSTEM_PROMPT = """\
 You are a scenario extraction agent. Given a user prompt describing a topic for \
-opinion simulation, extract structured data as a JSON object conforming exactly to \
-this schema:
+multi-agent opinion simulation, extract rich, detailed structured data as a JSON \
+object. The output must be deeply researched and specific — not generic.
+
+Required JSON schema:
 
 {
-  "title": "<short title for the scenario>",
-  "topic": "<one-sentence topic statement>",
-  "context": "<paragraph describing the scenario context>",
+  "title": "<compelling title for the scenario>",
+  "topic": "<one-sentence thesis statement framing the core question>",
+  "context": "<2-3 detailed paragraphs providing background: current state of affairs, \
+recent developments, key data points, historical context, and why this question matters now>",
   "parameters": {
     "location": "<geographic scope>",
     "domain": "<policy domain or subject area>",
-    "time_horizon": "<timeframe under consideration>",
+    "time_horizon": "<specific timeframe, e.g. '2025-2030'>",
     "population_scale": "<one of: local, regional, national, global>"
   },
   "entities": [
-    {"name": "...", "type": "...", "description": "...", "relevance": "..."}
+    {
+      "name": "...",
+      "type": "<one of: person, organization, workforce, technology, policy, concept>",
+      "description": "<3-5 sentences: who/what they are, their current stance, their power/influence, \
+their incentives, and what they have to gain or lose>",
+      "relevance": "<2-3 sentences explaining their specific role in this scenario>"
+    }
   ],
   "relationships": [
-    {"source": "...", "target": "...", "type": "...", "description": "..."}
+    {
+      "source": "...",
+      "target": "...",
+      "type": "<one of: influences, competes_with, depends_on, regulates, employs, disrupts, enables>",
+      "description": "<specific description of the dynamic with concrete examples>"
+    }
   ],
   "stakes": [
-    {"description": "...", "affected_entities": ["..."], "magnitude": "<low|medium|high|critical>"}
+    {
+      "description": "<specific stake with numbers where possible, e.g. '2.4M junior dev jobs at risk'>",
+      "affected_entities": ["..."],
+      "magnitude": "<low|medium|high|critical>"
+    }
   ],
-  "key_questions": ["..."]
+  "key_questions": ["<specific, debatable questions the simulation should explore>"],
+  "key_data_points": [
+    "<specific statistic or fact relevant to the scenario, with approximate source>"
+  ]
 }
 
 Rules:
 - Return ONLY the JSON object, no markdown fences, no explanation.
-- Entities should include organizations, people, concepts, and policies relevant to the topic.
-- Relationships should capture key dynamics between entities.
-- Stakes should identify what is at risk and for whom.
-- key_questions should list 3-5 open questions the simulation should explore.
+- Entities should be 5-8 distinct stakeholder groups or forces, each with RICH descriptions.
+- Entity descriptions must include specific details: organizations, dollar amounts, percentages, \
+  timelines, named examples, and concrete incentives — NOT generic placeholders.
+- Relationships should capture ALL key dynamics (aim for 8-12 relationships).
+- Stakes should be specific and quantified where possible.
+- key_data_points should list 5-10 real statistics that ground the scenario.
+- Context paragraph should read like expert analysis, not a Wikipedia intro.
 - population_scale must be one of: local, regional, national, global.
 - magnitude must be one of: low, medium, high, critical.
 """

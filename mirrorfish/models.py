@@ -24,6 +24,9 @@ class AgentPersona(BaseModel):
     background: str
     traits: list[str]
     initial_opinion: Opinion | None = None
+    initial_stance: str | None = None
+    biases: str | None = None
+    influence_factors: str | None = None
 
 
 class WorkItem(BaseModel):

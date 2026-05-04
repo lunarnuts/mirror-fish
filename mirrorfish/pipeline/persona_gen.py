@@ -66,14 +66,30 @@ class PersonaResult(BaseModel):
 # ---------------------------------------------------------------------------
 
 _CROWD_SYSTEM_PROMPT = """\
-You are a demographic persona generator. Given an archetype cluster description \
-and trait distributions, generate realistic persona backgrounds for crowd agents \
-in a simulation. Return ONLY a JSON array of objects, each with:
-- "name": a realistic full name
-- "background": 2-3 sentences describing their demographics, occupation, and perspective
-- "traits": array of trait strings derived from the cluster's trait distributions
+You are a demographic persona generator creating richly detailed characters for a \
+multi-agent deliberation simulation. Given an archetype cluster description and trait \
+distributions, generate deeply realistic persona backgrounds.
 
-Return valid JSON only — no markdown, no explanation.
+Return ONLY a JSON array of objects, each with:
+- "name": a realistic full name appropriate to the demographic
+- "background": A DETAILED 5-8 sentence biography including:
+  * Their specific job title, company type, and years of experience
+  * Their educational background and career trajectory
+  * Their personal circumstances (age, family, location)
+  * A specific formative experience that shapes their worldview
+  * Their daily work reality and how it connects to the simulation topic
+  * Their personality traits and communication style
+- "traits": array of 4-6 trait strings derived from the cluster's trait distributions
+- "initial_stance": 1-2 sentences describing their starting position on the topic
+- "biases": 1-2 cognitive or experiential biases that color their judgment
+- "influence_factors": what would change their mind (specific evidence or arguments)
+
+Rules:
+- Each persona must feel like a REAL individual, not a demographic stereotype
+- Include specific details: company names, technologies, salary ranges, life events
+- Vary personalities within the cluster — some confident, some uncertain, some contrarian
+- Make biases realistic and non-obvious (survivorship bias, anchoring, etc.)
+- Return valid JSON only — no markdown, no explanation.
 """
 
 
@@ -277,14 +293,20 @@ class PersonaGenerator:
         """Attempt to parse LLM response as a JSON array of crowd personas."""
         try:
             cleaned = self._strip_fences(content)
-            data = json.loads(cleaned)
+            data = self._parse_json_lenient(cleaned)
 
             if not isinstance(data, list):
                 logger.debug("Expected array, got %s", type(data).__name__)
                 return None
 
+            if len(data) == 0:
+                logger.debug("Empty array returned")
+                return None
+
             personas: list[AgentPersona] = []
             for i, item in enumerate(data):
+                if not isinstance(item, dict):
+                    continue
                 agent_id = f"{cluster_slug}-{i}"
                 persona = AgentPersona(
                     id=agent_id,
@@ -293,13 +315,47 @@ class PersonaGenerator:
                     background=item.get("background", ""),
                     traits=item.get("traits", []),
                     initial_opinion=None,
+                    initial_stance=item.get("initial_stance"),
+                    biases=item.get("biases"),
+                    influence_factors=item.get("influence_factors"),
                 )
                 personas.append(persona)
+
+            if not personas:
+                return None
+
+            if len(personas) < expected_count:
+                logger.warning(
+                    "Parsed %d/%d personas for cluster '%s' (truncated response accepted)",
+                    len(personas), expected_count, cluster_slug,
+                )
 
             return personas
         except (json.JSONDecodeError, ValueError, TypeError, KeyError) as exc:
             logger.debug("Crowd parse attempt failed: %s", exc)
             return None
+
+    @staticmethod
+    def _parse_json_lenient(text: str):
+        """Parse JSON, recovering from truncation by trimming incomplete trailing elements."""
+        try:
+            return json.loads(text)
+        except json.JSONDecodeError:
+            pass
+        # Try to recover truncated JSON array by finding last complete object
+        # Look for the last complete }, then close the array
+        last_brace = text.rfind("}")
+        if last_brace > 0:
+            candidate = text[: last_brace + 1].rstrip().rstrip(",") + "]"
+            # Ensure it starts with [
+            first_bracket = candidate.find("[")
+            if first_bracket >= 0:
+                candidate = candidate[first_bracket:]
+                try:
+                    return json.loads(candidate)
+                except json.JSONDecodeError:
+                    pass
+        raise json.JSONDecodeError("Cannot recover truncated JSON", text, 0)
 
     @staticmethod
     def _strip_fences(content: str) -> str:
@@ -383,6 +439,25 @@ class PersonaGenerator:
             for trait in persona.traits:
                 lines.append(f"- {trait}")
             lines.append("")
+
+        if persona.initial_stance:
+            lines.append("## Initial Stance")
+            lines.append("")
+            lines.append(persona.initial_stance)
+            lines.append("")
+
+        if persona.biases:
+            lines.append("## Known Biases")
+            lines.append("")
+            lines.append(persona.biases)
+            lines.append("")
+
+        if persona.influence_factors:
+            lines.append("## What Would Change Their Mind")
+            lines.append("")
+            lines.append(persona.influence_factors)
+            lines.append("")
+
         return "\n".join(lines)
 
     @staticmethod
@@ -402,10 +477,19 @@ class PersonaGenerator:
             cluster_name = role.replace("crowd-", "").replace("-", " ").title()
             lines.append(f"## {cluster_name} ({len(members)} agents)")
             lines.append("")
-            for member in members[:5]:  # Show first 5 as examples
-                lines.append(f"- **{member.name}** ({member.id}): {member.background[:80]}...")
-            if len(members) > 5:
-                lines.append(f"- ... and {len(members) - 5} more")
-            lines.append("")
+            for member in members:
+                lines.append(f"### {member.name} (`{member.id}`)")
+                lines.append("")
+                lines.append(member.background)
+                lines.append("")
+                if member.traits:
+                    lines.append(f"**Traits:** {', '.join(member.traits)}")
+                    lines.append("")
+                if member.initial_stance:
+                    lines.append(f"**Stance:** {member.initial_stance}")
+                    lines.append("")
+                if member.biases:
+                    lines.append(f"**Biases:** {member.biases}")
+                    lines.append("")
 
         return "\n".join(lines)

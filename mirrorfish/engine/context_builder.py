@@ -122,17 +122,28 @@ class ContextBuilder:
     def _format_key_system_prompt(self, persona: AgentPersona) -> str:
         """Build system prompt for an individual key agent."""
         traits_str = ", ".join(persona.traits) if persona.traits else "none specified"
-        return (
-            f"You are {persona.name}, a {persona.role}.\n"
-            f"Background: {persona.background}\n"
-            f"Traits: {traits_str}\n\n"
-            "Respond with your opinion on the topic using exactly these sections:\n"
-            "OPINION: your position\n"
+        parts = [
+            f"You are {persona.name}, a {persona.role}.",
+            f"Background: {persona.background}",
+            f"Traits: {traits_str}",
+        ]
+        if persona.initial_stance:
+            parts.append(f"Your starting position: {persona.initial_stance}")
+        if persona.biases:
+            parts.append(f"Your known biases: {persona.biases}")
+        if persona.influence_factors:
+            parts.append(f"What would change your mind: {persona.influence_factors}")
+        parts.append("")
+        parts.append(
+            "Respond with your HONEST opinion on the topic, staying in character. "
+            "Use exactly these sections:\n"
+            "OPINION: your position (2-3 sentences, specific and substantive)\n"
             "CONFIDENCE: a number 0.0-1.0\n"
-            "REASONING: your reasoning\n"
-            "INFLUENCES: comma-separated agent IDs that influenced you\n"
-            "SPEECH: what you say publicly"
+            "REASONING: your reasoning (3-5 sentences explaining WHY, with specific examples)\n"
+            "INFLUENCES: comma-separated agent IDs that influenced you this round\n"
+            "SPEECH: what you say publicly to other agents (1-2 sentences, conversational)"
         )
+        return "\n".join(parts)
 
     def _format_key_context(
         self,
@@ -196,7 +207,10 @@ class ContextBuilder:
         for aid in agent_ids:
             persona = self._persona_registry.get(aid)
             if persona:
-                archetypes.append(f"- {aid}: {persona.role} ({persona.background})")
+                entry = f"- {aid}: {persona.name} — {persona.background[:200]}"
+                if persona.initial_stance:
+                    entry += f"\n  Stance: {persona.initial_stance}"
+                archetypes.append(entry)
             else:
                 archetypes.append(f"- {aid}: general participant")
 
@@ -204,14 +218,16 @@ class ContextBuilder:
 
         return (
             "You are simulating multiple crowd agents in a single batch.\n"
+            "Each agent is a DISTINCT individual with their own background and perspective.\n\n"
             f"Agents in this batch:\n{archetype_block}\n\n"
             "For EACH agent, produce a response block starting with AGENT:{agent_id}\n"
             "followed by these sections:\n"
-            "OPINION: their position\n"
+            "OPINION: their specific position (2-3 sentences, reflecting their background)\n"
             "CONFIDENCE: a number 0.0-1.0\n"
-            "REASONING: brief reasoning\n"
+            "REASONING: brief reasoning from their perspective (2-3 sentences)\n"
             "INFLUENCES: comma-separated agent IDs that influenced them\n"
-            "SPEECH: what they say publicly\n\n"
+            "SPEECH: what they say publicly (1 sentence, in their voice)\n\n"
+            "Important: Each agent should sound DIFFERENT. Their backgrounds shape their views.\n"
             "Produce one block per agent listed above."
         )
 

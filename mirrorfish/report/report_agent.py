@@ -46,33 +46,38 @@ class ReportAgent:
     # ------------------------------------------------------------------
 
     def _compute_confidence_interval(self) -> tuple[float, float, float]:
-        """Derive (low, mid, high) confidence from convergence score and cluster spread.
+        """Derive (low, mid, high) confidence from opinion clustering.
 
-        Mid = convergence_score of final round.
-        spread_factor = 1 - (largest_cluster / total_agents).
+        Mid = largest cluster fraction (what percentage of agents agree).
+        spread_factor = diversity of positions (1 - largest_cluster / total).
         Low = mid * (1 - spread_factor).
-        High = min(1.0, mid * (1 + spread_factor)).
+        High = min(1.0, mid * (1 + spread_factor * 0.5)).
         """
         if not self.round_states:
             return (0.0, 0.0, 0.0)
 
         final_state = self.round_states[-1]
-        mid = final_state.convergence_score if final_state.convergence_score is not None else 0.0
 
         if not final_state.opinions:
-            return (0.0, mid, min(1.0, mid))
+            return (0.0, 0.0, 0.0)
 
         distribution = self._detector.get_opinion_distribution(final_state.opinions)
         total = sum(distribution.values())
 
         if total == 0:
-            return (0.0, mid, min(1.0, mid))
+            return (0.0, 0.0, 0.0)
 
         largest_cluster = max(distribution.values())
-        spread_factor = 1.0 - (largest_cluster / total)
+        # Mid confidence = what fraction of agents agree on the top position
+        mid = largest_cluster / total
 
+        # If convergence_score was computed, prefer it
+        if final_state.convergence_score is not None and final_state.convergence_score > 0:
+            mid = final_state.convergence_score
+
+        spread_factor = 1.0 - (largest_cluster / total)
         low = mid * (1.0 - spread_factor)
-        high = min(1.0, mid * (1.0 + spread_factor))
+        high = min(1.0, mid * (1.0 + spread_factor * 0.5))
         return (low, mid, high)
 
     def _extract_prediction_summary(self) -> str:

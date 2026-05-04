@@ -57,6 +57,7 @@ class SeedDocument(BaseModel):
     relationships: list[Relationship] = Field(default_factory=list)
     stakes: list[Stake] = Field(default_factory=list)
     key_questions: list[str] = Field(default_factory=list)
+    key_data_points: list[str] = Field(default_factory=list)
     raw_prompt: str
 
     def to_markdown(self) -> str:
@@ -116,6 +117,14 @@ class SeedDocument(BaseModel):
             lines.append("")
             for q in self.key_questions:
                 lines.append(f"1. {q}")
+            lines.append("")
+
+        # Key Data Points
+        if self.key_data_points:
+            lines.append("## Key Data Points")
+            lines.append("")
+            for dp in self.key_data_points:
+                lines.append(f"- {dp}")
             lines.append("")
 
         # Raw Prompt

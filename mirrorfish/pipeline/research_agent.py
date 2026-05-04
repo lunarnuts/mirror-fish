@@ -204,23 +204,28 @@ class ResearchAgent:
     # ------------------------------------------------------------------
 
     def _build_queries(self, seed: "SeedDocument") -> list[str]:
-        """Build search queries from seed parameters."""
+        """Build search queries from seed parameters — topic-specific research."""
         from mirrorfish.pipeline.seed_schema import SeedDocument  # noqa: F811
 
-        location = seed.parameters.location
         domain = seed.parameters.domain
-        scale = seed.parameters.population_scale
+        topic = seed.topic
 
         queries = [
-            f"{location} demographics population statistics",
-            f"{location} {domain} public opinion attitudes",
-            f"{location} income education employment statistics",
+            f"{domain} statistics data 2025 2026",
+            f"{topic} survey research 2025 2026",
+            f"{domain} workforce impact trends 2026",
+            f"{domain} industry forecast predictions 2026",
         ]
 
-        if scale in ("local", "regional"):
-            queries.append(f"{location} voting patterns political landscape")
+        # Add entity-specific queries
+        for entity in seed.entities[:3]:
+            queries.append(f"{entity.name} {domain} 2025 2026 impact")
 
-        return queries
+        # Add stake-specific queries
+        for stake in seed.stakes[:2]:
+            queries.append(f"{stake.description} data 2025 2026")
+
+        return queries[:8]  # Cap at 8 queries
 
     def _format_search_context(self, results: list[SearchResult]) -> str:
         """Format search results into a context string for the LLM."""

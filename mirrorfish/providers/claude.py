@@ -63,7 +63,7 @@ class ClaudeProvider(LLMProvider):
                 start = time.perf_counter()
                 response = await self._client.messages.create(
                     model=self._model,
-                    max_tokens=4096,
+                    max_tokens=8192,
                     system=task.system_prompt,
                     messages=[{"role": "user", "content": task.context}],
                 )

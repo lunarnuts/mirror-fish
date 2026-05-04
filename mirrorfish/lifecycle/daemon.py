@@ -274,9 +274,11 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     """
     from mirrorfish.config import SimulationConfig
     from mirrorfish.engine.context_builder import ContextBuilder
+    from mirrorfish.engine.convergence import ConvergenceDetector
     from mirrorfish.engine.pool import WorkerPool
     from mirrorfish.engine.queue import GlobalQueue
     from mirrorfish.engine.round_controller import RoundController
+    from mirrorfish.engine.stop_signal import StopSignal
     from mirrorfish.models import AgentPersona
     from mirrorfish.providers import get_provider
 
@@ -315,11 +317,28 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
     provider = get_provider(config)
     queue = GlobalQueue()
 
+    # Load seed.md for world state context (if available)
+    seed_path = output_dir / "seed.md"
+    if seed_path.exists():
+        world_state = seed_path.read_text(encoding="utf-8")
+    else:
+        world_state = "Multi-agent deliberation simulation"
+
     context_builder = ContextBuilder(
         persona_registry=personas,
-        world_state="Simulation topic: round-based opinion dynamics",
+        world_state=world_state,
         key_agent_ids=list(personas.keys())[: config.key_agent_count],
         all_agent_ids=list(personas.keys()),
+    )
+
+    # Wire convergence detection + stop signal
+    convergence_detector = ConvergenceDetector(
+        threshold=config.convergence_threshold,
+        stability_rounds=config.convergence_rounds,
+    )
+    stop_signal = StopSignal(
+        convergence_detector=convergence_detector,
+        max_rounds=config.max_rounds,
     )
 
     controller = RoundController(
@@ -328,6 +347,7 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
         pool=None,  # type: ignore[arg-type] — pool set below after callback available
         context_builder=context_builder,
         personas=personas,
+        stop_signal=stop_signal,
     )
 
     pool = WorkerPool(
@@ -375,7 +395,7 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
             try:
                 state = await asyncio.wait_for(
                     controller.run_round(round_number),
-                    timeout=60.0,
+                    timeout=300.0,
                 )
             except asyncio.TimeoutError:
                 streamer.emit(
@@ -424,10 +444,10 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
             )
 
             # Check if should stop (convergence or round cap via stop_signal)
-            if controller.stop_reason:
+            if stop_signal.should_stop(state):
                 streamer.emit(
                     "simulation_complete",
-                    reason=controller.stop_reason,
+                    reason=stop_signal.stop_reason,
                     rounds_completed=round_number,
                 )
                 checkpoint_mgr.clear()
@@ -435,7 +455,7 @@ async def _daemon_main(config_path: str, personas_path: str) -> None:
                     controller.round_states,
                     personas,
                     config,
-                    controller.stop_reason,
+                    stop_signal.stop_reason,
                     output_dir,
                     streamer,
                 )

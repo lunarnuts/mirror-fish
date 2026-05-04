@@ -54,7 +54,7 @@ def run(prompt, prompt_opt, provider, output_dir, foreground, skip_confirm, dry_
     from mirrorfish.lifecycle.daemon import DaemonManager
     from mirrorfish.pipeline.persona_gen import PersonaGenerator, PersonaParseError
     from mirrorfish.pipeline.research_agent import ResearchAgent, ResearchParseError
-    from mirrorfish.pipeline.search import MockSearchProvider
+    from mirrorfish.pipeline.web_search import get_search_provider
     from mirrorfish.pipeline.seed_agent import SeedAgent, SeedParseError
     from mirrorfish.providers import get_provider
     from mirrorfish.providers.base import ProviderError
@@ -95,7 +95,7 @@ def run(prompt, prompt_opt, provider, output_dir, foreground, skip_confirm, dry_
     click.secho(f"✓ Seed generated: {seed_path}", fg="green")
 
     # Run research agent
-    search_provider = MockSearchProvider()
+    search_provider = get_search_provider(llm_provider)
     research_agent = ResearchAgent(llm_provider, search_provider, config)
     try:
         dist_params = asyncio.run(research_agent.research_location(seed_doc))
