@@ -15,6 +15,7 @@ from collections.abc import Awaitable, Callable
 from typing import Any
 
 from mirrorfish.engine.interaction import determine_interaction_targets
+from mirrorfish.memory.provider import QuoteProvider
 from mirrorfish.models import AgentPersona, AgentTask, WorkItem
 
 logger = logging.getLogger(__name__)
@@ -37,6 +38,7 @@ class ContextBuilder:
         all_agent_ids: All agent IDs in the simulation.
         memory_provider: Optional async callable(agent_id, round_number) → str.
         relationship_graph: Optional RelationshipGraph for graph-aware targeting.
+        quote_provider: Optional async callable(agent_id, round_number, targets) → str.
     """
 
     def __init__(
@@ -47,6 +49,7 @@ class ContextBuilder:
         all_agent_ids: list[str],
         memory_provider: MemoryProvider = None,
         relationship_graph=None,
+        quote_provider: QuoteProvider = None,
     ) -> None:
         self._persona_registry = persona_registry
         self._world_state = world_state
@@ -54,6 +57,7 @@ class ContextBuilder:
         self._all_agent_ids = all_agent_ids
         self._memory_provider = memory_provider
         self._relationship_graph = relationship_graph
+        self._quote_provider = quote_provider
 
     async def build_task(self, work_item: WorkItem) -> AgentTask:
         """Resolve a WorkItem into a fully-contextualized AgentTask.
@@ -106,12 +110,20 @@ class ContextBuilder:
         if self._memory_provider is not None:
             memory = await self._memory_provider(agent_id, work_item.round_number)
 
+        # Get cross-agent quotes if provider available
+        quotes = ""
+        if self._quote_provider is not None:
+            quotes = await self._quote_provider(
+                agent_id, work_item.round_number, targets
+            )
+
         # Build context
         context = self._format_key_context(
             persona=persona,
             targets=targets,
             round_number=work_item.round_number,
             memory=memory,
+            quotes=quotes,
         )
 
         # Build system prompt
@@ -155,6 +167,7 @@ class ContextBuilder:
         targets: list[str],
         round_number: int,
         memory: str,
+        quotes: str = "",
     ) -> str:
         """Build context block for a key agent task."""
         parts = [
@@ -173,6 +186,9 @@ class ContextBuilder:
         if memory:
             parts.append(f"\n## Your Memory\n{memory}")
 
+        if quotes:
+            parts.append(f"\n{quotes}")
+
         return "\n".join(parts)
 
     # ------------------------------------------------------------------
@@ -189,10 +205,24 @@ class ContextBuilder:
                 work_item.id,
             )
 
+        # Get cross-agent quotes from key agents for crowd context
+        quotes = ""
+        if self._quote_provider is not None:
+            # Use first 2 key agent IDs as targets — gives crowd a window
+            # into key agent disagreements
+            key_targets = self._key_agent_ids[:2]
+            if key_targets:
+                quotes = await self._quote_provider(
+                    agent_ids[0] if agent_ids else "crowd",
+                    work_item.round_number,
+                    key_targets,
+                )
+
         # Build context describing the batch
         context = self._format_crowd_context(
             agent_ids=agent_ids,
             round_number=work_item.round_number,
+            quotes=quotes,
         )
 
         # Build system prompt for batch processing
@@ -239,6 +269,7 @@ class ContextBuilder:
         self,
         agent_ids: list[str],
         round_number: int,
+        quotes: str = "",
     ) -> str:
         """Build context block for a crowd batch task."""
         # For crowd agents, show their key-agent interaction targets
@@ -256,11 +287,16 @@ class ContextBuilder:
 
         targets_block = "\n".join(target_info) if target_info else "- no observations"
 
-        return (
-            f"Round {round_number}\n"
-            f"\n## World State\n{self._world_state}\n"
-            f"\n## Agent Observations\n{targets_block}"
-        )
+        parts = [
+            f"Round {round_number}",
+            f"\n## World State\n{self._world_state}",
+            f"\n## Agent Observations\n{targets_block}",
+        ]
+
+        if quotes:
+            parts.append(f"\n{quotes}")
+
+        return "\n".join(parts)
 
     # ------------------------------------------------------------------
     # Convenience: as task_resolver callable

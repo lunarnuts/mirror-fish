@@ -424,3 +424,187 @@ class TestContextBuilderAsResolver:
         task = await resolver(work_item)
         assert task.work_item == work_item
         assert "Alice" in task.system_prompt
+
+
+# ===========================================================================
+# Quote Provider Integration Tests
+# ===========================================================================
+
+
+class TestContextBuilderQuoteProvider:
+    """Tests for ContextBuilder cross-agent quote injection."""
+
+    @pytest.mark.asyncio
+    async def test_key_task_with_quote_provider(
+        self, persona_registry, key_agent_ids, all_agent_ids, world_state
+    ):
+        """Mock quote_provider returns formatted quotes → context contains '## Arguments From Others'."""
+
+        async def mock_quote_provider(
+            agent_id: str, round_number: int, targets: list[str]
+        ) -> str:
+            return (
+                "## Arguments From Others\n\n"
+                '**Bob (journalist):** "I disagree strongly" (confidence: 0.9)\n\n'
+                '**Carol (engineer):** "The data is unclear" (confidence: 0.4)'
+            )
+
+        builder = ContextBuilder(
+            persona_registry=persona_registry,
+            world_state=world_state,
+            key_agent_ids=key_agent_ids,
+            all_agent_ids=all_agent_ids,
+            quote_provider=mock_quote_provider,
+        )
+
+        work_item = WorkItem(
+            id="wi_quotes_1",
+            agent_id="key_1",
+            round_number=3,
+            task_type="key",
+            payload={},
+        )
+
+        task = await builder.build_task(work_item)
+        assert "## Arguments From Others" in task.context
+        assert "I disagree strongly" in task.context
+        assert "The data is unclear" in task.context
+
+    @pytest.mark.asyncio
+    async def test_key_task_quote_provider_empty(
+        self, persona_registry, key_agent_ids, all_agent_ids, world_state
+    ):
+        """Mock returns '' → no arguments section in context."""
+
+        async def mock_quote_provider(
+            agent_id: str, round_number: int, targets: list[str]
+        ) -> str:
+            return ""
+
+        builder = ContextBuilder(
+            persona_registry=persona_registry,
+            world_state=world_state,
+            key_agent_ids=key_agent_ids,
+            all_agent_ids=all_agent_ids,
+            quote_provider=mock_quote_provider,
+        )
+
+        work_item = WorkItem(
+            id="wi_quotes_empty",
+            agent_id="key_1",
+            round_number=3,
+            task_type="key",
+            payload={},
+        )
+
+        task = await builder.build_task(work_item)
+        assert "## Arguments From Others" not in task.context
+
+    @pytest.mark.asyncio
+    async def test_crowd_task_with_quote_provider(
+        self, persona_registry, key_agent_ids, all_agent_ids, world_state
+    ):
+        """Mock quote_provider → crowd context contains quotes section."""
+
+        async def mock_quote_provider(
+            agent_id: str, round_number: int, targets: list[str]
+        ) -> str:
+            # Only return quotes if targets are key agents
+            if any(t.startswith("key_") for t in targets):
+                return (
+                    "## Arguments From Others\n\n"
+                    '**Alice (economist):** "The economy will grow" (confidence: 0.7)'
+                )
+            return ""
+
+        builder = ContextBuilder(
+            persona_registry=persona_registry,
+            world_state=world_state,
+            key_agent_ids=key_agent_ids,
+            all_agent_ids=all_agent_ids,
+            quote_provider=mock_quote_provider,
+        )
+
+        work_item = WorkItem(
+            id="wi_crowd_quotes",
+            agent_id="crowd_batch_q",
+            round_number=3,
+            task_type="crowd",
+            payload={"agent_ids": ["crowd_1", "crowd_2"]},
+        )
+
+        task = await builder.build_task(work_item)
+        assert "## Arguments From Others" in task.context
+        assert "The economy will grow" in task.context
+
+    @pytest.mark.asyncio
+    async def test_backward_compat_no_quote_provider(
+        self, persona_registry, key_agent_ids, all_agent_ids, world_state
+    ):
+        """ContextBuilder without quote_provider still works (backward compat)."""
+        builder = ContextBuilder(
+            persona_registry=persona_registry,
+            world_state=world_state,
+            key_agent_ids=key_agent_ids,
+            all_agent_ids=all_agent_ids,
+        )
+
+        # Key task
+        key_work = WorkItem(
+            id="wi_compat_key",
+            agent_id="key_1",
+            round_number=2,
+            task_type="key",
+            payload={},
+        )
+        key_task = await builder.build_task(key_work)
+        assert key_task.context is not None
+        assert "## Arguments From Others" not in key_task.context
+
+        # Crowd task
+        crowd_work = WorkItem(
+            id="wi_compat_crowd",
+            agent_id="crowd_batch_compat",
+            round_number=2,
+            task_type="crowd",
+            payload={"agent_ids": ["crowd_1"]},
+        )
+        crowd_task = await builder.build_task(crowd_work)
+        assert crowd_task.context is not None
+        assert "## Arguments From Others" not in crowd_task.context
+
+    @pytest.mark.asyncio
+    async def test_key_task_quotes_after_memory(
+        self, persona_registry, key_agent_ids, all_agent_ids, world_state
+    ):
+        """Quotes appear after the memory section in key agent context."""
+
+        async def mock_memory(agent_id: str, round_number: int) -> str:
+            return "I remember agreeing last round."
+
+        async def mock_quote_provider(
+            agent_id: str, round_number: int, targets: list[str]
+        ) -> str:
+            return "## Arguments From Others\n\n**Bob:** disagrees"
+
+        builder = ContextBuilder(
+            persona_registry=persona_registry,
+            world_state=world_state,
+            key_agent_ids=key_agent_ids,
+            all_agent_ids=all_agent_ids,
+            memory_provider=mock_memory,
+            quote_provider=mock_quote_provider,
+        )
+
+        work_item = WorkItem(
+            id="wi_order",
+            agent_id="key_1",
+            round_number=3,
+            task_type="key",
+            payload={},
+        )
+
+        task = await builder.build_task(work_item)
+        memory_pos = task.context.index("Your Memory")
+        quotes_pos = task.context.index("Arguments From Others")
+        assert quotes_pos > memory_pos
